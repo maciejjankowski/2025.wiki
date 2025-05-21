@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | HACKADAY | 13 THOUGHTS ON “ZEN FLUTE IS A TEENSY POWERED MOUTH THEREMIN” | Zen Flute Is A Teensy Powered Mouth Theremin | Hackaday](https://hackaday.com/2025/05/17/zen-flute-is-a-teensy-powered-mouth-theramin/)
+
+
+
 * [ | HACKADAY | 8 THOUGHTS ON “MCP BLENDER ADDON LETS AI TAKE THE WHEEL AND WIELD THE TOOLS” | MCP Blender Addon Lets AI Take The Wheel And Wield The Tools | Hackaday](https://hackaday.com/2025/05/18/mcp-blender-addon-lets-ai-take-the-wheel-and-wield-the-tools/)
 
 
