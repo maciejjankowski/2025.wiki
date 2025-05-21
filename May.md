@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | HACKADAY | 29 THOUGHTS ON “A PORTABLE M4 MAC MINI” | A Portable M4 Mac Mini | Hackaday](https://hackaday.com/2025/05/16/a-portable-m4-mac-mini/)
+
+
+
 * [ | HACKADAY | 15 THOUGHTS ON “MOON PHASE FLIP CLOCK IS FANTASTIC” | Moon Phase Flip Clock Is Fantastic | Hackaday](https://hackaday.com/2025/05/16/moon-phase-flip-clock-is-fantastic/)
 
 
