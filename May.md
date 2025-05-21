@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | HACKADAY | 15 THOUGHTS ON “MOON PHASE FLIP CLOCK IS FANTASTIC” | Moon Phase Flip Clock Is Fantastic | Hackaday](https://hackaday.com/2025/05/16/moon-phase-flip-clock-is-fantastic/)
+
+
+
 * [ | HACKADAY | 13 THOUGHTS ON “ZEN FLUTE IS A TEENSY POWERED MOUTH THEREMIN” | Zen Flute Is A Teensy Powered Mouth Theremin | Hackaday](https://hackaday.com/2025/05/17/zen-flute-is-a-teensy-powered-mouth-theramin/)
 
 
