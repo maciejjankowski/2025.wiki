@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | HACKADAY | 19 THOUGHTS ON “EASY PANELS WITH INKJET, ADHESIVES, AND ELBOW GREASE” | Easy Panels With InkJet, Adhesives, And Elbow Grease | Hackaday](https://hackaday.com/2025/05/19/easy-panels-with-inkjet-adhesives-and-elbow-grease/)
+
+
+
 * [ | Teachable Machine | Train a computer to recognize your own images, sounds, & poses. | Teachable Machine](https://teachablemachine.withgoogle.com/)
 
 
