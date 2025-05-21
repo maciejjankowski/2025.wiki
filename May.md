@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | HACKADAY | 8 THOUGHTS ON “MCP BLENDER ADDON LETS AI TAKE THE WHEEL AND WIELD THE TOOLS” | MCP Blender Addon Lets AI Take The Wheel And Wield The Tools | Hackaday](https://hackaday.com/2025/05/18/mcp-blender-addon-lets-ai-take-the-wheel-and-wield-the-tools/)
+
+
+
 * [ | HACKADAY | 19 THOUGHTS ON “EASY PANELS WITH INKJET, ADHESIVES, AND ELBOW GREASE” | Easy Panels With InkJet, Adhesives, And Elbow Grease | Hackaday](https://hackaday.com/2025/05/19/easy-panels-with-inkjet-adhesives-and-elbow-grease/)
 
 
