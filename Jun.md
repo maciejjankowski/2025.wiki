@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | 𝚟𝚎𝚛𝚖𝚊𝚍𝚎𝚗 | Another ${RANDOM} sysadmin sharing his experiences of work at IT industry. | Tiny Undervalued Hardware Companions | 𝚟𝚎𝚛𝚖𝚊𝚍𝚎𝚗](https://vermaden.wordpress.com/2024/03/21/tiny-undervalued-hardware-companions/)
+
+
+
 * [ | Hi. I’m Harper. | Grammar Checking Without the Cloud| | Harper](https://writewithharper.com/)
 
 
