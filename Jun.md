@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | atharva's blog | the existential crisis we all share | how we accidentally solved robotics by watching 1 million hours of YouTube | atharva's blog](https://ksagar.bearblog.dev/vjepa/)
+
+
+
 * [ | The Book of Shaders | Contents | The Book of Shaders](https://thebookofshaders.com/)
 
 
