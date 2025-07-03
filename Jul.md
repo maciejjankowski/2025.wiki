@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | 15 Lessons From 15 Years of Indie App Development | Enjoy the process | 15 Lessons From 15 Years of Indie App Development](https://lukaspetr.com/15-lessons-from-15-years-of-indie-app-development/)
+
+
+
 * [Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and opensource models. | Global navigation | Navigation Menu | Shubhamsaboo/awesome-llm-apps: Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and opensource models.](https://github.com/Shubhamsaboo/awesome-llm-apps)
 
 
