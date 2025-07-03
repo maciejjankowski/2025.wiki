@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [A personal knowledge management and sharing system for VSCode | Global navigation | Navigation Menu | foambubble/foam: A personal knowledge management and sharing system for VSCode](https://github.com/foambubble/foam)
+
+
+
 * [No description, website, or topics provided. | Global navigation | Navigation Menu | possibilities/claude-composer](https://github.com/possibilities/claude-composer)
 
 
