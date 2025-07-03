@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [No description, website, or topics provided. | Global navigation | Navigation Menu | possibilities/claude-composer](https://github.com/possibilities/claude-composer)
+
+
+
 * [ | Kindle for  PC 2.7.70978 | Review & Alternatives | Kindle for PC 2.7.70978 (KindleForPC-installer-2.3.70840.exe) Windows Download and Review](https://www.download3k.com/Install-Kindle-for-PC.html)
 
 
