@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Gradio WebUI for creators and developers, featuring key TTS (Edge-TTS, kokoro) and zero-shot Voice Cloning (E2 & F5-TTS, CosyVoice), with Whisper audio processing, YouTube download, Demucs vocal isolation, and multilingual translation. | Global navigation | Navigation Menu | abus-aikorea/voice-pro: Gradio WebUI for creators and developers, featuring key TTS (Edge-TTS, kokoro) and zero-shot Voice Cloning (E2 & F5-TTS, CosyVoice), with Whisper audio processing, YouTube download, Demucs vocal isolation, and multilingual translation.](https://github.com/abus-aikorea/voice-pro)
+
+
+
 * [ | Readable Transcripts | Chapters | Readable Transcripts with LLMs (Gemini 1.5 Flash 8B)](https://ldenoue.github.io/readabletranscripts/)
 
 
