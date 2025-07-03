@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Kindle for  PC 2.7.70978 | Review & Alternatives | Kindle for PC 2.7.70978 (KindleForPC-installer-2.3.70840.exe) Windows Download and Review](https://www.download3k.com/Install-Kindle-for-PC.html)
+
+
+
 * [ | 2024 Guide to DeDRM Kindle books. | USER FLAIR | 2024 Guide to DeDRM Kindle books. : r/Calibre](https://www.reddit.com/r/Calibre/comments/1c2ryfz/2024_guide_to_dedrm_kindle_books/)
 
 
