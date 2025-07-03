@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | 2024 Guide to DeDRM Kindle books. | USER FLAIR | 2024 Guide to DeDRM Kindle books. : r/Calibre](https://www.reddit.com/r/Calibre/comments/1c2ryfz/2024_guide_to_dedrm_kindle_books/)
+
+
+
 * [ | 15 Lessons From 15 Years of Indie App Development | Enjoy the process | 15 Lessons From 15 Years of Indie App Development](https://lukaspetr.com/15-lessons-from-15-years-of-indie-app-development/)
 
 
