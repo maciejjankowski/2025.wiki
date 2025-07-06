@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [An AI agent that can get things done across iPhone apps. | Global navigation | Navigation Menu | rounak/PhoneAgent: An AI agent that can get things done across iPhone apps.](https://github.com/rounak/PhoneAgent)
+
+
+
 * [ | Better than Random | Only paid subscribers can comment on this post | If you are useful, it doesn’t mean you are valued](https://betterthanrandom.substack.com/p/if-you-are-useful-it-doesnt-mean)
 
 
