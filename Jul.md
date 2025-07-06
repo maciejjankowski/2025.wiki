@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Wind Knitting Factory | Wind Knitting Factory - Merel Karhof](https://www.merelkarhof.nl/work/wind-knitting-factory)
+
+
+
 * [ | ClaudeAI |  | The Claude Code Divide: Those Who Know vs Those Who Don’t : ClaudeAI](https://old.reddit.com/r/ClaudeAI/comments/1lquetd/the_claude_code_divide_those_who_know_vs_those/)
 
 
