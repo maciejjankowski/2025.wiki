@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | 27 NARZĘDZI (NIE TYLKO) COACHIGOWYCH | OPIS PRODUKTU | 27 narzędzi (nie tylko) coachigowych](https://www.gadzetytrenera.pl/27-narzedzi-nie-tylko-coachigowych?gad_source=1&gad_campaignid=17347827029&gbraid=0AAAAADP-IQmSj4Bcg0uzQ7rrKGKGLp6_Y&gclid=Cj0KCQjw0qTCBhCmARIsAAj8C4YRxJTK1ZHEXZfT1MTDHL0a_sKCuo_qGhzGJLcuIFVnC4TCznpSm8oaAosnEALw_wcB)
+
+
+
 * [ |  | Foundations of effective code prompting | The Prompt Engineering Playbook for Programmers](https://addyo.substack.com/p/the-prompt-engineering-playbook-for)
 
 
