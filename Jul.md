@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | A receipt printer cured my procrastination | How I can focus on my to-do list by understanding the science of video games | A receipt printer cured my procrastination [ADHD]](https://www.laurieherault.com/articles/a-thermal-receipt-printer-cured-my-procrastination)
+
+
+
 * [ | Flounder Mode | Subscribe to Colossus Review | Flounder Mode - Colossus](https://joincolossus.com/article/flounder-mode/)
 
 
