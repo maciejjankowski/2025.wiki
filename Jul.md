@@ -1,6 +1,10 @@
 worth checking:
 
 
+
+* [ | ClaudeAI |  | The Claude Code Divide: Those Who Know vs Those Who Don’t : ClaudeAI](https://old.reddit.com/r/ClaudeAI/comments/1lquetd/the_claude_code_divide_those_who_know_vs_those/)
+
+
 * https://experiencecorner.com/narzedzia_coachingowe.html
 * [A personal knowledge management and sharing system for VSCode | Global navigation | Navigation Menu | foambubble/foam: A personal knowledge management and sharing system for VSCode](https://github.com/foambubble/foam)
 
