@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Flounder Mode | Subscribe to Colossus Review | Flounder Mode - Colossus](https://joincolossus.com/article/flounder-mode/)
+
+
+
 * [ |  | Wind Knitting Factory | Wind Knitting Factory - Merel Karhof](https://www.merelkarhof.nl/work/wind-knitting-factory)
 
 
