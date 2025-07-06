@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | How I program with Agents | Define Agent | crawshaw - 2025-06-08](https://crawshaw.io/blog/programming-with-agents)
+
+
+
 * [ | A receipt printer cured my procrastination | How I can focus on my to-do list by understanding the science of video games | A receipt printer cured my procrastination [ADHD]](https://www.laurieherault.com/articles/a-thermal-receipt-printer-cured-my-procrastination)
 
 
