@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Foundations of effective code prompting | The Prompt Engineering Playbook for Programmers](https://addyo.substack.com/p/the-prompt-engineering-playbook-for)
+
+
+
 * [ | How I program with Agents | Define Agent | crawshaw - 2025-06-08](https://crawshaw.io/blog/programming-with-agents)
 
 
