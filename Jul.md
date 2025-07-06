@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | I built something that changed my friend group's social fabric | The results | I built something that changed my friend group's social fabric](https://blog.danpetrolito.xyz/i-built-something-that-changed-my-friend-gro-social-fabric/)
+
+
+
 * [ |  |  | Patio | DIY News, Quizzes, Tool Rentals, Construction Marketplace & More](https://patio.so/)
 
 
