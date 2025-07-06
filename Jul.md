@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Product Purgatory: When they love it but still don’t buy | Not even with a magic wand | Product Purgatory: When they love it but still don’t buy](https://longform.asmartbear.com/purgatory/)
+
+
+
 * [ | I built something that changed my friend group's social fabric | The results | I built something that changed my friend group's social fabric](https://blog.danpetrolito.xyz/i-built-something-that-changed-my-friend-gro-social-fabric/)
 
 
