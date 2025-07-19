@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  |  | Listing of Scanned Piano Rolls](http://www.pianorollmusic.org/rolldatabase.php)
+
+
+
 * [ | Product Purgatory: When they love it but still don’t buy | Not even with a magic wand | Product Purgatory: When they love it but still don’t buy](https://longform.asmartbear.com/purgatory/)
 
 
