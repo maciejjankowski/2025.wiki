@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Pattern Change Between Digitone / Syntakt / Digitakt (FIXED) |  | Pattern Change Between Digitone / Syntakt / Digitakt (FIXED) - Elektron Gear / Syntakt - Elektronauts](https://www.elektronauts.com/t/pattern-change-between-digitone-syntakt-digitakt-fixed/173362/11)
+#music
+
+
 * [ |  | Only paid subscribers can comment on this post | Scrum's "Product Owner" Problem - by Adam Ard](https://rethinkingsoftware.substack.com/p/scrums-product-owner-problem)
 
 
