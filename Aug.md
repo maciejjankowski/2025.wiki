@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | 15 Lessons From 15 Years of Indie App Development | Enjoy the process | 15 Lessons From 15 Years of Indie App Development](https://lukaspetr.com/15-lessons-from-15-years-of-indie-app-development/)
+
+
+
 * [[WIP] Web MIDI implementation for React Native using Expo Modules | Global navigation | Navigation Menu | motiz88/react-native-midi: [WIP] Web MIDI implementation for React Native using Expo Modules](https://github.com/motiz88/react-native-midi)
 
 
