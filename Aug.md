@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Only paid subscribers can comment on this post | Scrum's "Product Owner" Problem - by Adam Ard](https://rethinkingsoftware.substack.com/p/scrums-product-owner-problem)
+
+
+
 * [ | The quiet art of attention | beginning to observe your thoughts | Bill Wear — Welcome](https://billwear.github.io/art-of-attention.html)
 
 
