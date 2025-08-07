@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [State-of-the-art TTS model under 25MB 😻 | Global navigation | Navigation Menu | KittenML/KittenTTS: State-of-the-art TTS model under 25MB 😻](https://github.com/KittenML/KittenTTS)
+ #AI
+
+
 * [ | Pattern Change Between Digitone / Syntakt / Digitakt (FIXED) |  | Pattern Change Between Digitone / Syntakt / Digitakt (FIXED) - Elektron Gear / Syntakt - Elektronauts](https://www.elektronauts.com/t/pattern-change-between-digitone-syntakt-digitakt-fixed/173362/11)
 #music
 
