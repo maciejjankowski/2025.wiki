@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  |  | Ask HN: What trick of the trade took you too long to learn? | Hacker News](https://news.ycombinator.com/item?id=44789068)
+
+
+
 * [State-of-the-art TTS model under 25MB 😻 | Global navigation | Navigation Menu | KittenML/KittenTTS: State-of-the-art TTS model under 25MB 😻](https://github.com/KittenML/KittenTTS)
  #AI
 
