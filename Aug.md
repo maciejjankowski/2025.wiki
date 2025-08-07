@@ -1,6 +1,7 @@
 worth checking:
 
 
+* [reverse scrolling mac](https://apple.stackexchange.com/a/197396)
 
 * [ |  |  | Ask HN: What trick of the trade took you too long to learn? | Hacker News](https://news.ycombinator.com/item?id=44789068)
 
