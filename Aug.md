@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | the jsomers.net blog. | A GETTIER CASE | The three-page paper that shook philosophy: Gettiers in software engineering « the jsomers.net blog](https://jsomers.net/blog/gettiers)
+
+
+
 * [ |  |  | Ask HN: Former devs who can't get a job, what did you end up doing for work? | Hacker News](https://news.ycombinator.com/item?id=43164498)
 
 
