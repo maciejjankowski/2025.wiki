@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  |  | Ask HN: Former devs who can't get a job, what did you end up doing for work? | Hacker News](https://news.ycombinator.com/item?id=43164498)
+
+
+
 * [ | 15 Lessons From 15 Years of Indie App Development | Enjoy the process | 15 Lessons From 15 Years of Indie App Development](https://lukaspetr.com/15-lessons-from-15-years-of-indie-app-development/)
 
 
