@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | The quiet art of attention | beginning to observe your thoughts | Bill Wear — Welcome](https://billwear.github.io/art-of-attention.html)
+
+
+
 * [ | the jsomers.net blog. | A GETTIER CASE | The three-page paper that shook philosophy: Gettiers in software engineering « the jsomers.net blog](https://jsomers.net/blog/gettiers)
 
 
