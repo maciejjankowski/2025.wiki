@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Generate audiobooks from EPUBs, PDFs and text with synchronized captions. | Global navigation | Navigation Menu | denizsafak/abogen: Generate audiobooks from EPUBs, PDFs and text with synchronized captions.](https://github.com/denizsafak/abogen)
+
+
+
 * [🔥 Clone and recreate any website as a modern React app in seconds | Global navigation | Navigation Menu | mendableai/open-lovable: 🔥 Clone and recreate any website as a modern React app in seconds](https://github.com/mendableai/open-lovable)
 
 
