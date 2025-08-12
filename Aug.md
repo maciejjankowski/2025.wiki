@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [🔥 Clone and recreate any website as a modern React app in seconds | Global navigation | Navigation Menu | mendableai/open-lovable: 🔥 Clone and recreate any website as a modern React app in seconds](https://github.com/mendableai/open-lovable)
+
+
+
 * [ | Parse | Turn Any Website Into An API. | Parse - Data from Anywhere](https://www.parse.bot/)
 
 * [reverse scrolling mac](https://apple.stackexchange.com/a/197396)
