@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | How I Code with AI on a budget/free | My Browser Setup: The Free AI Buffet | My AI Code Prep & Cline Workflow for Budget Coding/Debugging (Part 1)](https://wuu73.org/blog/aiguide1.html)
+
+
+
 * [ | aicodeprep-gui | A Smarter Workflow, Not Another Agent | aicodeprep-gui: The Fast Context Maker](https://wuu73.org/aicp/)
 
 
