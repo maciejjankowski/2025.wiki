@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | aicodeprep-gui | A Smarter Workflow, Not Another Agent | aicodeprep-gui: The Fast Context Maker](https://wuu73.org/aicp/)
+
+
+
 * [Generate audiobooks from EPUBs, PDFs and text with synchronized captions. | Global navigation | Navigation Menu | denizsafak/abogen: Generate audiobooks from EPUBs, PDFs and text with synchronized captions.](https://github.com/denizsafak/abogen)
 
 
