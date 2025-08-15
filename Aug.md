@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Scenario 1 - Smaller org charts | How to Sell if Your User is not the Buyer - by Nate Ritter](https://writings.founderlabs.io/p/how-to-sell-if-your-user-is-not-the)
+
+
+
 * [ | How I Code with AI on a budget/free | My Browser Setup: The Free AI Buffet | My AI Code Prep & Cline Workflow for Budget Coding/Debugging (Part 1)](https://wuu73.org/blog/aiguide1.html)
 
 
