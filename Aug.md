@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Nadia Asparouhova | Retreat I (March 2024) | Nadia Asparouhova | How to do the jhanas](https://nadia.xyz/jhanas)
+
+
+
 * [ | 2,178 Occult Books Now Digitized & Put Online, Thanks to the Ritman Library and Da Vinci Code Author Dan Brown | Essentials | 2,178 Occult Books Now Digitized & Put Online, Thanks to the Ritman Library and Da Vinci Code Author Dan Brown | Open Culture](https://www.openculture.com/2025/08/2178-occult-books-now-digitized-put-online.html)
 
 
