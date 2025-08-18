@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Transcribe PDFs with local LLMs | Global navigation | Navigation Menu | ngafar/llama-scan: Transcribe PDFs with local LLMs](https://github.com/ngafar/llama-scan)
+
+
+
 * [ | Nadia Asparouhova | Retreat I (March 2024) | Nadia Asparouhova | How to do the jhanas](https://nadia.xyz/jhanas)
 
 
