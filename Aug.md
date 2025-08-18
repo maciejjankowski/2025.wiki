@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Experience the Zen of making, hosting, and sharing great software in a single, portable, self-updating, vanilla HTML file |  | Single-file HTML apps | Hyperclay](https://hyperclay.com/)
+
+
+
 * [Transcribe PDFs with local LLMs | Global navigation | Navigation Menu | ngafar/llama-scan: Transcribe PDFs with local LLMs](https://github.com/ngafar/llama-scan)
 
 
