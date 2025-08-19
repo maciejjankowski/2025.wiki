@@ -2,12 +2,7 @@ worth checking:
 
 
 
-* [ | CheeLi03
-/
-whisper-polish 
-
-like
-0 |  | CheeLi03/whisper-polish at main](https://huggingface.co/CheeLi03/whisper-polish/tree/main)
+* [whisper-polish |  | CheeLi03/whisper-polish at main](https://huggingface.co/CheeLi03/whisper-polish/tree/main) [[AI]]
 
 
 
