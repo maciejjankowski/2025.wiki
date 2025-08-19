@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Transformers.js | Quick tour | Transformers.js](https://huggingface.co/docs/transformers.js/en/index)
+
+
+
 * [whisper-polish |  | CheeLi03/whisper-polish at main](https://huggingface.co/CheeLi03/whisper-polish/tree/main) [[AI]]
 
 
