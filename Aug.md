@@ -2,6 +2,15 @@ worth checking:
 
 
 
+* [ | CheeLi03
+/
+whisper-polish 
+
+like
+0 |  | CheeLi03/whisper-polish at main](https://huggingface.co/CheeLi03/whisper-polish/tree/main)
+
+
+
 * [ | Experience the Zen of making, hosting, and sharing great software in a single, portable, self-updating, vanilla HTML file |  | Single-file HTML apps | Hyperclay](https://hyperclay.com/)
 
 
