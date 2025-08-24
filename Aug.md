@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [macOS Quick Look extension for Markdown files. | Global navigation | Navigation Menu | sbarex/QLMarkdown: macOS Quick Look extension for Markdown files.](https://github.com/sbarex/QLMarkdown?tab=readme-ov-file#installation)
+
+
+
 * [ | Global navigation | Navigation Menu | Fabric/data/patterns/t_check_dunning_kruger/system.md at main · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/main/data/patterns/t_check_dunning_kruger/system.md)
 #AI
 
