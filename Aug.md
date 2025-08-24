@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere. | Global navigation | Navigation Menu | danielmiessler/Fabric: Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.](https://github.com/danielmiessler/fabric?tab=readme-ov-file#installation)
+
+
+
 * [ | Transformers.js | Quick tour | Transformers.js](https://huggingface.co/docs/transformers.js/en/index)
 
 
