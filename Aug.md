@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Global navigation | Navigation Menu | Fabric/data/patterns/t_check_dunning_kruger/system.md at main · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/main/data/patterns/t_check_dunning_kruger/system.md)
+#AI
+
+
 * [ | BIND Corporate | Implement your Solution with Industry Leading Corporate Clients | BIND Corporate - BIND Basque Open Innovation Platform](https://bind.spri.eus/open-innovation-acceleration-program/?_gl=1*100bpt5*_up*MQ..*_gs*MQ..&gclid=Cj0KCQjwh5vFBhCyARIsAHBx2wzyCqQ2rBD2Xl3ENp9FddVb3pSAVCMzy6bb4CFZkd10uIkvXSg3gfMaAllCEALw_wcB&gbraid=0AAAAADRhewuc1aJHR9c_8LEv3XSBdNifk)
 
 
