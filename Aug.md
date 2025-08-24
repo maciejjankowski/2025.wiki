@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | BIND Corporate | Implement your Solution with Industry Leading Corporate Clients | BIND Corporate - BIND Basque Open Innovation Platform](https://bind.spri.eus/open-innovation-acceleration-program/?_gl=1*100bpt5*_up*MQ..*_gs*MQ..&gclid=Cj0KCQjwh5vFBhCyARIsAHBx2wzyCqQ2rBD2Xl3ENp9FddVb3pSAVCMzy6bb4CFZkd10uIkvXSg3gfMaAllCEALw_wcB&gbraid=0AAAAADRhewuc1aJHR9c_8LEv3XSBdNifk)
+
+
+
 * [Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere. | Global navigation | Navigation Menu | danielmiessler/Fabric: Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.](https://github.com/danielmiessler/fabric?tab=readme-ov-file#installation)
 
 
