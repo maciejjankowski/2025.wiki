@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Port of OpenAI's Whisper model in C/C++ | Global navigation | Navigation Menu | ggml-org/whisper.cpp: Port of OpenAI's Whisper model in C/C++](https://github.com/ggml-org/whisper.cpp?tab=readme-ov-file#ggml-format)
+
+
+
 * [ | Global navigation | Navigation Menu | [Feature Request] Support M1 Mac's GPU · Issue #109 · m-bain/whisperX](https://github.com/m-bain/whisperX/issues/109)
 
 
