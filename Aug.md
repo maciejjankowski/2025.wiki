@@ -2,6 +2,20 @@ worth checking:
 
 
 
+* [ | bardsai
+/
+whisper-medium-pl-v2 
+
+like
+2
+
+Follow
+
+bards.ai
+29 |  | bardsai/whisper-medium-pl-v2 at main](https://huggingface.co/bardsai/whisper-medium-pl-v2/tree/main)
+
+
+
 * [ | Global navigation | Navigation Menu | How do I use my GPU instead of CPU for Whisper on an M2 Mac? · openai/whisper · Discussion #2504](https://github.com/openai/whisper/discussions/2504#discussioncomment-11866680)
 
 
