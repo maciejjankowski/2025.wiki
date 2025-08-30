@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Global navigation | Navigation Menu | [Feature Request] Support M1 Mac's GPU · Issue #109 · m-bain/whisperX](https://github.com/m-bain/whisperX/issues/109)
+
+
+
 * [ | Make your Markdown come alive | See for yourself (edit anything below) | Markdown UI - Interactive Editor & Demo](https://markdown-ui.com/)
 
 
