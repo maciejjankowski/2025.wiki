@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Global navigation | Navigation Menu | How do I use my GPU instead of CPU for Whisper on an M2 Mac? · openai/whisper · Discussion #2504](https://github.com/openai/whisper/discussions/2504#discussioncomment-11866680)
+
+
+
 * [Port of OpenAI's Whisper model in C/C++ | Global navigation | Navigation Menu | ggml-org/whisper.cpp: Port of OpenAI's Whisper model in C/C++](https://github.com/ggml-org/whisper.cpp?tab=readme-ov-file#ggml-format)
 
 
