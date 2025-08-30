@@ -1,18 +1,6 @@
 worth checking:
 
-
-
-* [ | bardsai
-/
-whisper-medium-pl-v2 
-
-like
-2
-
-Follow
-
-bards.ai
-29 |  | bardsai/whisper-medium-pl-v2 at main](https://huggingface.co/bardsai/whisper-medium-pl-v2/tree/main)
+* [bardsai bardsai/whisper-medium-pl-v2 at main](https://huggingface.co/bardsai/whisper-medium-pl-v2/tree/main)
 
 
 
