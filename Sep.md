@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | The Delusion Machine | What happened when I fed my soul into an LLM. | The Delusion Machine | THR Web Features | Web Features | The Hedgehog Review](https://hedgehogreview.com/web-features/thr/posts/the-delusion-machine)
 * [ |  |  | Launch HN: Bitrig (YC S25) – Build Swift apps on your iPhone | Hacker News](https://news.ycombinator.com/item?id=45041185)
 * [ |  |  | Tell HN: My advice after I applied to 450 positions before getting hired | Hacker News](https://news.ycombinator.com/item?id=45073589)
 * [A light-weight torrent media center at one place. | Global navigation | Navigation Menu | hotheadhacker/seedbox-lite: A light-weight torrent media center at one place.](https://github.com/hotheadhacker/seedbox-lite)
