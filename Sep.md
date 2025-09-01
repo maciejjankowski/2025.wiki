@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | the jsomers.net blog. | A GETTIER CASE | The three-page paper that shook philosophy: Gettiers in software engineering « the jsomers.net blog](https://jsomers.net/blog/gettiers)
+
+
+
 * [ | The Most Important Machine Learning Equations: A Comprehensive Guide | Motivation | The Most Important Machine Learning Equations: A Comprehensive Guide](https://chizkidd.github.io//2025/05/30/machine-learning-key-math-eqns/)
 
 
