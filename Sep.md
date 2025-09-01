@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Global navigation | Navigation Menu | llama.cpp/docs/install.md at master · ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)
+
+
+
 * [ | Exploring OpenAI's Whisper with Non-English Voices | About Whisper | Exploring OpenAI's Whisper with Non-English Voices | Saeed Esmaili](https://saeedesmaili.com/exploring-openai-whisper-with-non-english-voices/)
 
 
