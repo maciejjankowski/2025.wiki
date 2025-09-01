@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | MONTHLY 1K | Monthly1k](https://appsumo.teachable.com/courses/enrolled/333457)
+
+
+
 * [ |  | Only paid subscribers can comment on this post | Scrum's "Product Owner" Problem - by Adam Ard](https://rethinkingsoftware.substack.com/p/scrums-product-owner-problem)
 
 
