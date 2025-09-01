@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  |  | Tell HN: My advice after I applied to 450 positions before getting hired | Hacker News](https://news.ycombinator.com/item?id=45073589)
 * [A light-weight torrent media center at one place. | Global navigation | Navigation Menu | hotheadhacker/seedbox-lite: A light-weight torrent media center at one place.](https://github.com/hotheadhacker/seedbox-lite)
 * [ | LISP FROM NOTHING |  | T3X.ORG lfn/index](https://t3x.org/lfn/index.html)
 * [🧠 Cognitive Load is what matters | Global navigation | Navigation Menu | zakirullin/cognitive-load: 🧠 Cognitive Load is what matters](https://github.com/zakirullin/cognitive-load)
