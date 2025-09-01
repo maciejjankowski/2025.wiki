@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  | Scenario 1 - Smaller org charts | How to Sell if Your User is not the Buyer - by Nate Ritter](https://writings.founderlabs.io/p/how-to-sell-if-your-user-is-not-the)
 * [ | A Love Letter to my Future Employer | There is Actual Coding to do too, You know?
 # | A Love Letter to my Future Employer | Catzkorn](https://catzkorn.dev/blog/love-letter/)
 * [ | Banana AI | Edit, restyle, transform, and recreate images effortlessly with Nano Banana AI. | Banana AI – Next-Gen Image Editor by Google’s Nano Banana](https://banana-ai.org/)
