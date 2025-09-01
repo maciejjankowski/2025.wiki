@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Do the simplest thing that could possibly work |  | Do the simplest thing that could possibly work](https://www.seangoedecke.com/the-simplest-thing-that-could-possibly-work/)
+
+
+
 * [ | Global navigation | Navigation Menu | llama.cpp/docs/install.md at master · ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)
 
 
