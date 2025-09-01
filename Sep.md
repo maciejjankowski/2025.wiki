@@ -1,5 +1,6 @@
 worth checking:
 
+* [A light-weight torrent media center at one place. | Global navigation | Navigation Menu | hotheadhacker/seedbox-lite: A light-weight torrent media center at one place.](https://github.com/hotheadhacker/seedbox-lite)
 * [ | LISP FROM NOTHING |  | T3X.ORG lfn/index](https://t3x.org/lfn/index.html)
 * [🧠 Cognitive Load is what matters | Global navigation | Navigation Menu | zakirullin/cognitive-load: 🧠 Cognitive Load is what matters](https://github.com/zakirullin/cognitive-load)
 * [ |  | Scenario 1 - Smaller org charts | How to Sell if Your User is not the Buyer - by Nate Ritter](https://writings.founderlabs.io/p/how-to-sell-if-your-user-is-not-the)
