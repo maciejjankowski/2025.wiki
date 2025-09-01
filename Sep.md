@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Port of OpenAI's Whisper model in C/C++ | Global navigation | Navigation Menu | ggml-org/whisper.cpp: Port of OpenAI's Whisper model in C/C++](https://github.com/ggml-org/whisper.cpp/tree/master?tab=readme-ov-file)
+
+
+
 * [ | Do the simplest thing that could possibly work |  | Do the simplest thing that could possibly work](https://www.seangoedecke.com/the-simplest-thing-that-could-possibly-work/)
 
 
