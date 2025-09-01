@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Neurobiological substrates of altered states of consciousness induced by high ventilation breathwork accompanied by music | Abstract | Neurobiological substrates of altered states of consciousness induced by high ventilation breathwork accompanied by music | PLOS One](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0329411)
+
+
+
 * [ | 🤝 trystero0.21.5 | Make any site multiplayer in a few lines. | Trystero - serverless WebRTC matchmaking](https://oxism.com/trystero/)
 
 * [ | How to make the most of Drum Trigs in Fugue Machine Rubato (macOS, iOS) |  | How to make the most of Drum Trigs in Fugue Machine Rubato (macOS, iOS) - CDM Create Digital Music](https://cdm.link/fugue-machine-rubato-drum-trig/)
