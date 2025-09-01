@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | The Most Important Machine Learning Equations: A Comprehensive Guide | Motivation | The Most Important Machine Learning Equations: A Comprehensive Guide](https://chizkidd.github.io//2025/05/30/machine-learning-key-math-eqns/)
+
+
+
 * [ | Neurobiological substrates of altered states of consciousness induced by high ventilation breathwork accompanied by music | Abstract | Neurobiological substrates of altered states of consciousness induced by high ventilation breathwork accompanied by music | PLOS One](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0329411)
 
 
