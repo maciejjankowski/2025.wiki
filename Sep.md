@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Exploring OpenAI's Whisper with Non-English Voices | About Whisper | Exploring OpenAI's Whisper with Non-English Voices | Saeed Esmaili](https://saeedesmaili.com/exploring-openai-whisper-with-non-english-voices/)
+
+
+
 * [WhisperX: Automatic Speech Recognition with Word-level Timestamps (& Diarization) | Global navigation | Navigation Menu | m-bain/whisperX: WhisperX: Automatic Speech Recognition with Word-level Timestamps (& Diarization)](https://github.com/m-bain/whisperX)
 
 
