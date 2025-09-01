@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Why I Created Fabric |  | Why I Created Fabric | Daniel Miessler](https://danielmiessler.com/blog/fabric-origin-story)
+
+
+
 * [ |  | MONTHLY 1K | Monthly1k](https://appsumo.teachable.com/courses/enrolled/333457)
 
 
