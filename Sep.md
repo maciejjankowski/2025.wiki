@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [WhisperX: Automatic Speech Recognition with Word-level Timestamps (& Diarization) | Global navigation | Navigation Menu | m-bain/whisperX: WhisperX: Automatic Speech Recognition with Word-level Timestamps (& Diarization)](https://github.com/m-bain/whisperX)
+
+
+
 * [ | Why I Created Fabric |  | Why I Created Fabric | Daniel Miessler](https://danielmiessler.com/blog/fabric-origin-story)
 
 
