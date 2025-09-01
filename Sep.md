@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | How to make the most of Drum Trigs in Fugue Machine Rubato (macOS, iOS) |  | How to make the most of Drum Trigs in Fugue Machine Rubato (macOS, iOS) - CDM Create Digital Music](https://cdm.link/fugue-machine-rubato-drum-trig/)
 * [ | Download | The open source toolkit for building virtual instruments and audio effects | HISE - The open source toolkit for building virtual instruments and audio effects](https://hise.dev/)
 * [ | The Delusion Machine | What happened when I fed my soul into an LLM. | The Delusion Machine | THR Web Features | Web Features | The Hedgehog Review](https://hedgehogreview.com/web-features/thr/posts/the-delusion-machine)
 * [ |  |  | Launch HN: Bitrig (YC S25) – Build Swift apps on your iPhone | Hacker News](https://news.ycombinator.com/item?id=45041185)
