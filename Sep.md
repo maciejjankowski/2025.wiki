@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  |  | Launch HN: Bitrig (YC S25) – Build Swift apps on your iPhone | Hacker News](https://news.ycombinator.com/item?id=45041185)
 * [ |  |  | Tell HN: My advice after I applied to 450 positions before getting hired | Hacker News](https://news.ycombinator.com/item?id=45073589)
 * [A light-weight torrent media center at one place. | Global navigation | Navigation Menu | hotheadhacker/seedbox-lite: A light-weight torrent media center at one place.](https://github.com/hotheadhacker/seedbox-lite)
 * [ | LISP FROM NOTHING |  | T3X.ORG lfn/index](https://t3x.org/lfn/index.html)
