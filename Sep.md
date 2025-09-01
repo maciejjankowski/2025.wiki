@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | LISP FROM NOTHING |  | T3X.ORG lfn/index](https://t3x.org/lfn/index.html)
 * [🧠 Cognitive Load is what matters | Global navigation | Navigation Menu | zakirullin/cognitive-load: 🧠 Cognitive Load is what matters](https://github.com/zakirullin/cognitive-load)
 * [ |  | Scenario 1 - Smaller org charts | How to Sell if Your User is not the Buyer - by Nate Ritter](https://writings.founderlabs.io/p/how-to-sell-if-your-user-is-not-the)
 * [ | A Love Letter to my Future Employer | There is Actual Coding to do too, You know?
