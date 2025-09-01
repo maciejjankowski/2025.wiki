@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Only paid subscribers can comment on this post | Scrum's "Product Owner" Problem - by Adam Ard](https://rethinkingsoftware.substack.com/p/scrums-product-owner-problem)
+
+
+
 * [ | the jsomers.net blog. | A GETTIER CASE | The three-page paper that shook philosophy: Gettiers in software engineering « the jsomers.net blog](https://jsomers.net/blog/gettiers)
 
 
