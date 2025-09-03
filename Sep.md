@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | TPDE-LLVM: 10-20x Faster LLVM -O0 Back-End |  | TPDE-LLVM: 10-20x Faster LLVM -O0 Back-End - Code Generation - LLVM Discussion Forums](https://discourse.llvm.org/t/tpde-llvm-10-20x-faster-llvm-o0-back-end/86664)
+
+
+
 * [Port of OpenAI's Whisper model in C/C++ | Global navigation | Navigation Menu | ggml-org/whisper.cpp: Port of OpenAI's Whisper model in C/C++](https://github.com/ggml-org/whisper.cpp/tree/master?tab=readme-ov-file)
 
 
