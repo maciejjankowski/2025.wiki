@@ -1,5 +1,6 @@
 worth checking:
 
+* [Streaming music player that finds free music for you | Global navigation | Navigation Menu | nukeop/nuclear: Streaming music player that finds free music for you](https://github.com/nukeop/nuclear)
 
 
 * [ | TPDE-LLVM: 10-20x Faster LLVM -O0 Back-End |  | TPDE-LLVM: 10-20x Faster LLVM -O0 Back-End - Code Generation - LLVM Discussion Forums](https://discourse.llvm.org/t/tpde-llvm-10-20x-faster-llvm-o0-back-end/86664)
