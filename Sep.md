@@ -1,5 +1,9 @@
 worth checking:
 
+
+
+* [ | You can try to like stuff | 1. | You can try to like stuff](https://dynomight.net/liking/)
+
 * [ | John Floren | Background | Reverse engineering Solos smart glasses](https://jfloren.net/b/2025/8/28/0)
 * [Streaming music player that finds free music for you | Global navigation | Navigation Menu | nukeop/nuclear: Streaming music player that finds free music for you](https://github.com/nukeop/nuclear)
 
