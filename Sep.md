@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Why I Ditched Spotify, and How I Set Up My Own Music Stack | Why I Ditched Spotify, and How I Set Up My Own Music Stack​ | Why I Ditched Spotify, and How I Set Up My Own Music Stack | LeshiCodes](https://leshicodes.github.io/blog/spotify-migration/)
 
 
 * [ | You can try to like stuff | 1. | You can try to like stuff](https://dynomight.net/liking/)
