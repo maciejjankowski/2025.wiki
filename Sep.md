@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Shawn’s Substack | The Menu of Decisions | Claude Code Framework Wars - Shawn’s Substack](https://shmck.substack.com/p/claude-code-framework-wars)
 * [ | Why I Ditched Spotify, and How I Set Up My Own Music Stack | Why I Ditched Spotify, and How I Set Up My Own Music Stack​ | Why I Ditched Spotify, and How I Set Up My Own Music Stack | LeshiCodes](https://leshicodes.github.io/blog/spotify-migration/)
 
 
