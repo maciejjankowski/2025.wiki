@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [A virtual analog synthesizer for Raspberry Pi | Global navigation | Navigation Menu | rsta2/minisynth: A virtual analog synthesizer for Raspberry Pi](https://github.com/rsta2/minisynth)
+
+
+
 * [ | How to Use Claude Code Subagents to Parallelize Development | The Core Principles of an Agentic Workflow | How to Use Claude Code Subagents to Parallelize Development | zach wills](https://zachwills.net/how-to-use-claude-code-subagents-to-parallelize-development/)
 
 
