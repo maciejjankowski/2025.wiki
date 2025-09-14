@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Open Synth Platform | Imagine having all the sounds you ever dreamed of in the palm of your hand. | Zynthian: Open Synth Platform](https://zynthian.org/)
+
+
+
 * [ | Red Panda Delay/Echo Pedals | Do you like what you're seeing? | Red Panda Delay/Echo Pedals ᐅ Buy now from Thomann – Thomann International](https://www.thomann.de/intl/red_panda_delays_and_echos.html)
 
 
