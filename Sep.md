@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Red Panda Delay/Echo Pedals | Do you like what you're seeing? | Red Panda Delay/Echo Pedals ᐅ Buy now from Thomann – Thomann International](https://www.thomann.de/intl/red_panda_delays_and_echos.html)
+
+
+
 * [ |  | Yoshimi Pi | Yoshimi Pi](https://www.musically.me.uk/YoshimiPi/index.html)
 
 
