@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Bring Impossible Products to Life | Search The Infinite Product Catalog | Anycrap 🛒 The Store of Infinite Products](https://anycrap.shop/)
+
+
+
 * [ | Open Synth Platform | Imagine having all the sounds you ever dreamed of in the palm of your hand. | Zynthian: Open Synth Platform](https://zynthian.org/)
 
 
