@@ -1,5 +1,6 @@
 worth checking:
 
+* [Community-contributed instructions, prompts, and configurations to help you make the most of GitHub Copilot. | Global navigation | Navigation Menu | github/awesome-copilot: Community-contributed instructions, prompts, and configurations to help you make the most of GitHub Copilot.](https://github.com/github/awesome-copilot/tree/main)
 
 
 * [No description, website, or topics provided. | Global navigation | Navigation Menu | BICLab/SpikingBrain-7B](https://github.com/BICLab/SpikingBrain-7B?tab=readme-ov-file)
