@@ -1,5 +1,6 @@
 worth checking:
 
+* [User-friendly Desktop Client App for AI Models/LLMs (GPT, Claude, Gemini, Ollama...) | Global navigation | Navigation Menu | chatboxai/chatbox: User-friendly Desktop Client App for AI Models/LLMs (GPT, Claude, Gemini, Ollama...)](https://github.com/chatboxai/chatbox)
 * [Community-contributed instructions, prompts, and configurations to help you make the most of GitHub Copilot. | Global navigation | Navigation Menu | github/awesome-copilot: Community-contributed instructions, prompts, and configurations to help you make the most of GitHub Copilot.](https://github.com/github/awesome-copilot/tree/main)
 
 
