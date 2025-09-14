@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Yoshimi Pi | Yoshimi Pi](https://www.musically.me.uk/YoshimiPi/index.html)
+
+
+
 * [A virtual analog synthesizer for Raspberry Pi | Global navigation | Navigation Menu | rsta2/minisynth: A virtual analog synthesizer for Raspberry Pi](https://github.com/rsta2/minisynth)
 
 
