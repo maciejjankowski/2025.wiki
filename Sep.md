@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  | How FOSS Projects Handle Legal Takedown Requests | How FOSS Projects Handle Legal Takedown Requests | F-Droid - Free and Open Source Android App Repository](https://f-droid.org/2025/09/10/how-foss-projects-handle-legal-takedown-requests.html)
 * [User-friendly Desktop Client App for AI Models/LLMs (GPT, Claude, Gemini, Ollama...) | Global navigation | Navigation Menu | chatboxai/chatbox: User-friendly Desktop Client App for AI Models/LLMs (GPT, Claude, Gemini, Ollama...)](https://github.com/chatboxai/chatbox)
 * [Community-contributed instructions, prompts, and configurations to help you make the most of GitHub Copilot. | Global navigation | Navigation Menu | github/awesome-copilot: Community-contributed instructions, prompts, and configurations to help you make the most of GitHub Copilot.](https://github.com/github/awesome-copilot/tree/main)
 
