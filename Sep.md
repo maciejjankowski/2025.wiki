@@ -1,5 +1,9 @@
 worth checking:
 
+
+
+* [ | Qwen Ecosystem Expands Rapidly, Accelerating AI Adoption Across Industries |  | Qwen Ecosystem Expands Rapidly, Accelerating AI Adoption Across Industries | Alizila](https://www.alizila.com/qwen-ecosystem-expands-rapidly-accelerating-ai-adoption-across-industries/)
+
 * [ | Experimenting with local LLMs on macOS | Llama.cpp | Experimenting with local LLMs on macOS | Fatih's Personal Blog](https://blog.6nok.org/experimenting-with-local-llms-on-macos/)
 * [ | Simon Willison’s Weblog | GPT-5 Thinking in ChatGPT (aka Research Goblin) is shockingly good at search | GPT-5 Thinking in ChatGPT (aka Research Goblin) is shockingly good at search](https://simonwillison.net/2025/Sep/6/research-goblin/)
 * [Agent OS is a system for better planning and executing software development tasks with your AI agents. | Global navigation | Navigation Menu | buildermethods/agent-os: Agent OS is a system for better planning and executing software development tasks with your AI agents.](https://github.com/buildermethods/agent-os)
