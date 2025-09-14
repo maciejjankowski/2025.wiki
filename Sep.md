@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Arachne | Only paid subscribers can comment on this post | The Case Against Social Media is Stronger Than You Think](https://arachnemag.substack.com/p/the-case-against-social-media-is)
+
+
+
 * [ | How thousands of ‘overworked, underpaid’ humans train Google’s AI to seem smart | Support the Guardian | How thousands of ‘overworked, underpaid’ humans train Google’s AI to seem smart | Google | The Guardian](https://www.theguardian.com/technology/2025/sep/11/google-gemini-ai-training-humans)
 
 
