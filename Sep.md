@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | How to Use Claude Code Subagents to Parallelize Development | The Core Principles of an Agentic Workflow | How to Use Claude Code Subagents to Parallelize Development | zach wills](https://zachwills.net/how-to-use-claude-code-subagents-to-parallelize-development/)
+
+
+
 * [ | Qwen Ecosystem Expands Rapidly, Accelerating AI Adoption Across Industries |  | Qwen Ecosystem Expands Rapidly, Accelerating AI Adoption Across Industries | Alizila](https://www.alizila.com/qwen-ecosystem-expands-rapidly-accelerating-ai-adoption-across-industries/)
 
 * [ | Experimenting with local LLMs on macOS | Llama.cpp | Experimenting with local LLMs on macOS | Fatih's Personal Blog](https://blog.6nok.org/experimenting-with-local-llms-on-macos/)
