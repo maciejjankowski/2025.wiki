@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | How thousands of ‘overworked, underpaid’ humans train Google’s AI to seem smart | Support the Guardian | How thousands of ‘overworked, underpaid’ humans train Google’s AI to seem smart | Google | The Guardian](https://www.theguardian.com/technology/2025/sep/11/google-gemini-ai-training-humans)
+
+
+
 * [ | Bring Impossible Products to Life | Search The Infinite Product Catalog | Anycrap 🛒 The Store of Infinite Products](https://anycrap.shop/)
 
 
