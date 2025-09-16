@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Hosting a WebSite on a Disposable Vape |  | Hosting a WebSite on a Disposable Vape :: BogdanTheGeek's Blog](https://bogdanthegeek.github.io/blog/projects/vapeserver/)
+
+
+
 * [ |  | Final Thoughts | The cheapest flash microcontroller you can buy is actually an Arm Cortex-M0+ - Jay Carlson](https://jaycarlson.net/2023/02/04/the-cheapest-flash-microcontroller-you-can-buy-is-actually-an-arm-cortex-m0/)
 
 
