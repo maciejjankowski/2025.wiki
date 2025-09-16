@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Final Thoughts | The cheapest flash microcontroller you can buy is actually an Arm Cortex-M0+ - Jay Carlson](https://jaycarlson.net/2023/02/04/the-cheapest-flash-microcontroller-you-can-buy-is-actually-an-arm-cortex-m0/)
+
+
+
 * [ | REICHSTAG FIRE DECREE | Featured Content | Decree of the Reich President for the Protection of the People and... | Holocaust Encyclopedia](https://encyclopedia.ushmm.org/content/en/article/reichstag-fire-decree)
 
 * [ | Shawn’s Substack | The Menu of Decisions | Claude Code Framework Wars - Shawn’s Substack](https://shmck.substack.com/p/claude-code-framework-wars)
