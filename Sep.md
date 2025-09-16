@@ -1,5 +1,9 @@
 worth checking:
 
+
+
+* [ | REICHSTAG FIRE DECREE | Featured Content | Decree of the Reich President for the Protection of the People and... | Holocaust Encyclopedia](https://encyclopedia.ushmm.org/content/en/article/reichstag-fire-decree)
+
 * [ | Shawn’s Substack | The Menu of Decisions | Claude Code Framework Wars - Shawn’s Substack](https://shmck.substack.com/p/claude-code-framework-wars)
 * [ | Becoming the person who does the thing |  | Becoming the person who does the thing | @fredrivett](https://www.fredrivett.com/2025/09/10/becoming-the-person-who-does-the-thing/)
 * [ |  | How FOSS Projects Handle Legal Takedown Requests | How FOSS Projects Handle Legal Takedown Requests | F-Droid - Free and Open Source Android App Repository](https://f-droid.org/2025/09/10/how-foss-projects-handle-legal-takedown-requests.html)
