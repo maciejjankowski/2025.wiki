@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | REACT WON BY DEFAULT – AND IT'S KILLING FRONTEND INNOVATION | THE INNOVATION CEILING | React Won by Default – And It's Killing Frontend Innovation | Loren Stewart](https://www.lorenstew.art/blog/react-won-by-default/)
+
+
+
 * [ | Hosting a WebSite on a Disposable Vape |  | Hosting a WebSite on a Disposable Vape :: BogdanTheGeek's Blog](https://bogdanthegeek.github.io/blog/projects/vapeserver/)
 
 
