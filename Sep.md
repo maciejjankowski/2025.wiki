@@ -1,5 +1,9 @@
 worth checking:
 
+
+
+* [ | Turn your knowledge into | Start your solopreneur journey with 110 Revenue-Generating Content Ideas. | Justin Welsh | Building a portfolio of one-person businesses to $5M](https://www.justinwelsh.me/)
+
 * [ | Jekyll themes | Coderon$79 | Jekyll Themes – a curated directory](https://jekyllthemes.io/)
 * [ | Mission News | Features | Mission News | WordPress Theme | WordPress.org](https://wordpress.org/themes/mission-news/)
 
