@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Jekyll themes | Coderon$79 | Jekyll Themes – a curated directory](https://jekyllthemes.io/)
 * [ | Mission News | Features | Mission News | WordPress Theme | WordPress.org](https://wordpress.org/themes/mission-news/)
 
 
