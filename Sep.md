@@ -3,6 +3,11 @@ worth checking:
 
 
 * [ |  | To view keyboard shortcuts, press question mark
+View keyboard shortcuts | Nick Huber (@sweatystartup) / X](https://x.com/sweatystartup)
+
+
+
+* [ |  | To view keyboard shortcuts, press question mark
 View keyboard shortcuts | Thoughtleader (@ThoughtleaderHQ) / X](https://x.com/ThoughtleaderHQ)
 
 
