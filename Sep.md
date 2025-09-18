@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Mówią „czas to pieniądz”. To nie prawda. | PARĘ SŁÓW O TWÓRCY PROGRAMU | Od Developera Do Foundera 3.0 - Od Developera do Foundera 3.0](https://oddeveloperadofoundera.pl/)
+
+
+
 * [ |  | To view keyboard shortcuts, press question mark
 View keyboard shortcuts | Nick Huber (@sweatystartup) / X](https://x.com/sweatystartup)
 
