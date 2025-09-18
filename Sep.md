@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  |  | Show HN: The text disappears when you screenshot it | Hacker News](https://news.ycombinator.com/item?id=45284311)
 
 
 * [ | Mówią „czas to pieniądz”. To nie prawda. | PARĘ SŁÓW O TWÓRCY PROGRAMU | Od Developera Do Foundera 3.0 - Od Developera do Foundera 3.0](https://oddeveloperadofoundera.pl/)
