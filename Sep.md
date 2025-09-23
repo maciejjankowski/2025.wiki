@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | How can I influence others without manipulating them? | Our own doorway: The blind spot of preference | How can I influence others without manipulating them? | Andi Roberts - Executive Coach | Leadership Trainer | Facilitator](https://andiroberts.com/leadership-questions/how-to-influence-others-without-manipulating)
 * [ | Psychiatry at the Margins | Only paid subscribers can comment on this post | Personality Disorders as Relational Disorders](https://www.psychiatrymargins.com/p/personality-disorders-as-relational)
 * [ |  |  | Show HN: The text disappears when you screenshot it | Hacker News](https://news.ycombinator.com/item?id=45284311)
 
