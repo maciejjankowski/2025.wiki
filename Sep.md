@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Psychiatry at the Margins | Only paid subscribers can comment on this post | Personality Disorders as Relational Disorders](https://www.psychiatrymargins.com/p/personality-disorders-as-relational)
 * [ |  |  | Show HN: The text disappears when you screenshot it | Hacker News](https://news.ycombinator.com/item?id=45284311)
 
 
