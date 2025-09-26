@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | iMindmap |  | iMindmap - Mind Mapping App Web Online](https://imindmap.app/)
 * [ | Community Projects |  | Projects — JSON Resume](https://jsonresume.org/projects)
 * [ | The Link Between Trauma, Drug Use, and Our Search to Feel Better | SUPPORT LIT HUB. | The Link Between Trauma, Drug Use, and Our Search to Feel Better ‹ Literary Hub](https://lithub.com/the-link-between-trauma-drug-use-and-our-search-to-feel-better/)
 * [ | Yahoo Finance | A deep freeze setting in | Top economists and Jerome Powell agree that Gen Z’s hiring nightmare is real—and it’s not about AI eating entry-level jobs](https://finance.yahoo.com/news/top-economists-jerome-powell-agree-123000061.html?guccounter=1&guce_referrer=aHR0cHM6Ly9uZXdzLnljb21iaW5hdG9yLmNvbS8&guce_referrer_sig=AQAAAG-maADRilNg7kkkXE68_GH5FqMEGlTYyywtWiU4sJ9vSYeaLAY86StGNshpMM9je6fQSSK8nbswoUPHZpIhCoyY29FHzoAOOULtc82vKZxwt7jPAYC04huhGKCM1OP6FllvIK2YJJQE98VWI2drcmtWa2032fTVU-S2V4dttP3Z)
