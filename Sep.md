@@ -2,16 +2,7 @@ worth checking:
 
 
 
-* [ | HOW
-TO
-
-MAKE
-
-SENSE
-
-OF ANY
-
-MESS | by Abby Covert | How to Make Sense of Any Mess](https://www.howtomakesenseofanymess.com/)
+* [ | HOW TO MAKE SENSE OF ANY MESS | by Abby Covert | How to Make Sense of Any Mess](https://www.howtomakesenseofanymess.com/)
 
 * [ | iMindmap |  | iMindmap - Mind Mapping App Web Online](https://imindmap.app/)
 * [ | Community Projects |  | Projects — JSON Resume](https://jsonresume.org/projects)
