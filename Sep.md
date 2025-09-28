@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Computer Science > Computation and Language | quick links | [2509.01035] We Politely Insist: Your LLM Must Learn the Persian Art of Taarof](https://arxiv.org/abs/2509.01035)
+
+
+
 * [ | Nadia’s Substack | How I Worked With Claude | Pairing with Claude Code to Rebuild My Startup’s Website](https://blog.nseldeib.com/p/pairing-with-claude-code-to-rebuild)
 
 
