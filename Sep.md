@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Nadia’s Substack | How I Worked With Claude | Pairing with Claude Code to Rebuild My Startup’s Website](https://blog.nseldeib.com/p/pairing-with-claude-code-to-rebuild)
+
+
+
 * [ | Modular Manifolds | The shape of a manifold optimizer# | Modular Manifolds - Thinking Machines Lab](https://thinkingmachines.ai/blog/modular-manifolds/)
 
 
