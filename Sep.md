@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Modular Manifolds | The shape of a manifold optimizer# | Modular Manifolds - Thinking Machines Lab](https://thinkingmachines.ai/blog/modular-manifolds/)
+
+
+
 * [ | HOW TO MAKE SENSE OF ANY MESS | by Abby Covert | How to Make Sense of Any Mess](https://www.howtomakesenseofanymess.com/)
 
 * [ | iMindmap |  | iMindmap - Mind Mapping App Web Online](https://imindmap.app/)
