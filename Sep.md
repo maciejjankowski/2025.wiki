@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | speak into any text field | Free | Handy](https://handy.computer/)
+
+
+
 * [ | Obsidian Note Codes | 🦔 🦔 🦔 | Obsidian Note Codes – ezhik.jp](https://ezhik.jp/obsidian/note-codes/)
 
 
