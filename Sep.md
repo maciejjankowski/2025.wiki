@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Obsidian Note Codes | 🦔 🦔 🦔 | Obsidian Note Codes – ezhik.jp](https://ezhik.jp/obsidian/note-codes/)
+
+
+
 * [ | Computer Science > Computation and Language | quick links | [2509.01035] We Politely Insist: Your LLM Must Learn the Persian Art of Taarof](https://arxiv.org/abs/2509.01035)
 
 
