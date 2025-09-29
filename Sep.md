@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | BLOG | AI Model Trapped in Raspberry Pi #piday #raspberrypi « Adafruit Industries – Makers, hackers, artists, designers and engineers!](https://blog.adafruit.com/2025/09/26/ai-model-trapped-in-raspberry-pi-piday-raspberrypi/)
+
+
+
 * [ | speak into any text field | Free | Handy](https://handy.computer/)
 
 
