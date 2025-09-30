@@ -1,3 +1,4 @@
+```
 sudo apt-get update
 sudo apt-get install python3-pip
 sudo apt-get install python3-pil
@@ -11,3 +12,4 @@ cd ~
 git clone https://github.com/waveshare/Touch_e-Paper_HAT
 
 https://github.com/ayoy/fontedit
+```
