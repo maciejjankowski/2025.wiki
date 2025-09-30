@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  | Printing to Epson Thermal Reciept Printer | Printing to Epson Thermal Reciept Printer - Raspberry Pi Forums](https://forums.raspberrypi.com/viewtopic.php?t=19883)
 * [EPSON Thermal TM-T88V Printer Driver - Issues at | Global navigation | Navigation Menu | groolot/epson-tm-t88v-driver: EPSON Thermal TM-T88V Printer Driver - Issues at](https://github.com/groolot/epson-tm-t88v-driver)
 
 
