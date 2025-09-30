@@ -1,5 +1,6 @@
 worth checking:
 
+* [EPSON Thermal TM-T88V Printer Driver - Issues at | Global navigation | Navigation Menu | groolot/epson-tm-t88v-driver: EPSON Thermal TM-T88V Printer Driver - Issues at](https://github.com/groolot/epson-tm-t88v-driver)
 
 
 * [ |  | BLOG | AI Model Trapped in Raspberry Pi #piday #raspberrypi « Adafruit Industries – Makers, hackers, artists, designers and engineers!](https://blog.adafruit.com/2025/09/26/ai-model-trapped-in-raspberry-pi-piday-raspberrypi/)
