@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | 2.13inch Touch e-Paper HAT Manual | Navigation menu | 2.13inch Touch e-Paper HAT Manual - Waveshare Wiki](https://www.waveshare.com/wiki/2.13inch_Touch_e-Paper_HAT_Manual#Install_Python_Libraries)
 * [ |  | 2 Answers | raspbian - Install EPSON TM-T88V printer with CUPS in Raspberry pi 3 - Raspberry Pi Stack Exchange](https://raspberrypi.stackexchange.com/questions/82426/install-epson-tm-t88v-printer-with-cups-in-raspberry-pi-3)
 * [EPSON Thermal TM-T88V Printer Driver - Issues at | Global navigation | Navigation Menu | groolot/epson-tm-t88v-driver: EPSON Thermal TM-T88V Printer Driver - Issues at](https://github.com/groolot/epson-tm-t88v-driver)
 * [ |  | Printing to Epson Thermal Reciept Printer | Printing to Epson Thermal Reciept Printer - Raspberry Pi Forums](https://forums.raspberrypi.com/viewtopic.php?t=19883)
