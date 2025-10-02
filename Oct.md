@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | psychedelirium |  | Aphantasia and Psychedelics - psychedelirium](https://psychedelirium.substack.com/p/aphantasia-and-psychedelics)
 
 
 * [ |  |  | The 28 AI tools I wish existed](https://sharif.io/28-ideas-2025)
