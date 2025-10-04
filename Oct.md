@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | 🌔 moondream 2 | moondream2 is a small vision language model designed to run efficiently on edge devices. | moondream](https://ollama.com/library/moondream)
 * [ |  | 🪐 A family of small models with 135M, 360M, and 1.7B parameters, trained on a new high-quality dataset. | smollm](https://ollama.com/library/smollm)
 * [ |  | A new small reasoning model fine-tuned from the Qwen 2.5 3B Instruct model. | smallthinker](https://ollama.com/library/smallthinker)
 * [This guide walks you through setting up a lightweight Large Language Model (LLM) on a Raspberry Pi Zero 2 W. We’ll use Raspberry Pi OS (Legacy, 64-bit) Lite, optimize the Pi for better performance, and install the Ollama application to run the model. | Global navigation | Navigation Menu | Gilzone/Installing-a-LLM-on-Raspberry-Pi-Zero-2-W: This guide walks you through setting up a lightweight Large Language Model (LLM) on a Raspberry Pi Zero 2 W. We’ll use Raspberry Pi OS (Legacy, 64-bit) Lite, optimize the Pi for better performance, and install the Ollama application to run the model.](https://github.com/Gilzone/Installing-a-LLM-on-Raspberry-Pi-Zero-2-W)
