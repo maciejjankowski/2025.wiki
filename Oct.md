@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Install CockroachDB on Mac | Product | Install CockroachDB on Mac](https://www.cockroachlabs.com/docs/stable/install-cockroachdb-mac.html)
 * [ | Lightning Fast,
 Open Source Search | The Open Source Alternative To Algolia | Typesense | Open Source Alternative to Algolia + Pinecone](https://typesense.org/?gad_source=1&gad_campaignid=19891117365)
 * [ | Accessibility links |  | how to build a vector database for rag - Google Search](https://www.google.com/search?q=how+to+build+a+vector+database+for+rag&oq=how+to+build+a+vec&gs_lcrp=EgZjaHJvbWUqBwgDEAAYgAQyBggAEEUYOTIHCAEQABiABDIHCAIQABiABDIHCAMQABiABDIHCAQQABiABDIICAUQABgWGB4yCAgGEAAYFhgeMggIBxAAGBYYHjIICAgQABgWGB4yBggJEC4YQNIBCDYzODNqMGoxqAIAsAIA&sourceid=chrome&ie=UTF-8)
