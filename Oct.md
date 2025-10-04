@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Creating a Vector Database for RAG | Retrieval Augmented Generation (RAG) | Creating a Vector Database for RAG | by Praveen NG | Medium](https://praveenng.medium.com/creating-a-vector-database-for-rag-471aca771bce)
 * [ | Install CockroachDB on Mac | Product | Install CockroachDB on Mac](https://www.cockroachlabs.com/docs/stable/install-cockroachdb-mac.html)
 * [ | Lightning Fast,
 Open Source Search | The Open Source Alternative To Algolia | Typesense | Open Source Alternative to Algolia + Pinecone](https://typesense.org/?gad_source=1&gad_campaignid=19891117365)
