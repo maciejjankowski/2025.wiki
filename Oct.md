@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Olga Gurgul | Senior Fullstack Software Engineer - Global Automation Team | Senior Fullstack Software Engineer - Global Automation Team • emagine Portal](https://portal.emagine.org/jobs/170911/senior-fullstack-software-engineer-global-automation-team)
 * [ |  | Komentarze
       1 | (41) Skyrocket your Business with BAD | EN - YouTube](https://www.youtube.com/watch?v=DX2gZZRM-JE)
 * [ |  | Stable Code 3B is a coding model with instruct and code completion variants on par with models such as Code Llama 7B that are 2.5x larger. | stable-code](https://ollama.com/library/stable-code)
