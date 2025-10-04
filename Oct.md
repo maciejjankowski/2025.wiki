@@ -1,5 +1,9 @@
 worth checking:
 
+
+
+* [ | 90% | Setting it in Context | 90% | Armin Ronacher's Thoughts and Writings](https://lucumr.pocoo.org/2025/9/29/90-percent/)
+
 * [ | LLAMA.CPP GUIDE - RUNNING LLMS LOCALLY, ON ANY HARDWARE, FROM SCRATCH | TABLE OF CONTENTS | llama.cpp guide - Running LLMs locally, on any hardware, from scratch ::](https://blog.steelph0enix.dev/posts/llama-cpp-guide/)
 * [ | 10,000 Pushups And Other Silly Exercise Quests That Changed My Life | January, 2025 - The Pushup Tracker | 10,000 Pushups And Other Silly Exercise Quests That Changed My Life | W. Jason Gilmore](https://wjgilmore.com/articles/10000-pushups)
 * [Open-source search and retrieval database for AI applications. | Global navigation | Navigation Menu | chroma-core/chroma: Open-source search and retrieval database for AI applications.](https://github.com/chroma-core/chroma)
