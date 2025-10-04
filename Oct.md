@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  | A lightweight chat model allowing accurate, and responsive output without requiring high-end hardware. | stablelm-zephyr](https://ollama.com/library/stablelm-zephyr)
 * [ | 🌔 moondream 2 | moondream2 is a small vision language model designed to run efficiently on edge devices. | moondream](https://ollama.com/library/moondream)
 * [ |  | 🪐 A family of small models with 135M, 360M, and 1.7B parameters, trained on a new high-quality dataset. | smollm](https://ollama.com/library/smollm)
 * [ |  | A new small reasoning model fine-tuned from the Qwen 2.5 3B Instruct model. | smallthinker](https://ollama.com/library/smallthinker)
