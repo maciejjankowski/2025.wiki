@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Accessibility links |  | how to build a vector database for rag - Google Search](https://www.google.com/search?q=how+to+build+a+vector+database+for+rag&oq=how+to+build+a+vec&gs_lcrp=EgZjaHJvbWUqBwgDEAAYgAQyBggAEEUYOTIHCAEQABiABDIHCAIQABiABDIHCAMQABiABDIHCAQQABiABDIICAUQABgWGB4yCAgGEAAYFhgeMggIBxAAGBYYHjIICAgQABgWGB4yBggJEC4YQNIBCDYzODNqMGoxqAIAsAIA&sourceid=chrome&ie=UTF-8)
 * [ | Olga Gurgul | Senior Fullstack Software Engineer - Global Automation Team | Senior Fullstack Software Engineer - Global Automation Team • emagine Portal](https://portal.emagine.org/jobs/170911/senior-fullstack-software-engineer-global-automation-team)
 * [ |  | Komentarze
       1 | (41) Skyrocket your Business with BAD | EN - YouTube](https://www.youtube.com/watch?v=DX2gZZRM-JE)
