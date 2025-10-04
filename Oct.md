@@ -1,5 +1,6 @@
 worth checking:
 
+* [Open-source search and retrieval database for AI applications. | Global navigation | Navigation Menu | chroma-core/chroma: Open-source search and retrieval database for AI applications.](https://github.com/chroma-core/chroma)
 * [ | Creating a Vector Database for RAG | Retrieval Augmented Generation (RAG) | Creating a Vector Database for RAG | by Praveen NG | Medium](https://praveenng.medium.com/creating-a-vector-database-for-rag-471aca771bce)
 * [ | Install CockroachDB on Mac | Product | Install CockroachDB on Mac](https://www.cockroachlabs.com/docs/stable/install-cockroachdb-mac.html)
 * [ | Lightning Fast,
