@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Building a tiny fully local AI agent desk toy | Nothing leaves the Pi | Building a tiny fully local AI agent desk toy - Simone's Blog](https://blog.simone.computer/an-agent-desktoy)
 * [ | People with iPhone pros (/wLiDar)do you use it as a 3d scanner ? | VIEW POST IN | People with iPhone pros (/wLiDar)do you use it as a 3d scanner ? : r/3Dprinting](https://www.reddit.com/r/3Dprinting/comments/17qla2t/people_with_iphone_pros_wlidardo_you_use_it_as_a/)
 
 
