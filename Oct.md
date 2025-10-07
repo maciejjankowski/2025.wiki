@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Introducing CodeMender: an AI agent for code security | Build with our next generation AI systems | Introducing CodeMender: an AI agent for code security - Google DeepMind](https://deepmind.google/discover/blog/introducing-codemender-an-ai-agent-for-code-security/)
 * [ | 357 | LESSWRONG | When Money Is Abundant, Knowledge Is The Real Wealth — LessWrong](https://www.lesswrong.com/posts/wEebEiPpEwjYvnyqq/when-money-is-abundant-knowledge-is-the-real-wealth)
 * [ | noxinc
 /
