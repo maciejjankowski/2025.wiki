@@ -1,0 +1,43 @@
+worth checking:
+
+* [ | How to drop the ball in your life without letting anyone down (including you) | SUBSCRIBE TO THE TED TALKS DAILY NEWSLETTER | How to drop the ball in your life without letting anyone down (including you) |](https://ideas.ted.com/how-to-drop-the-ball-in-your-life-without-letting-anyone-down-including-you/?utm_source=facebook.com)
+* [ | Introducing CodeMender: an AI agent for code security | Build with our next generation AI systems | Introducing CodeMender: an AI agent for code security - Google DeepMind](https://deepmind.google/discover/blog/introducing-codemender-an-ai-agent-for-code-security/)
+* [ | 357 | LESSWRONG | When Money Is Abundant, Knowledge Is The Real Wealth — LessWrong](https://www.lesswrong.com/posts/wEebEiPpEwjYvnyqq/when-money-is-abundant-knowledge-is-the-real-wealth)
+* [ | noxinc
+/
+bitnet_b1_58-large-Q5_K_M-GGUF 
+like
+0 | Use with llama.cpp | noxinc/bitnet_b1_58-large-Q5_K_M-GGUF · Hugging Face](https://huggingface.co/noxinc/bitnet_b1_58-large-Q5_K_M-GGUF)
+* [ | Building a tiny fully local AI agent desk toy | Nothing leaves the Pi | Building a tiny fully local AI agent desk toy - Simone's Blog](https://blog.simone.computer/an-agent-desktoy)
+* [ | People with iPhone pros (/wLiDar)do you use it as a 3d scanner ? | VIEW POST IN | People with iPhone pros (/wLiDar)do you use it as a 3d scanner ? : r/3Dprinting](https://www.reddit.com/r/3Dprinting/comments/17qla2t/people_with_iphone_pros_wlidardo_you_use_it_as_a/)
+
+
+* [ | 90% | Setting it in Context | 90% | Armin Ronacher's Thoughts and Writings](https://lucumr.pocoo.org/2025/9/29/90-percent/)
+
+* [ | LLAMA.CPP GUIDE - RUNNING LLMS LOCALLY, ON ANY HARDWARE, FROM SCRATCH | TABLE OF CONTENTS | llama.cpp guide - Running LLMs locally, on any hardware, from scratch ::](https://blog.steelph0enix.dev/posts/llama-cpp-guide/)
+* [ | 10,000 Pushups And Other Silly Exercise Quests That Changed My Life | January, 2025 - The Pushup Tracker | 10,000 Pushups And Other Silly Exercise Quests That Changed My Life | W. Jason Gilmore](https://wjgilmore.com/articles/10000-pushups)
+* [Open-source search and retrieval database for AI applications. | Global navigation | Navigation Menu | chroma-core/chroma: Open-source search and retrieval database for AI applications.](https://github.com/chroma-core/chroma)
+* [ | Creating a Vector Database for RAG | Retrieval Augmented Generation (RAG) | Creating a Vector Database for RAG | by Praveen NG | Medium](https://praveenng.medium.com/creating-a-vector-database-for-rag-471aca771bce)
+* [ | Install CockroachDB on Mac | Product | Install CockroachDB on Mac](https://www.cockroachlabs.com/docs/stable/install-cockroachdb-mac.html)
+* [ | Lightning Fast,
+Open Source Search | The Open Source Alternative To Algolia | Typesense | Open Source Alternative to Algolia + Pinecone](https://typesense.org/?gad_source=1&gad_campaignid=19891117365)
+* [ | Accessibility links |  | how to build a vector database for rag - Google Search](https://www.google.com/search?q=how+to+build+a+vector+database+for+rag&oq=how+to+build+a+vec&gs_lcrp=EgZjaHJvbWUqBwgDEAAYgAQyBggAEEUYOTIHCAEQABiABDIHCAIQABiABDIHCAMQABiABDIHCAQQABiABDIICAUQABgWGB4yCAgGEAAYFhgeMggIBxAAGBYYHjIICAgQABgWGB4yBggJEC4YQNIBCDYzODNqMGoxqAIAsAIA&sourceid=chrome&ie=UTF-8)
+* [ | Olga Gurgul | Senior Fullstack Software Engineer - Global Automation Team | Senior Fullstack Software Engineer - Global Automation Team • emagine Portal](https://portal.emagine.org/jobs/170911/senior-fullstack-software-engineer-global-automation-team)
+* [ |  | Komentarze
+      1 | (41) Skyrocket your Business with BAD | EN - YouTube](https://www.youtube.com/watch?v=DX2gZZRM-JE)
+* [ |  | Stable Code 3B is a coding model with instruct and code completion variants on par with models such as Code Llama 7B that are 2.5x larger. | stable-code](https://ollama.com/library/stable-code)
+* [ |  | A lightweight chat model allowing accurate, and responsive output without requiring high-end hardware. | stablelm-zephyr](https://ollama.com/library/stablelm-zephyr)
+* [ | 🌔 moondream 2 | moondream2 is a small vision language model designed to run efficiently on edge devices. | moondream](https://ollama.com/library/moondream)
+* [ |  | 🪐 A family of small models with 135M, 360M, and 1.7B parameters, trained on a new high-quality dataset. | smollm](https://ollama.com/library/smollm)
+* [ |  | A new small reasoning model fine-tuned from the Qwen 2.5 3B Instruct model. | smallthinker](https://ollama.com/library/smallthinker)
+* [This guide walks you through setting up a lightweight Large Language Model (LLM) on a Raspberry Pi Zero 2 W. We’ll use Raspberry Pi OS (Legacy, 64-bit) Lite, optimize the Pi for better performance, and install the Ollama application to run the model. | Global navigation | Navigation Menu | Gilzone/Installing-a-LLM-on-Raspberry-Pi-Zero-2-W: This guide walks you through setting up a lightweight Large Language Model (LLM) on a Raspberry Pi Zero 2 W. We’ll use Raspberry Pi OS (Legacy, 64-bit) Lite, optimize the Pi for better performance, and install the Ollama application to run the model.](https://github.com/Gilzone/Installing-a-LLM-on-Raspberry-Pi-Zero-2-W)
+* [ | psychedelirium |  | Aphantasia and Psychedelics - psychedelirium](https://psychedelirium.substack.com/p/aphantasia-and-psychedelics)
+
+
+* [ |  |  | The 28 AI tools I wish existed](https://sharif.io/28-ideas-2025)
+
+
+
+* [ | Computer Science > Computation and Language | quick links | [2509.22906] Extract-0: A Specialized Language Model for Document Information Extraction](https://arxiv.org/abs/2509.22906)
+
+* [ | Cicada |  | 50 Things I Know - by Rebecca Dai - Cicada](https://rebeccadai.substack.com/p/50-things-i-know)
