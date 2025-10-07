@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | 357 | LESSWRONG | When Money Is Abundant, Knowledge Is The Real Wealth — LessWrong](https://www.lesswrong.com/posts/wEebEiPpEwjYvnyqq/when-money-is-abundant-knowledge-is-the-real-wealth)
 * [ | noxinc
 /
 bitnet_b1_58-large-Q5_K_M-GGUF 
