@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Obudowa do wyświetlacza e-Paper E-Ink 7,5" - Waveshare 16089 | OPIS | Obudowa do wyświetlacza e-Paper E-Ink 7,5" - Waveshare 16089 - sklep Kamami](https://kamami.pl/obudowy-do-wyswietlaczy/588607-75inch-e-paper-case-obudowa-do-wyswietlacza-epaper-75-5906623422708.html)
 * [ | How to drop the ball in your life without letting anyone down (including you) | SUBSCRIBE TO THE TED TALKS DAILY NEWSLETTER | How to drop the ball in your life without letting anyone down (including you) |](https://ideas.ted.com/how-to-drop-the-ball-in-your-life-without-letting-anyone-down-including-you/?utm_source=facebook.com)
 * [ | Introducing CodeMender: an AI agent for code security | Build with our next generation AI systems | Introducing CodeMender: an AI agent for code security - Google DeepMind](https://deepmind.google/discover/blog/introducing-codemender-an-ai-agent-for-code-security/)
 * [ | 357 | LESSWRONG | When Money Is Abundant, Knowledge Is The Real Wealth — LessWrong](https://www.lesswrong.com/posts/wEebEiPpEwjYvnyqq/when-money-is-abundant-knowledge-is-the-real-wealth)
