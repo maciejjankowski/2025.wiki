@@ -1,5 +1,6 @@
 worth checking:
 
+* [On-device TTS model by Neuphonic | Global navigation | Navigation Menu | neuphonic/neutts-air: On-device TTS model by Neuphonic](https://github.com/neuphonic/neutts-air)
 * [ | Can I Give You Some Advice? | Unravel the biggest ideas in science today. Become a more curious you. | Can I Give You Some Advice?](https://nautil.us/can-i-give-you-some-advice-1237219/)
 * [ | Dark Patterns: Buying a Bahncard at Deutsche Bahn | Contacting Deutsche Bahn Support | Dark Patterns: Buying a Bahncard at Deutsche Bahn - Ketzu.net](https://www.ketzu.net/dark-patterns-buying-a-bahncard-at-deutsche-bahn/)
 * [ | Deloitte to pay money back to Albanese government after using AI in $440,000 report | Support the Guardian | Deloitte to pay money back to Albanese government after using AI in $440,000 report | Australian politics | The Guardian](https://www.theguardian.com/australia-news/2025/oct/06/deloitte-to-pay-money-back-to-albanese-government-after-using-ai-in-440000-report)
