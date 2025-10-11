@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  |  | CLAVIER-36](https://clavier36.com/p/LtZDdcRP3haTWHErgvdM)
+
+
+
 * [ | Psychiatra: Osoby z ADHD to mistrzowie kryzysu. Nie tylko radzą sobie świetnie, często ratują życie | Osoby z ADHD – mistrzowie kryzysu | Psychiatra: Osoby z ADHD to mistrzowie kryzysu. Często ratują życie | naTemat.pl](https://natemat.pl/613211,psychiatra-osoby-z-adhd-to-mistrzowie-kryzysu-czesto-ratuja-zycie)
 
 * [ | How To Figure Out What You're Not Good At | Top level navigation menu | How To Figure Out What You're Not Good At](https://blog.martin-haehnel.de/2025/10/07/how-to-figure-out-what-you-re-not-good-at/)
