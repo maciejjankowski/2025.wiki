@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Deloitte to pay money back to Albanese government after using AI in $440,000 report | Support the Guardian | Deloitte to pay money back to Albanese government after using AI in $440,000 report | Australian politics | The Guardian](https://www.theguardian.com/australia-news/2025/oct/06/deloitte-to-pay-money-back-to-albanese-government-after-using-ai-in-440000-report)
 
 
 * [ |  |  | CLAVIER-36](https://clavier36.com/p/LtZDdcRP3haTWHErgvdM)
