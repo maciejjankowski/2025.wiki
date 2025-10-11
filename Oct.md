@@ -1,5 +1,6 @@
 worth checking:
 
+- https://techcrunch.com/2025/10/02/after-nine-years-of-grinding-replit-finally-found-its-market-can-it-keep-it/
 * [ | Governance Cybernetics | 1. Hydrology: Water That Engineers Itself | All-Natural Geoengineering with Frank Herbert's Dune](https://www.governance.fyi/p/all-natural-geoengineering-with-frank)
 * [On-device TTS model by Neuphonic | Global navigation | Navigation Menu | neuphonic/neutts-air: On-device TTS model by Neuphonic](https://github.com/neuphonic/neutts-air)
 * [ | Can I Give You Some Advice? | Unravel the biggest ideas in science today. Become a more curious you. | Can I Give You Some Advice?](https://nautil.us/can-i-give-you-some-advice-1237219/)
