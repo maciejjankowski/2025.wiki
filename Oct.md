@@ -1,5 +1,9 @@
 worth checking:
 
+
+
+* [ | Psychiatra: Osoby z ADHD to mistrzowie kryzysu. Nie tylko radzą sobie świetnie, często ratują życie | Osoby z ADHD – mistrzowie kryzysu | Psychiatra: Osoby z ADHD to mistrzowie kryzysu. Często ratują życie | naTemat.pl](https://natemat.pl/613211,psychiatra-osoby-z-adhd-to-mistrzowie-kryzysu-czesto-ratuja-zycie)
+
 * [ | How To Figure Out What You're Not Good At | Top level navigation menu | How To Figure Out What You're Not Good At](https://blog.martin-haehnel.de/2025/10/07/how-to-figure-out-what-you-re-not-good-at/)
 * [ | Obudowa do wyświetlacza e-Paper E-Ink 7,5" - Waveshare 16089 | OPIS | Obudowa do wyświetlacza e-Paper E-Ink 7,5" - Waveshare 16089 - sklep Kamami](https://kamami.pl/obudowy-do-wyswietlaczy/588607-75inch-e-paper-case-obudowa-do-wyswietlacza-epaper-75-5906623422708.html)
 * [ | How to drop the ball in your life without letting anyone down (including you) | SUBSCRIBE TO THE TED TALKS DAILY NEWSLETTER | How to drop the ball in your life without letting anyone down (including you) |](https://ideas.ted.com/how-to-drop-the-ball-in-your-life-without-letting-anyone-down-including-you/?utm_source=facebook.com)
