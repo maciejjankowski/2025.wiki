@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Chunking and Embedding Strategies in RAG: A Guide to Optimizing Retrieval-Augmented Generation | Get Tahir Saeed’s stories in your inbox | Chunking and Embedding Strategies in RAG: A Guide to Optimizing Retrieval-Augmented Generation | by Tahir Saeed | Medium](https://medium.com/@tahir.saeed_46137/chunking-and-embedding-strategies-in-rag-a-guide-to-optimizing-retrieval-augmented-generation-7c95432423b1)
 * [ | Superpowers: How I'm using coding agents in October 2025 | Top level navigation menu | Superpowers: How I'm using coding agents in October 2025](https://blog.fsck.com/2025/10/09/superpowers/)
 * [No description, website, or topics provided. | Global navigation | Navigation Menu | microsoft/amplifier](https://github.com/microsoft/amplifier)
 * [Anthropic's Interactive Prompt Engineering Tutorial | Global navigation | Navigation Menu | anthropics/prompt-eng-interactive-tutorial: Anthropic's Interactive Prompt Engineering Tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial)
