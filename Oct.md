@@ -1,5 +1,6 @@
 worth checking:
 
+* [No description, website, or topics provided. | Global navigation | Navigation Menu | microsoft/amplifier](https://github.com/microsoft/amplifier)
 * [Anthropic's Interactive Prompt Engineering Tutorial | Global navigation | Navigation Menu | anthropics/prompt-eng-interactive-tutorial: Anthropic's Interactive Prompt Engineering Tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial)
 - https://techcrunch.com/2025/10/02/after-nine-years-of-grinding-replit-finally-found-its-market-can-it-keep-it/
 * [ | Governance Cybernetics | 1. Hydrology: Water That Engineers Itself | All-Natural Geoengineering with Frank Herbert's Dune](https://www.governance.fyi/p/all-natural-geoengineering-with-frank)
