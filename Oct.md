@@ -1,5 +1,6 @@
 worth checking:
 
+* [Free & Open-Source Invoice Generator – Live PDF Preview, No Sign-Up, 100% In-Browser. Includes a Stripe-style invoice template. | Global navigation | Navigation Menu | VladSez/easy-invoice-pdf: Free & Open-Source Invoice Generator – Live PDF Preview, No Sign-Up, 100% In-Browser. Includes a Stripe-style invoice template.](https://github.com/VladSez/easy-invoice-pdf)
 * [peer-2-peer that just works | Global navigation | Navigation Menu | n0-computer/iroh: peer-2-peer that just works](https://github.com/n0-computer/iroh)
 * [😎 Awesome lists about all kinds of interesting topics | Global navigation | Navigation Menu | sindresorhus/awesome: 😎 Awesome lists about all kinds of interesting topics](https://github.com/sindresorhus/awesome)
 * [🤖 Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI | Global navigation | Navigation Menu | sindresorhus/awesome-chatgpt: 🤖 Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI](https://github.com/sindresorhus/awesome-chatgpt)
