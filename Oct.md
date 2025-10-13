@@ -1,5 +1,6 @@
 worth checking:
 
+* [🤖 Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI | Global navigation | Navigation Menu | sindresorhus/awesome-chatgpt: 🤖 Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI](https://github.com/sindresorhus/awesome-chatgpt)
 * [Claude Code superpowers: core skills library | Global navigation | Navigation Menu | obra/superpowers: Claude Code superpowers: core skills library](https://github.com/obra/superpowers)
 * [PlayStation 4 emulator for Windows, Linux and macOS written in C++ | Global navigation | Navigation Menu | shadps4-emu/shadPS4: PlayStation 4 emulator for Windows, Linux and macOS written in C++](https://github.com/shadps4-emu/shadPS4)
 * [A complete operating system for microcontrollers like the ESP32, inspired by Android and iOS. | Global navigation | Navigation Menu | MicroPythonOS/MicroPythonOS: A complete operating system for microcontrollers like the ESP32, inspired by Android and iOS.](https://github.com/MicroPythonOS/MicroPythonOS)
