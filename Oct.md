@@ -1,5 +1,6 @@
 worth checking:
 
+* [peer-2-peer that just works | Global navigation | Navigation Menu | n0-computer/iroh: peer-2-peer that just works](https://github.com/n0-computer/iroh)
 * [😎 Awesome lists about all kinds of interesting topics | Global navigation | Navigation Menu | sindresorhus/awesome: 😎 Awesome lists about all kinds of interesting topics](https://github.com/sindresorhus/awesome)
 * [🤖 Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI | Global navigation | Navigation Menu | sindresorhus/awesome-chatgpt: 🤖 Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI](https://github.com/sindresorhus/awesome-chatgpt)
 * [Claude Code superpowers: core skills library | Global navigation | Navigation Menu | obra/superpowers: Claude Code superpowers: core skills library](https://github.com/obra/superpowers)
