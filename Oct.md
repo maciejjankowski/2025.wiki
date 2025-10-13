@@ -1,5 +1,6 @@
 worth checking:
 
+* [A complete operating system for microcontrollers like the ESP32, inspired by Android and iOS. | Global navigation | Navigation Menu | MicroPythonOS/MicroPythonOS: A complete operating system for microcontrollers like the ESP32, inspired by Android and iOS.](https://github.com/MicroPythonOS/MicroPythonOS)
 * [CLI tool to extract (meta)data from PDF and manipulate PDF files | Global navigation | Navigation Menu | py-pdf/pdfly: CLI tool to extract (meta)data from PDF and manipulate PDF files](https://github.com/py-pdf/pdfly)
 * [ | Padded Inputs | TL;DR | Meta Superintelligence’s surprising first paper](https://paddedinputs.substack.com/p/meta-superintelligences-surprising)
 * [ |  |  | Ask HN: Abandoned/dead projects you think died before their time and why? | Hacker News](https://news.ycombinator.com/item?id=45553132)
