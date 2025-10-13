@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  | Nobody cares | "Fuck you" companies - by Mert Deveci - Founding Mode](https://aimode.substack.com/p/fuck-you-companies)
 * [Lightweight coding agent that runs in your terminal | Global navigation | Navigation Menu | openai/codex: Lightweight coding agent that runs in your terminal](https://github.com/openai/codex)
 * [openai.github.io/chatkit-js/ | Global navigation | Navigation Menu | openai/chatkit-js](https://github.com/openai/chatkit-js)
 * [GitHub Copilot coding adventures | Global navigation | Navigation Menu | microsoft/CopilotAdventures: GitHub Copilot coding adventures](https://github.com/microsoft/CopilotAdventures)
