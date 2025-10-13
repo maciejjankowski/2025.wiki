@@ -1,5 +1,6 @@
 worth checking:
 
+* [CLI tool to extract (meta)data from PDF and manipulate PDF files | Global navigation | Navigation Menu | py-pdf/pdfly: CLI tool to extract (meta)data from PDF and manipulate PDF files](https://github.com/py-pdf/pdfly)
 * [ | Padded Inputs | TL;DR | Meta Superintelligence’s surprising first paper](https://paddedinputs.substack.com/p/meta-superintelligences-surprising)
 * [ |  |  | Ask HN: Abandoned/dead projects you think died before their time and why? | Hacker News](https://news.ycombinator.com/item?id=45553132)
 * [ | Chunking and Embedding Strategies in RAG: A Guide to Optimizing Retrieval-Augmented Generation | Get Tahir Saeed’s stories in your inbox | Chunking and Embedding Strategies in RAG: A Guide to Optimizing Retrieval-Augmented Generation | by Tahir Saeed | Medium](https://medium.com/@tahir.saeed_46137/chunking-and-embedding-strategies-in-rag-a-guide-to-optimizing-retrieval-augmented-generation-7c95432423b1)
