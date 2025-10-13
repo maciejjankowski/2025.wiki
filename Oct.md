@@ -1,5 +1,6 @@
 worth checking:
 
+* [GitHub Copilot coding adventures | Global navigation | Navigation Menu | microsoft/CopilotAdventures: GitHub Copilot coding adventures](https://github.com/microsoft/CopilotAdventures)
 * [Free & Open-Source Invoice Generator – Live PDF Preview, No Sign-Up, 100% In-Browser. Includes a Stripe-style invoice template. | Global navigation | Navigation Menu | VladSez/easy-invoice-pdf: Free & Open-Source Invoice Generator – Live PDF Preview, No Sign-Up, 100% In-Browser. Includes a Stripe-style invoice template.](https://github.com/VladSez/easy-invoice-pdf)
 * [peer-2-peer that just works | Global navigation | Navigation Menu | n0-computer/iroh: peer-2-peer that just works](https://github.com/n0-computer/iroh)
 * [😎 Awesome lists about all kinds of interesting topics | Global navigation | Navigation Menu | sindresorhus/awesome: 😎 Awesome lists about all kinds of interesting topics](https://github.com/sindresorhus/awesome)
