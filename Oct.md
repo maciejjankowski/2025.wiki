@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Simon Willison’s Weblog | Recent articles | nanochat](https://simonwillison.net/2025/Oct/13/nanochat/)
 * [ |  | Nobody cares | "Fuck you" companies - by Mert Deveci - Founding Mode](https://aimode.substack.com/p/fuck-you-companies)
 * [Lightweight coding agent that runs in your terminal | Global navigation | Navigation Menu | openai/codex: Lightweight coding agent that runs in your terminal](https://github.com/openai/codex)
 * [openai.github.io/chatkit-js/ | Global navigation | Navigation Menu | openai/chatkit-js](https://github.com/openai/chatkit-js)
