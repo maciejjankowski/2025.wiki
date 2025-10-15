@@ -1,5 +1,7 @@
 worth checking:
 
+* [ | Prompt Guide | ​
+System Prompt | Prompt Guide - Perplexity](https://docs.perplexity.ai/guides/prompt-guide)
 * [ | Why your boss isn't worried about AI | Boyd's Blog | Why your boss isn't worried about AI](https://boydkane.com/essays/boss)
 * [ | Hacking the Humane Ai Pin | Shutdown announcement | Hacking the Humane Ai Pin | Adam Gastineau's Writings](https://writings.agg.im/posts/hacking_ai_pin/)
 * [ | The Fastest Access to Enterprise-Grade Cloud GPUs | Train & fine-tune models on a GPU cloud built for AI workloads | On-Demand GPU Cloud | Lambda, The Superintelligence Cloud](https://lambda.ai/service/gpu-cloud)
