@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | STEVE BLANK | Email Subscription | Steve Blank No Science, No Startups: The Innovation Engine We’re Switching Off](https://steveblank.com/2025/10/13/no-science-no-startups-the-unseen-engine-were-switching-off/)
 * [ | Simon Willison’s Weblog | Recent articles | nanochat](https://simonwillison.net/2025/Oct/13/nanochat/)
 * [ |  | Nobody cares | "Fuck you" companies - by Mert Deveci - Founding Mode](https://aimode.substack.com/p/fuck-you-companies)
 * [Lightweight coding agent that runs in your terminal | Global navigation | Navigation Menu | openai/codex: Lightweight coding agent that runs in your terminal](https://github.com/openai/codex)
