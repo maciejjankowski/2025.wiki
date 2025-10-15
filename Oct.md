@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | The Fastest Access to Enterprise-Grade Cloud GPUs | Train & fine-tune models on a GPU cloud built for AI workloads | On-Demand GPU Cloud | Lambda, The Superintelligence Cloud](https://lambda.ai/service/gpu-cloud)
 * [ |  |  | ADS-B Massive Visualizer](https://adsb.exposed/?dataset=Planes&zoom=2&lat=53.6407&lng=1.4063&query=8be2afcc19d446b884b0b226aba8123a)
 * [The best ChatGPT that $100 can buy. | Global navigation | Navigation Menu | karpathy/nanochat: The best ChatGPT that $100 can buy.](https://github.com/karpathy/nanochat)
 * [ | STEVE BLANK | Email Subscription | Steve Blank No Science, No Startups: The Innovation Engine We’re Switching Off](https://steveblank.com/2025/10/13/no-science-no-startups-the-unseen-engine-were-switching-off/)
