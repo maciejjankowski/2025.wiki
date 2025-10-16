@@ -1,5 +1,7 @@
 worth checking:
 
+* [ | Pricing
+Affordable & Simple Pricing | Not Sure Yet? Here’s Why Shortform Is Worth It | Pricing | Shortform - The World's Best Book Summaries](https://www.shortform.com/pricing)
 * [ | Prompt Guide | ​
 System Prompt | Prompt Guide - Perplexity](https://docs.perplexity.ai/guides/prompt-guide)
 * [ | Why your boss isn't worried about AI | Boyd's Blog | Why your boss isn't worried about AI](https://boydkane.com/essays/boss)
