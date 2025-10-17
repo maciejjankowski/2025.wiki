@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Ambi | Relax, focus and sleep with ambient soundscapes | Ambi](https://ambisounds.app/)
 * [ | Pricing
 Affordable & Simple Pricing | Not Sure Yet? Here’s Why Shortform Is Worth It | Pricing | Shortform - The World's Best Book Summaries](https://www.shortform.com/pricing)
 * [ | Prompt Guide | ​
