@@ -1,5 +1,7 @@
 worth checking:
 
+* [ | The Python stack to build
+web apps at light speed | Truly full stack to let you focus on building | Hyperflask](https://hyperflask.dev/)
 * [Full stack web framework | Global navigation | Navigation Menu | hyperflask/hyperflask: Full stack web framework](https://github.com/hyperflask/hyperflask)
 * [ | Introducing Claude Haiku 4.5 | Benchmarks | Introducing Claude Haiku 4.5 \ Anthropic](https://www.anthropic.com/news/claude-haiku-4-5)
 * [ | Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl | Topics | Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)
