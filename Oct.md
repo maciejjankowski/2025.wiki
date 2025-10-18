@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Introducing Agent Skills | How Skills work | Claude Skills: Customize AI for your workflows \ Anthropic](https://www.anthropic.com/news/skills)
 * [Code examples for the book https://leanpub.com/cognitive-computing | Global navigation | Navigation Menu | mark-watson/cognitive-computing-book: Code examples for the book https://leanpub.com/cognitive-computing](https://github.com/mark-watson/cognitive-computing-book)
 * [Examples from my book "Scripting Intelligence: Web 3.0 Information Gathering and Processing" | Global navigation | Navigation Menu | mark-watson/scripting-intelligence-book-examples: Examples from my book "Scripting Intelligence: Web 3.0 Information Gathering and Processing"](https://github.com/mark-watson/scripting-intelligence-book-examples)
 * [Create contexts for one-shot LLM prompts from large samples of text | Global navigation | Navigation Menu | mark-watson/auto_context: Create contexts for one-shot LLM prompts from large samples of text](https://github.com/mark-watson/auto_context)
