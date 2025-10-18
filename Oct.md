@@ -1,5 +1,6 @@
 worth checking:
 
+* [Examples from my book "Scripting Intelligence: Web 3.0 Information Gathering and Processing" | Global navigation | Navigation Menu | mark-watson/scripting-intelligence-book-examples: Examples from my book "Scripting Intelligence: Web 3.0 Information Gathering and Processing"](https://github.com/mark-watson/scripting-intelligence-book-examples)
 * [Create contexts for one-shot LLM prompts from large samples of text | Global navigation | Navigation Menu | mark-watson/auto_context: Create contexts for one-shot LLM prompts from large samples of text](https://github.com/mark-watson/auto_context)
 * [ | Global navigation | Navigation Menu | mark-watson (mark-watson) / Repositories](https://github.com/mark-watson?tab=repositories)
 * [ |  | Table of Contents | Read Practical Artificial Intelligence Development With Racket | Leanpub](https://leanpub.com/racket-ai/read)
