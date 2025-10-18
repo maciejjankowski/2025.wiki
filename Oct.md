@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  | Table of Contents | Read Practical Artificial Intelligence Development With Racket | Leanpub](https://leanpub.com/racket-ai/read)
 * [ | Kilo Code Blog | What Makes Haiku 4.5 Special | Haiku 4.5: Sonnet 4 performance, 3x cheaper (now available in Kilo Code)](https://blog.kilocode.ai/p/haiku-45-sonnet-4-performance-3x)
 * [ | Simon Willison’s Weblog | Claude Skills are awesome, maybe a bigger deal than MCP | Claude Skills are awesome, maybe a bigger deal than MCP](https://simonwillison.net/2025/Oct/16/claude-skills/)
 * [ | Codex is Live in Zed | On This Page | Codex is Live in Zed — Zed's Blog](https://zed.dev/blog/codex-is-live-in-zed)
