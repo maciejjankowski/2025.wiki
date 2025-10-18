@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Codex is Live in Zed | On This Page | Codex is Live in Zed — Zed's Blog](https://zed.dev/blog/codex-is-live-in-zed)
 
 
 * [ | A visual introduction to machine learning | First, some intuition | A visual introduction to machine learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/)
