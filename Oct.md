@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | I Switched From Ollama And LM Studio To llama.cpp And Absolutely Loving It | My struggle with running local AI models | I Switched From Ollama And LM Studio To llama.cpp And Absolutely Loving It](https://itsfoss.com/llama-cpp/)
 * [ | The Python stack to build
 web apps at light speed | Truly full stack to let you focus on building | Hyperflask](https://hyperflask.dev/)
 * [Full stack web framework | Global navigation | Navigation Menu | hyperflask/hyperflask: Full stack web framework](https://github.com/hyperflask/hyperflask)
