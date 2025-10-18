@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |chat gpt blueprints ](https://cdn.beacons.ai/user_content/SV1GrsYa3sgpxpc80Bc7FWgJ6Jk2/store_files/a93a56e7-c75c-4bdd-8687-b0b596cf1119__91935464-c710-44e7-8a34-29c14ab92b37.pdf?t=1740739578919)
 * [ | Introducing Agent Skills | How Skills work | Claude Skills: Customize AI for your workflows \ Anthropic](https://www.anthropic.com/news/skills)
 * [Code examples for the book https://leanpub.com/cognitive-computing | Global navigation | Navigation Menu | mark-watson/cognitive-computing-book: Code examples for the book https://leanpub.com/cognitive-computing](https://github.com/mark-watson/cognitive-computing-book)
 * [Examples from my book "Scripting Intelligence: Web 3.0 Information Gathering and Processing" | Global navigation | Navigation Menu | mark-watson/scripting-intelligence-book-examples: Examples from my book "Scripting Intelligence: Web 3.0 Information Gathering and Processing"](https://github.com/mark-watson/scripting-intelligence-book-examples)
