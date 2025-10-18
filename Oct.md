@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Simon Willison’s Weblog | Claude Skills are awesome, maybe a bigger deal than MCP | Claude Skills are awesome, maybe a bigger deal than MCP](https://simonwillison.net/2025/Oct/16/claude-skills/)
 * [ | Codex is Live in Zed | On This Page | Codex is Live in Zed — Zed's Blog](https://zed.dev/blog/codex-is-live-in-zed)
 
 
