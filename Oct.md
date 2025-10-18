@@ -1,5 +1,6 @@
 worth checking:
 
+* [Create contexts for one-shot LLM prompts from large samples of text | Global navigation | Navigation Menu | mark-watson/auto_context: Create contexts for one-shot LLM prompts from large samples of text](https://github.com/mark-watson/auto_context)
 * [ | Global navigation | Navigation Menu | mark-watson (mark-watson) / Repositories](https://github.com/mark-watson?tab=repositories)
 * [ |  | Table of Contents | Read Practical Artificial Intelligence Development With Racket | Leanpub](https://leanpub.com/racket-ai/read)
 * [ | Kilo Code Blog | What Makes Haiku 4.5 Special | Haiku 4.5: Sonnet 4 performance, 3x cheaper (now available in Kilo Code)](https://blog.kilocode.ai/p/haiku-45-sonnet-4-performance-3x)
