@@ -1,5 +1,6 @@
 worth checking:
 
+* [📚 Freely available programming books | Global navigation | Navigation Menu | EbookFoundation/free-programming-books: :books: Freely available programming books](https://github.com/EbookFoundation/free-programming-books)
 * [ | How I Reversed Amazon's Kindle Web Obfuscation Because Their App Sucked | TL;DR | How I Reversed Amazon's Kindle Web Obfuscation Because Their App Sucked](https://blog.pixelmelt.dev/kindle-web-drm/)
 * [ |  |  | Why Racket? Why Lisp? | Butterick’s Practical Typography](https://practicaltypography.com/why-racket-why-lisp.html)
 * [ |chat gpt blueprints ](https://cdn.beacons.ai/user_content/SV1GrsYa3sgpxpc80Bc7FWgJ6Jk2/store_files/a93a56e7-c75c-4bdd-8687-b0b596cf1119__91935464-c710-44e7-8a34-29c14ab92b37.pdf?t=1740739578919)
