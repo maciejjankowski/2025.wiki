@@ -1,5 +1,6 @@
 worth checking:
 
+* [self healing or self correcting LLM experiments | Global navigation | Navigation Menu | mark-watson/SelfHealingLLM: self healing or self correcting LLM experiments](https://github.com/mark-watson/SelfHealingLLM)
 * [ | The Ultimate Tinnitus Neuromodulator | Presets | Tinnitus Neuromodulator — Free Tinnitus Masker](https://mynoise.net/NoiseMachines/neuromodulationTonesGenerator.php)
 * [📚 Freely available programming books | Global navigation | Navigation Menu | EbookFoundation/free-programming-books: :books: Freely available programming books](https://github.com/EbookFoundation/free-programming-books)
 * [ | How I Reversed Amazon's Kindle Web Obfuscation Because Their App Sucked | TL;DR | How I Reversed Amazon's Kindle Web Obfuscation Because Their App Sucked](https://blog.pixelmelt.dev/kindle-web-drm/)
