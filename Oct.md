@@ -1,5 +1,6 @@
 worth checking:
 
+* [Dr. TLA+ series - learn an algorithm and protocol, study a specification | Global navigation | Navigation Menu | tlaplus/DrTLAPlus: Dr. TLA+ series - learn an algorithm and protocol, study a specification](https://github.com/tlaplus/DrTLAPlus?tab=readme-ov-file)
 * [ | Install Lean | If VS Code has not opened automatically: | Install — Lean Lang](https://lean-lang.org/install/)
 * [self healing or self correcting LLM experiments | Global navigation | Navigation Menu | mark-watson/SelfHealingLLM: self healing or self correcting LLM experiments](https://github.com/mark-watson/SelfHealingLLM)
 * [ | The Ultimate Tinnitus Neuromodulator | Presets | Tinnitus Neuromodulator — Free Tinnitus Masker](https://mynoise.net/NoiseMachines/neuromodulationTonesGenerator.php)
