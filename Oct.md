@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | The Ultimate Tinnitus Neuromodulator | Presets | Tinnitus Neuromodulator — Free Tinnitus Masker](https://mynoise.net/NoiseMachines/neuromodulationTonesGenerator.php)
 * [📚 Freely available programming books | Global navigation | Navigation Menu | EbookFoundation/free-programming-books: :books: Freely available programming books](https://github.com/EbookFoundation/free-programming-books)
 * [ | How I Reversed Amazon's Kindle Web Obfuscation Because Their App Sucked | TL;DR | How I Reversed Amazon's Kindle Web Obfuscation Because Their App Sucked](https://blog.pixelmelt.dev/kindle-web-drm/)
 * [ |  |  | Why Racket? Why Lisp? | Butterick’s Practical Typography](https://practicaltypography.com/why-racket-why-lisp.html)
