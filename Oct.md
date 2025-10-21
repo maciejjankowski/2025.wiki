@@ -1,5 +1,6 @@
 worth checking:
 
+* [This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc | Global navigation | Navigation Menu | promptslab/Awesome-Prompt-Engineering: This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc](https://github.com/promptslab/Awesome-Prompt-Engineering)
 * [Free prompt engineering online course. ChatGPT and Midjourney tutorials are now included! | Global navigation | Navigation Menu | thinkingjimmy/Learning-Prompt: Free prompt engineering online course. ChatGPT and Midjourney tutorials are now included!](https://github.com/thinkingjimmy/Learning-Prompt)
 * [ | Swarms AI - Enterprise Multi-Agent Framework | Features | Swarms AI - Enterprise Multi-Agent Framework](https://www.swarms.ai/)
 * [The Enterprise-Grade Production-Ready Multi-Agent Orchestration Framework. Website: https://swarms.ai | Global navigation | Navigation Menu | kyegomez/swarms: The Enterprise-Grade Production-Ready Multi-Agent Orchestration Framework. Website: https://swarms.ai](https://github.com/kyegomez/swarms)
