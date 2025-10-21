@@ -1,5 +1,6 @@
 worth checking:
 
+* [Knowledge Graph Knowledge Graph Navigator text UI - see book "Loving Common Lisp, or the Savvy Programmer's Secret Weapon" | Global navigation | Navigation Menu | mark-watson/kgn-text-ui: Knowledge Graph Knowledge Graph Navigator text UI - see book "Loving Common Lisp, or the Savvy Programmer's Secret Weapon"](https://github.com/mark-watson/kgn-text-ui)
 * [A unified evaluation framework for large language models | Global navigation | Navigation Menu | microsoft/promptbench: A unified evaluation framework for large language models](https://github.com/microsoft/promptbench)
 * [Turn expensive prompts into cheap fine-tuned models | Global navigation | Navigation Menu | OpenPipe/OpenPipe: Turn expensive prompts into cheap fine-tuned models](https://github.com/OpenPipe/OpenPipe)
 * [An open-source visual programming environment for battle-testing prompts to LLMs. | Global navigation | Navigation Menu | ianarawjo/ChainForge: An open-source visual programming environment for battle-testing prompts to LLMs.](https://github.com/ianarawjo/ChainForge)
