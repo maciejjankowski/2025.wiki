@@ -1,5 +1,6 @@
 worth checking:
 
+* [Aim 💫 — An easy-to-use & supercharged open-source experiment tracker. | Global navigation | Navigation Menu | aimhubio/aim: Aim 💫 — An easy-to-use & supercharged open-source experiment tracker.](https://github.com/aimhubio/aim)
 * [A language model programming library. | Global navigation | Navigation Menu | MadcowD/ell: A language model programming library.](https://github.com/MadcowD/ell)
 * [ | Global navigation | Navigation Menu | NeoVertex1](https://github.com/NeoVertex1)
 * [A CLI tool to convert your codebase into a single LLM prompt with source tree, prompt templating, and token counting. | Global navigation | Navigation Menu | mufeedvh/code2prompt: A CLI tool to convert your codebase into a single LLM prompt with source tree, prompt templating, and token counting.](https://github.com/mufeedvh/code2prompt)
