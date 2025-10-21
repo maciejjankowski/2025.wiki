@@ -1,5 +1,6 @@
 worth checking:
 
+* [SuperPrompt is an attempt to engineer prompts that might help us understand AI agents. | Global navigation | Navigation Menu | NeoVertex1/SuperPrompt: SuperPrompt is an attempt to engineer prompts that might help us understand AI agents.](https://github.com/NeoVertex1/SuperPrompt)
 * [SuperPrompt is an attempt to engineer prompts that might help us understand AI agents. | Global navigation | Navigation Menu | maciejjankowski/SuperPrompt: SuperPrompt is an attempt to engineer prompts that might help us understand AI agents.](https://github.com/maciejjankowski/SuperPrompt)
 * [No description, website, or topics provided. | Global navigation | Navigation Menu | mark-watson/Racket-AI-book-code](https://github.com/mark-watson/Racket-AI-book-code)
 * [Example code for my book "LangChain Project Lab Book: Hooking Large Language Models Up to the Real World" https://leanpub.com/langchain | Global navigation | Navigation Menu | mark-watson/langchain-book-examples: Example code for my book "LangChain Project Lab Book: Hooking Large Language Models Up to the Real World" https://leanpub.com/langchain](https://github.com/mark-watson/langchain-book-examples)
