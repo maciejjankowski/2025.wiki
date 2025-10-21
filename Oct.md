@@ -1,5 +1,6 @@
 worth checking:
 
+* [A collection of GPT system prompts and various prompt injection/leaking knowledge. | Global navigation | Navigation Menu | LouisShark/chatgpt_system_prompt: A collection of GPT system prompts and various prompt injection/leaking knowledge.](https://github.com/LouisShark/chatgpt_system_prompt)
 * [Community-contributed instructions, prompts, and configurations to help you make the most of GitHub Copilot. | Global navigation | Navigation Menu | github/awesome-copilot: Community-contributed instructions, prompts, and configurations to help you make the most of GitHub Copilot.](https://github.com/github/awesome-copilot)
 * [Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring. | Global navigation | Navigation Menu | microsoft/promptflow: Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring.](https://github.com/microsoft/promptflow)
 * [Structured Outputs | Global navigation | Navigation Menu | dottxt-ai/outlines: Structured Outputs](https://github.com/dottxt-ai/outlines)
