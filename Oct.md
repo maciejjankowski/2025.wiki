@@ -1,5 +1,6 @@
 worth checking:
 
+* [A unified evaluation framework for large language models | Global navigation | Navigation Menu | microsoft/promptbench: A unified evaluation framework for large language models](https://github.com/microsoft/promptbench)
 * [Turn expensive prompts into cheap fine-tuned models | Global navigation | Navigation Menu | OpenPipe/OpenPipe: Turn expensive prompts into cheap fine-tuned models](https://github.com/OpenPipe/OpenPipe)
 * [An open-source visual programming environment for battle-testing prompts to LLMs. | Global navigation | Navigation Menu | ianarawjo/ChainForge: An open-source visual programming environment for battle-testing prompts to LLMs.](https://github.com/ianarawjo/ChainForge)
 * [Open-source tools for prompt testing and experimentation, with support for both LLMs (e.g. OpenAI, LLaMA) and vector databases (e.g. Chroma, Weaviate, LanceDB). | Global navigation | Navigation Menu | hegelai/prompttools: Open-source tools for prompt testing and experimentation, with support for both LLMs (e.g. OpenAI, LLaMA) and vector databases (e.g. Chroma, Weaviate, LanceDB).](https://github.com/hegelai/prompttools)
