@@ -1,5 +1,6 @@
 worth checking:
 
+* [Free prompt engineering online course. ChatGPT and Midjourney tutorials are now included! | Global navigation | Navigation Menu | thinkingjimmy/Learning-Prompt: Free prompt engineering online course. ChatGPT and Midjourney tutorials are now included!](https://github.com/thinkingjimmy/Learning-Prompt)
 * [ | Swarms AI - Enterprise Multi-Agent Framework | Features | Swarms AI - Enterprise Multi-Agent Framework](https://www.swarms.ai/)
 * [The Enterprise-Grade Production-Ready Multi-Agent Orchestration Framework. Website: https://swarms.ai | Global navigation | Navigation Menu | kyegomez/swarms: The Enterprise-Grade Production-Ready Multi-Agent Orchestration Framework. Website: https://swarms.ai](https://github.com/kyegomez/swarms)
 * [Aim 💫 — An easy-to-use & supercharged open-source experiment tracker. | Global navigation | Navigation Menu | aimhubio/aim: Aim 💫 — An easy-to-use & supercharged open-source experiment tracker.](https://github.com/aimhubio/aim)
