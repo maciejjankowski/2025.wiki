@@ -1,5 +1,6 @@
 worth checking:
 
+* [What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers? | Global navigation | Navigation Menu | humanlayer/12-factor-agents: What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?](https://github.com/humanlayer/12-factor-agents)
 * [Collection of extracted System Prompts from popular chatbots like ChatGPT, Claude & Gemini | Global navigation | Navigation Menu | asgeirtj/system_prompts_leaks: Collection of extracted System Prompts from popular chatbots like ChatGPT, Claude & Gemini](https://github.com/asgeirtj/system_prompts_leaks)
 
 * [Lean 4 programming language and theorem prover | Global navigation | Navigation Menu | leanprover/lean4: Lean 4 programming language and theorem prover](https://github.com/leanprover/lean4)
