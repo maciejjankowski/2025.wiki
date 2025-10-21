@@ -1,5 +1,6 @@
 worth checking:
 
+* [The Enterprise-Grade Production-Ready Multi-Agent Orchestration Framework. Website: https://swarms.ai | Global navigation | Navigation Menu | kyegomez/swarms: The Enterprise-Grade Production-Ready Multi-Agent Orchestration Framework. Website: https://swarms.ai](https://github.com/kyegomez/swarms)
 * [Aim 💫 — An easy-to-use & supercharged open-source experiment tracker. | Global navigation | Navigation Menu | aimhubio/aim: Aim 💫 — An easy-to-use & supercharged open-source experiment tracker.](https://github.com/aimhubio/aim)
 * [A language model programming library. | Global navigation | Navigation Menu | MadcowD/ell: A language model programming library.](https://github.com/MadcowD/ell)
 * [ | Global navigation | Navigation Menu | NeoVertex1](https://github.com/NeoVertex1)
