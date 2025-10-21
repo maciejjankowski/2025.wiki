@@ -1,5 +1,6 @@
 worth checking:
 
+* [Community-contributed instructions, prompts, and configurations to help you make the most of GitHub Copilot. | Global navigation | Navigation Menu | github/awesome-copilot: Community-contributed instructions, prompts, and configurations to help you make the most of GitHub Copilot.](https://github.com/github/awesome-copilot)
 * [Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring. | Global navigation | Navigation Menu | microsoft/promptflow: Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring.](https://github.com/microsoft/promptflow)
 * [Structured Outputs | Global navigation | Navigation Menu | dottxt-ai/outlines: Structured Outputs](https://github.com/dottxt-ai/outlines)
 * [What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers? | Global navigation | Navigation Menu | humanlayer/12-factor-agents: What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?](https://github.com/humanlayer/12-factor-agents)
