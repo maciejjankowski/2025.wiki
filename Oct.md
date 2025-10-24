@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Geoffrey Litt | Mind the autonomy slider | Code like a surgeon](https://www.geoffreylitt.com/2025/10/24/code-like-a-surgeon)
 * [ | Bringing memory to Claude | Memory built for work | Claude introduces memory for teams at work \ Anthropic](https://www.anthropic.com/news/memory)
 * [ | First Shape Found That Can’t Pass Through Itself | Saved Articles | First Shape Found That Can’t Pass Through Itself | Quanta Magazine](https://www.quantamagazine.org/first-shape-found-that-cant-pass-through-itself-20251024/)
 * [ |  | 7 Answers | google chrome - Prevent white screen before loading page in chromium? - Super User](https://superuser.com/questions/580228/prevent-white-screen-before-loading-page-in-chromium)
