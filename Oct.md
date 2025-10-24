@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Bringing memory to Claude | Memory built for work | Claude introduces memory for teams at work \ Anthropic](https://www.anthropic.com/news/memory)
 * [ | First Shape Found That Can’t Pass Through Itself | Saved Articles | First Shape Found That Can’t Pass Through Itself | Quanta Magazine](https://www.quantamagazine.org/first-shape-found-that-cant-pass-through-itself-20251024/)
 * [ |  | 7 Answers | google chrome - Prevent white screen before loading page in chromium? - Super User](https://superuser.com/questions/580228/prevent-white-screen-before-loading-page-in-chromium)
 * [ | Mark Watson - Full time open source developer and open content author. - AI Generalist and Consultant Specializing in Large Language Models, LangChain/Llama-Index Integrations, Deep Learning, the Semantic Web, and building large scale distributed systems. | Try out my iOS26 and iPad26 app for private LLM/AI chat: | Mark Watson: AI Practitioner and Author of 20+ AI Books | Mark Watson](https://markwatson.com/)
