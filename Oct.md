@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  | 7 Answers | google chrome - Prevent white screen before loading page in chromium? - Super User](https://superuser.com/questions/580228/prevent-white-screen-before-loading-page-in-chromium)
 * [ | Mark Watson - Full time open source developer and open content author. - AI Generalist and Consultant Specializing in Large Language Models, LangChain/Llama-Index Integrations, Deep Learning, the Semantic Web, and building large scale distributed systems. | Try out my iOS26 and iPad26 app for private LLM/AI chat: | Mark Watson: AI Practitioner and Author of 20+ AI Books | Mark Watson](https://markwatson.com/)
 * [SuperPrompt is an attempt to engineer prompts that might help us understand AI agents. | Global navigation | Navigation Menu | NeoVertex1/SuperPrompt: SuperPrompt is an attempt to engineer prompts that might help us understand AI agents.](https://github.com/NeoVertex1/SuperPrompt)
 * [SuperPrompt is an attempt to engineer prompts that might help us understand AI agents. | Global navigation | Navigation Menu | maciejjankowski/SuperPrompt: SuperPrompt is an attempt to engineer prompts that might help us understand AI agents.](https://github.com/maciejjankowski/SuperPrompt)
