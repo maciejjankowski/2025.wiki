@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Simon Willison’s Weblog | Living dangerously with Claude | Living dangerously with Claude](https://simonwillison.net/2025/Oct/22/living-dangerously-with-claude/)
 * [ | Geoffrey Litt | Mind the autonomy slider | Code like a surgeon](https://www.geoffreylitt.com/2025/10/24/code-like-a-surgeon)
 * [ | Bringing memory to Claude | Memory built for work | Claude introduces memory for teams at work \ Anthropic](https://www.anthropic.com/news/memory)
 * [ | First Shape Found That Can’t Pass Through Itself | Saved Articles | First Shape Found That Can’t Pass Through Itself | Quanta Magazine](https://www.quantamagazine.org/first-shape-found-that-cant-pass-through-itself-20251024/)
