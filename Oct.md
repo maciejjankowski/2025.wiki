@@ -1,5 +1,6 @@
 worth checking:
 
+* [A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container. | Search code, repositories, users, issues, pull requests... | Navigation Menu | anthropic-experimental/sandbox-runtime: A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.](https://github.com/anthropic-experimental/sandbox-runtime)
 * [ | The Missing Semester of Your CS Education | Acknowledgements | The Missing Semester of Your CS Education](https://missing.csail.mit.edu/)
 * [No description, website, or topics provided. | Search code, repositories, users, issues, pull requests... | Navigation Menu | apple/pico-banana-400k](https://github.com/apple/pico-banana-400k)
 * [ | Simon Willison’s Weblog | Living dangerously with Claude | Living dangerously with Claude](https://simonwillison.net/2025/Oct/22/living-dangerously-with-claude/)
