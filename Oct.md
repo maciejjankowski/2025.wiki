@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | The Missing Semester of Your CS Education | Acknowledgements | The Missing Semester of Your CS Education](https://missing.csail.mit.edu/)
 * [No description, website, or topics provided. | Search code, repositories, users, issues, pull requests... | Navigation Menu | apple/pico-banana-400k](https://github.com/apple/pico-banana-400k)
 * [ | Simon Willison’s Weblog | Living dangerously with Claude | Living dangerously with Claude](https://simonwillison.net/2025/Oct/22/living-dangerously-with-claude/)
 * [ | Geoffrey Litt | Mind the autonomy slider | Code like a surgeon](https://www.geoffreylitt.com/2025/10/24/code-like-a-surgeon)
