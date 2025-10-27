@@ -1,5 +1,6 @@
 worth checking:
 
+* [Depix is a PoC for a technique to recover plaintext from pixelized screenshots. | Search code, repositories, users, issues, pull requests... | Navigation Menu | spipm/Depixelization_poc: Depix is a PoC for a technique to recover plaintext from pixelized screenshots.](https://github.com/spipm/Depixelization_poc)
 * [ | Pluralistic: The mad king's digital killswitch (20 Oct 2025) | Post navigation | Pluralistic: The mad king’s digital killswitch (20 Oct 2025) – Pluralistic: Daily links from Cory Doctorow](https://pluralistic.net/2025/10/20/post-american-internet/#huawei-with-american-characteristics)
 * [A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container. | Search code, repositories, users, issues, pull requests... | Navigation Menu | anthropic-experimental/sandbox-runtime: A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.](https://github.com/anthropic-experimental/sandbox-runtime)
 * [ | The Missing Semester of Your CS Education | Acknowledgements | The Missing Semester of Your CS Education](https://missing.csail.mit.edu/)
