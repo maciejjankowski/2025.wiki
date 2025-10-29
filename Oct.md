@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [SuperPrompt is an attempt to engineer prompts that might help us understand AI agents. | Search code, repositories, users, issues, pull requests... | Navigation Menu | NeoVertex1/SuperPrompt: SuperPrompt is an attempt to engineer prompts that might help us understand AI agents.](https://github.com/NeoVertex1/SuperPrompt)
+
+
+
 * [ | Accessibility links |  | mac raspberry pi over usb network - Google Search](https://www.google.com/search?client=safari&rls=en&q=mac+raspberry+pi+over+usb+network&ie=UTF-8&oe=UTF-8)
 
 
