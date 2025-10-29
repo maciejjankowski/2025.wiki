@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Accessibility links |  | mac raspberry pi over usb network - Google Search](https://www.google.com/search?client=safari&rls=en&q=mac+raspberry+pi+over+usb+network&ie=UTF-8&oe=UTF-8)
+
+
+
 * [ | Intuitive RL: Intro to Advantage-Actor-Critic (A2C) | Read the free report now | Intuitive RL: Intro to Advantage-Actor-Critic (A2C) | HackerNoon](https://hackernoon.com/intuitive-rl-intro-to-advantage-actor-critic-a2c-4ff545978752)
 
 * [ | Can I Give You Some Advice? | Unravel the biggest ideas in science today. Become a more curious you. | Can I Give You Some Advice?](https://nautil.us/can-i-give-you-some-advice-1237219/)
