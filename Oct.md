@@ -1,5 +1,9 @@
 worth checking:
 
+
+
+* [ | Intuitive RL: Intro to Advantage-Actor-Critic (A2C) | Read the free report now | Intuitive RL: Intro to Advantage-Actor-Critic (A2C) | HackerNoon](https://hackernoon.com/intuitive-rl-intro-to-advantage-actor-critic-a2c-4ff545978752)
+
 * [ | Can I Give You Some Advice? | Unravel the biggest ideas in science today. Become a more curious you. | Can I Give You Some Advice?](https://nautil.us/can-i-give-you-some-advice-1237219/)
 * [ | The ADHD Doer newsletter | Korpoland: PwC | Jak robić biznes mając ADHD - by Mike Guzowski](https://hiperaktywnynewsletter.substack.com/p/jak-robic-biznes-majac-adhd?utm_campaign=post&utm_medium=web&triedRedirect=true)
 * [Claude Code Skill for browser automation with Playwright. Model-invoked - Claude autonomously writes and executes custom automation for testing and validation. | Search code, repositories, users, issues, pull requests... | Navigation Menu | lackeyjb/playwright-skill: Claude Code Skill for browser automation with Playwright. Model-invoked - Claude autonomously writes and executes custom automation for testing and validation.](https://github.com/lackeyjb/playwright-skill)
