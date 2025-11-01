@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Computer Science > Artificial Intelligence | Happy Open Access Week from arXiv! | [2509.17978] The STAR-XAI Protocol: A Framework for Inducing and Verifying Agency, Reasoning, and Reliability in AI Agents](https://arxiv.org/abs/2509.17978)
+
+
+
 * [ | Deep Agents and High-Order Prompts (HOPs): The Next Substrate of AI Reasoning | Data Science Collective | Deep Agents and High-Order Prompts (HOPs): The Next Substrate of AI Reasoning | by Arman Kamran | Data Science Collective | Oct, 2025 | Medium](https://medium.com/data-science-collective/deep-agents-and-high-order-prompts-hops-the-next-substrate-of-ai-reasoning-562c19aa25f6)
 
 
