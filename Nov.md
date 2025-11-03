@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Shrivu’s Substack | CLAUDE.md | How I Use Every Claude Code Feature - by Shrivu Shankar](https://blog.sshh.io/p/how-i-use-every-claude-code-feature)
+
+
+
 * [ | Computer Science > Artificial Intelligence | Happy Open Access Week from arXiv! | [2509.17978] The STAR-XAI Protocol: A Framework for Inducing and Verifying Agency, Reasoning, and Reliability in AI Agents](https://arxiv.org/abs/2509.17978)
 
 
