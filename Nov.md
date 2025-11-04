@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Welcome to the ultimate list of resources for formal verification techniques and tools. This repository aims to provide an organized collection of high-quality resources to help professionals, researchers, and enthusiasts stay updated and advance their knowledge in the field. | Search code, repositories, users, issues, pull requests... | Navigation Menu | ElNiak/awesome-formal-verification: Welcome to the ultimate list of resources for formal verification techniques and tools. This repository aims to provide an organized collection of high-quality resources to help professionals, researchers, and enthusiasts stay updated and advance their knowledge in the field.](https://github.com/ElNiak/awesome-formal-verification?tab=readme-ov-file)
+
+
+
 * [ | What Is Row Hammer? How It Works & Examples | How does Row Hammer Work? | What Is Row Hammer? How It Works & Examples | Twingate](https://www.twingate.com/blog/glossary/row%20hammer)
 
 
