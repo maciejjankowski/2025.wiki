@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Component Abuse Challenge | TEAM (1) | Component Abuse Challenge | Hackaday.io](https://hackaday.io/contest/204037-component-abuse-challenge)
+
+
+
 * [Welcome to the ultimate list of resources for formal verification techniques and tools. This repository aims to provide an organized collection of high-quality resources to help professionals, researchers, and enthusiasts stay updated and advance their knowledge in the field. | Search code, repositories, users, issues, pull requests... | Navigation Menu | ElNiak/awesome-formal-verification: Welcome to the ultimate list of resources for formal verification techniques and tools. This repository aims to provide an organized collection of high-quality resources to help professionals, researchers, and enthusiasts stay updated and advance their knowledge in the field.](https://github.com/ElNiak/awesome-formal-verification?tab=readme-ov-file)
 
 
