@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [No description, website, or topics provided. | Search code, repositories, users, issues, pull requests... | Navigation Menu | Achu-shankar/Syllabi](https://github.com/Achu-shankar/Syllabi/tree/main)
+
+
+
 * [ | lcamtuf’s thing |  | Things you can do with diodes - lcamtuf’s thing](https://lcamtuf.substack.com/p/things-you-can-do-with-diodes)
 
 
