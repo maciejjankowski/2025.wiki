@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Advanced Grok AI Techniques: Beyond Basic Prompts | The Power of Structured Thinking | Advanced Grok AI Techniques: Beyond Basic Prompts](https://grok.md/blog/grok-advanced-beyond)
+
+
+
 * [No description, website, or topics provided. | Search code, repositories, users, issues, pull requests... | Navigation Menu | Achu-shankar/Syllabi](https://github.com/Achu-shankar/Syllabi/tree/main)
 
 
