@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Psilocybin Lifted Her Burden | Unravel the biggest ideas in science today. Become a more curious you. | Psilocybin Lifted Her Burden](https://nautil.us/psilocybin-lifted-her-burden-1242615/)
+
+
+
 * [ | Advanced Grok AI Techniques: Beyond Basic Prompts | The Power of Structured Thinking | Advanced Grok AI Techniques: Beyond Basic Prompts](https://grok.md/blog/grok-advanced-beyond)
 
 
