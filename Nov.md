@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Search code, repositories, users, issues, pull requests... | Navigation Menu | SuperPrompt/alternative_prompt.md at main · NeoVertex1/SuperPrompt](https://github.com/NeoVertex1/SuperPrompt/blob/main/alternative_prompt.md)
+
+
+
 * [ | I analyzed 180M jobs to see what jobs AI is actually replacing today | Archives | I analyzed 180M jobs to see what jobs AI is actually replacing today](https://bloomberry.com/blog/i-analyzed-180m-jobs-to-see-what-jobs-ai-is-actually-replacing-today/)
 
 
