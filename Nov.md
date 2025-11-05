@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | I analyzed 180M jobs to see what jobs AI is actually replacing today | Archives | I analyzed 180M jobs to see what jobs AI is actually replacing today](https://bloomberry.com/blog/i-analyzed-180m-jobs-to-see-what-jobs-ai-is-actually-replacing-today/)
+
+
+
 * [ | Psilocybin Lifted Her Burden | Unravel the biggest ideas in science today. Become a more curious you. | Psilocybin Lifted Her Burden](https://nautil.us/psilocybin-lifted-her-burden-1242615/)
 
 
