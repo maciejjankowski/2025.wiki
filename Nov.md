@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | 21 Facts About Throwing Good Parties | Sidenotes | 21 Facts About Throwing Good Parties](https://www.atvbt.com/21-facts-about-throwing-good-parties/)
+
+
+
 * [ | Component Abuse Challenge | TEAM (1) | Component Abuse Challenge | Hackaday.io](https://hackaday.io/contest/204037-component-abuse-challenge)
 
 
