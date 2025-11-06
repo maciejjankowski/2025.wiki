@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | OSINT |  | I may have found a way to spot U.S. at-sea strikes before they’re announced—using public satellite heat data : OSINT](https://old.reddit.com/r/OSINT/comments/1opjjyv/i_may_have_found_a_way_to_spot_us_atsea_strikes/)
+
+
+
 * [ | Search code, repositories, users, issues, pull requests... | Navigation Menu | SuperPrompt/alternative_prompt.md at main · NeoVertex1/SuperPrompt](https://github.com/NeoVertex1/SuperPrompt/blob/main/alternative_prompt.md)
 
 
