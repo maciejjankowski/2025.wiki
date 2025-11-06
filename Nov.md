@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Trouble with gpio Button instantiation in virtual environment. | Trouble with gpio Button instantiation in virtual environment. - Raspberry Pi Forums](https://forums.raspberrypi.com/viewtopic.php?t=373543)
+
+
+
 * [🛜 TUI for managing bluetooth on Linux | Search code, repositories, users, issues, pull requests... | Navigation Menu | pythops/bluetui: 🛜 TUI for managing bluetooth on Linux](https://github.com/pythops/bluetui)
 
 
