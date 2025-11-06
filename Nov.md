@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [🛜 TUI for managing bluetooth on Linux | Search code, repositories, users, issues, pull requests... | Navigation Menu | pythops/bluetui: 🛜 TUI for managing bluetooth on Linux](https://github.com/pythops/bluetui)
+
+
+
 * [ | OSINT |  | I may have found a way to spot U.S. at-sea strikes before they’re announced—using public satellite heat data : OSINT](https://old.reddit.com/r/OSINT/comments/1opjjyv/i_may_have_found_a_way_to_spot_us_atsea_strikes/)
 
 
