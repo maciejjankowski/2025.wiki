@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | You Should Write An Agent | It’s Incredibly Easy | You Should Write An Agent · The Fly Blog](https://fly.io/blog/everyone-write-an-agent/)
+
+
+
 * [An open-source framework for provably private AI inference | Search code, repositories, users, issues, pull requests... | Navigation Menu | openpcc/openpcc: An open-source framework for provably private AI inference](https://github.com/openpcc/openpcc)
 
 
