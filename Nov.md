@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Chapter 0: The “Wait For The Grid” Scam | Why Solarpunk is already happening in Africa](https://climatedrift.substack.com/p/why-solarpunk-is-already-happening)
+
+
+
 * [ | You Should Write An Agent | It’s Incredibly Easy | You Should Write An Agent · The Fly Blog](https://fly.io/blog/everyone-write-an-agent/)
 
 
