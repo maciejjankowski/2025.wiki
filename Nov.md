@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Improving Hebrew Q&A Models via Intelligent Prompting | TDS Archive | Improving Hebrew Q&A Models via Intelligent Prompting | by Elad Rapaport | TDS Archive | Medium](https://medium.com/data-science/improving-hebrew-q-a-models-via-prompting-20f5fb5a2f36)
+
+
+
 * [A comprehensive list of Hebrew NLP resources. | Search code, repositories, users, issues, pull requests... | Navigation Menu | AdamKaabyia/Resources: A comprehensive list of Hebrew NLP resources.](https://github.com/AdamKaabyia/Resources)
 
 
