@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [A comprehensive list of Hebrew NLP resources. | Search code, repositories, users, issues, pull requests... | Navigation Menu | AdamKaabyia/Resources: A comprehensive list of Hebrew NLP resources.](https://github.com/AdamKaabyia/Resources)
+
+
+
 * [ | Word Embeddings for Hebrew (hebrew_cc_300d) | Description | Word Embeddings for Hebrew (hebrew_cc_300d) | hebrew_cc_300d | Spark NLP 2.7.0](https://sparknlp.org/2020/12/09/hebrew_cc_300d_he.html)
 
 
