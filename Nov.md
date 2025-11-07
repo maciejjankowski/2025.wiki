@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [An open-source framework for provably private AI inference | Search code, repositories, users, issues, pull requests... | Navigation Menu | openpcc/openpcc: An open-source framework for provably private AI inference](https://github.com/openpcc/openpcc)
+
+
+
 * [ |  | Trouble with gpio Button instantiation in virtual environment. | Trouble with gpio Button instantiation in virtual environment. - Raspberry Pi Forums](https://forums.raspberrypi.com/viewtopic.php?t=373543)
 
 
