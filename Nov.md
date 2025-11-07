@@ -2,12 +2,7 @@ worth checking:
 
 
 
-* [ | MPA
-/
-sambert 
-
-like
-2 | Usage (Sentence-Transformers) | MPA/sambert · Hugging Face](https://huggingface.co/MPA/sambert)
+* [ | MPA/sambert like 2 | Usage (Sentence-Transformers) | MPA/sambert · Hugging Face](https://huggingface.co/MPA/sambert)
 
 
 
