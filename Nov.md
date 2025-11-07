@@ -2,6 +2,15 @@ worth checking:
 
 
 
+* [ | MPA
+/
+sambert 
+
+like
+2 | Usage (Sentence-Transformers) | MPA/sambert · Hugging Face](https://huggingface.co/MPA/sambert)
+
+
+
 * [ |  | Chapter 0: The “Wait For The Grid” Scam | Why Solarpunk is already happening in Africa](https://climatedrift.substack.com/p/why-solarpunk-is-already-happening)
 
 
