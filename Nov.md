@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Word Embeddings for Hebrew (hebrew_cc_300d) | Description | Word Embeddings for Hebrew (hebrew_cc_300d) | hebrew_cc_300d | Spark NLP 2.7.0](https://sparknlp.org/2020/12/09/hebrew_cc_300d_he.html)
+
+
+
 * [ | Search code, repositories, users, issues, pull requests... | Navigation Menu | spark-nlp/docs/_posts/HashamUlHaq/2020-12-09-hebrew_cc_300d_he.md at master · JohnSnowLabs/spark-nlp](https://github.com/JohnSnowLabs/spark-nlp/blob/master/docs/_posts/HashamUlHaq/2020-12-09-hebrew_cc_300d_he.md)
 
 
