@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Serverless peer to peer chat on WebRTC | Search code, repositories, users, issues, pull requests... | Navigation Menu | michal-wrzosek/p2p-chat: Serverless peer to peer chat on WebRTC](https://github.com/michal-wrzosek/p2p-chat)
+
+
+
 * [ | Improving Hebrew Q&A Models via Intelligent Prompting | TDS Archive | Improving Hebrew Q&A Models via Intelligent Prompting | by Elad Rapaport | TDS Archive | Medium](https://medium.com/data-science/improving-hebrew-q-a-models-via-prompting-20f5fb5a2f36)
 
 
