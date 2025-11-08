@@ -1,6 +1,33 @@
 worth checking:
 
 
+* [ | Angel Investors, A Field Guide |  | Angel Investors, A Field Guide | Jean Yang](https://www.jeanyang.com/posts/angel-investors-a-field-guide/)
+
+
+* [ | The Initial Ideal Customer Profile (IICP) Worksheet |  | The Initial Ideal Customer Profile (IICP) Worksheet](https://www.reifyworks.com/writing/2023-01-30-iicp)
+
+
+
+* [ | word2vec-style vector arithmetic on docs embeddings§ | Experiments§ | word2vec-style vector arithmetic on docs embeddings](https://technicalwriting.dev/embeddings/arithmetic/index.html)
+
+
+* [ | Rockstar Games alleged union busting | Recommended Posts | Rockstar Games alleged union busting - Rockstar Games - GTAForums](https://gtaforums.com/topic/1004182-rockstar-games-alleged-union-busting/)
+
+
+* [ | AI is Dunning-Kruger as a service | Fakers instead of makers | AI is Dunning-Kruger as a service | Christian Heilmann](https://christianheilmann.com/2025/10/30/ai-is-dunning-kruger-as-a-service/)
+
+
+* [ |  | Follow us | OpenMW 0.50.0 Released! | OpenMW](https://openmw.org/2025/openmw-0-50-0-released/)
+
+
+* [ | Using the Web Monetization API for fun and profit | As an extension user 🔗 | Using the Web Monetization API for fun and profit](https://blog.tomayac.com/2025/11/07/using-the-web-monetization-api-for-fun-and-profit/)
+
+
+* [ | Local First HTMX |  | Local First HTMX | Technical and Personal Blog](https://elijahm.com/posts/local_first_htmx/)
+
+
+* [ | Angel Investors, A Field Guide |  | Angel Investors, A Field Guide | Jean Yang](https://www.jeanyang.com/posts/angel-investors-a-field-guide/)
+
 
 * [ | The Origins of Consciousness - Volume 1: The Study of Ten Luminous Emanations | Informacje o książce | The Origins of Consciousness - Volume 1: The Study of Ten Luminous Emanations | Książka twarda | Enbook - Polska](https://www.enbook.pl/pl/ksiazka/the-origins-of-consciousness-volume-1-the-study-of-ten-luminous-emanations_43847502)
 
