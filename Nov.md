@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | The Initial Ideal Customer Profile (IICP) Worksheet |  | The Initial Ideal Customer Profile (IICP) Worksheet](https://www.reifyworks.com/writing/2023-01-30-iicp)
 
 * [ | Angel Investors, A Field Guide |  | Angel Investors, A Field Guide | Jean Yang](https://www.jeanyang.com/posts/angel-investors-a-field-guide/)
 
