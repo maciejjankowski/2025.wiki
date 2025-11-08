@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | HACKADAY | 12 THOUGHTS ON “2025 COMPONENT ABUSE CHALLENGE: A PIEZO DISK POWERS A TRANSMITTER” | 2025 Component Abuse Challenge: A Piezo Disk Powers A Transmitter | Hackaday](https://hackaday.com/2025/11/02/2025-component-abuse-challenge-a-piezo-disk-powers-a-transmitter/)
 * [ | HACKADAY | 26 THOUGHTS ON “REGULAR OLD DIODES CAN BE MORE PHOTOSENSITIVE THAN YOU THINK” | Regular Old Diodes Can Be More Photosensitive Than You Think | Hackaday](https://hackaday.com/2025/11/03/regular-old-diodes-can-be-more-photosensitive-than-you-think/)
 * [ | HACKADAY | 17 THOUGHTS ON “MAKING AUDIBLE SENSE OF A RADIATION HUNT” | Making Audible Sense Of A Radiation Hunt | Hackaday](https://hackaday.com/2025/11/04/making-audible-sense-of-a-radiation-hunt/)
 * [ | HACKADAY | 18 THOUGHTS ON “AUDIO SOUND CAPTURE PROJECT NEEDS HELP” | Audio Sound Capture Project Needs Help | Hackaday](https://hackaday.com/2025/11/05/audio-sound-capture-project-needs-help/)
