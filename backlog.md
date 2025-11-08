@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | HACKADAY | 26 THOUGHTS ON “REGULAR OLD DIODES CAN BE MORE PHOTOSENSITIVE THAN YOU THINK” | Regular Old Diodes Can Be More Photosensitive Than You Think | Hackaday](https://hackaday.com/2025/11/03/regular-old-diodes-can-be-more-photosensitive-than-you-think/)
 * [ | HACKADAY | 17 THOUGHTS ON “MAKING AUDIBLE SENSE OF A RADIATION HUNT” | Making Audible Sense Of A Radiation Hunt | Hackaday](https://hackaday.com/2025/11/04/making-audible-sense-of-a-radiation-hunt/)
 * [ | HACKADAY | 18 THOUGHTS ON “AUDIO SOUND CAPTURE PROJECT NEEDS HELP” | Audio Sound Capture Project Needs Help | Hackaday](https://hackaday.com/2025/11/05/audio-sound-capture-project-needs-help/)
 * [ | HACKADAY | 19 THOUGHTS ON “2025 COMPONENT ABUSE CHALLENGE: THE EVER-VERSATILE TRANSISTOR AS A TEMPERATURE SENSOR” | 2025 Component Abuse Challenge: The Ever-Versatile Transistor As A Temperature Sensor | Hackaday](https://hackaday.com/2025/11/05/2025-component-abuse-challenge-the-ever-versatile-transistor-as-a-temperature-sensor/)
