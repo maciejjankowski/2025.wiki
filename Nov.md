@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | The Origins of Consciousness - Volume 1: The Study of Ten Luminous Emanations | Informacje o książce | The Origins of Consciousness - Volume 1: The Study of Ten Luminous Emanations | Książka twarda | Enbook - Polska](https://www.enbook.pl/pl/ksiazka/the-origins-of-consciousness-volume-1-the-study-of-ten-luminous-emanations_43847502)
+
+
+
 * [Serverless peer to peer chat on WebRTC | Search code, repositories, users, issues, pull requests... | Navigation Menu | michal-wrzosek/p2p-chat: Serverless peer to peer chat on WebRTC](https://github.com/michal-wrzosek/p2p-chat)
 
 
