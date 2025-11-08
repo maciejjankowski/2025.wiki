@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | HACKADAY | 16 THOUGHTS ON “BETTER 3D-PRINTED BRIDGES ARE POSSIBLE, WITH THE RIGHT SETTINGS” | Better 3D-Printed Bridges Are Possible, With The Right Settings | Hackaday](https://hackaday.com/2025/11/05/better-3d-printed-bridges-are-possible-with-the-right-settings/)
 * [ | HACKADAY | 10 THOUGHTS ON “2025 COMPONENT ABUSE CHALLENGE: OVERDRIVEN LEDS OUTSHINE THE SUN” | 2025 Component Abuse Challenge: Overdriven LEDs Outshine The Sun | Hackaday](https://hackaday.com/2025/11/06/2025-component-abuse-challenge-overdriven-leds-outshine-the-sun/)
 * [ | HACKADAY | 7 THOUGHTS ON “2025 COMPONENT ABUSE CHALLENGE: REVERSE BIASING AN NPN BJT” | 2025 Component Abuse Challenge: Reverse Biasing An NPN BJT | Hackaday](https://hackaday.com/2025/11/06/2025-component-abuse-challenge-reverse-biasing-an-npn-bjt/)
 * [ | HACKADAY | 4 THOUGHTS ON “AN LED PROJECTOR AS A LIGHTING EFFECT” | An LED Projector As A Lighting Effect | Hackaday](https://hackaday.com/2025/11/07/an-led-projector-as-a-lighting-effect/)
