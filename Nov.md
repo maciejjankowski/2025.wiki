@@ -1,5 +1,9 @@
 worth checking:
 
+
+
+* [💫 Toolkit to help you get started with Spec-Driven Development | Search code, repositories, users, issues, pull requests... | Navigation Menu | github/spec-kit: 💫 Toolkit to help you get started with Spec-Driven Development](https://github.com/github/spec-kit)
+
 * [ | Beautiful Constraint - Read This Before The Book | The Method | Beautiful Constraint - Read This Before The Book](https://frustrat.com/beautiful-constraint-read-this-before-the-book/)
 * [ | The ADHD Doer newsletter | Korpoland: PwC | Jak robić biznes mając ADHD - by Mike Guzowski](https://hiperaktywnynewsletter.substack.com/p/jak-robic-biznes-majac-adhd?utm_campaign=post&utm_medium=web&triedRedirect=true)
 * [ | The Initial Ideal Customer Profile (IICP) Worksheet |  | The Initial Ideal Customer Profile (IICP) Worksheet](https://www.reifyworks.com/writing/2023-01-30-iicp)
