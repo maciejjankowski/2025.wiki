@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Sohil’s Substack | A New Epidemic | Vision in the Digital Age - by Sohil Sathe](https://ssathe.substack.com/p/vision-in-the-digital-age)
+
+
+
 * [💫 Toolkit to help you get started with Spec-Driven Development | Search code, repositories, users, issues, pull requests... | Navigation Menu | github/spec-kit: 💫 Toolkit to help you get started with Spec-Driven Development](https://github.com/github/spec-kit)
 
 * [ | Beautiful Constraint - Read This Before The Book | The Method | Beautiful Constraint - Read This Before The Book](https://frustrat.com/beautiful-constraint-read-this-before-the-book/)
