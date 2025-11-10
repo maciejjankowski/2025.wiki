@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [This repository offers a comprehensive collection of tutorials and implementations for Prompt Engineering techniques, ranging from fundamental concepts to advanced strategies. It serves as an essential resource for mastering the art of effectively communicating with and leveraging large language models in AI applications. | Search code, repositories, users, issues, pull requests... | Navigation Menu | NirDiamant/Prompt_Engineering: This repository offers a comprehensive collection of tutorials and implementations for Prompt Engineering techniques, ranging from fundamental concepts to advanced strategies. It serves as an essential resource for mastering the art of effectively communicating with and leveraging large language models in AI applications.](https://github.com/NirDiamant/Prompt_Engineering?tab=readme-ov-file)
+
+
+
 * [ | Sohil’s Substack | A New Epidemic | Vision in the Digital Age - by Sohil Sathe](https://ssathe.substack.com/p/vision-in-the-digital-age)
 
 
