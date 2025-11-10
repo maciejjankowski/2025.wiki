@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Shrivu’s Substack | CLAUDE.md | How I Use Every Claude Code Feature - by Shrivu Shankar](https://blog.sshh.io/p/how-i-use-every-claude-code-feature)
+
+
+
 * [Structured Outputs | Search code, repositories, users, issues, pull requests... | Navigation Menu | dottxt-ai/outlines: Structured Outputs](https://github.com/dottxt-ai/outlines?tab=readme-ov-file#parse-event-details-with-incomplete-data)
 
 
