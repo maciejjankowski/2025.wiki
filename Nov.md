@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Search code, repositories, users, issues, pull requests... | Navigation Menu | awesome-copilot/agents/adr-generator.agent.md at main · github/awesome-copilot](https://github.com/github/awesome-copilot/blob/main/agents/adr-generator.agent.md)
+
+
+
 * [ | Search code, repositories, users, issues, pull requests... | Navigation Menu | awesome-copilot/docs/README.prompts.md at main · github/awesome-copilot](https://github.com/github/awesome-copilot/blob/main/docs/README.prompts.md)
 
 
