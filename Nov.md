@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Structured Outputs | Search code, repositories, users, issues, pull requests... | Navigation Menu | dottxt-ai/outlines: Structured Outputs](https://github.com/dottxt-ai/outlines?tab=readme-ov-file#parse-event-details-with-incomplete-data)
+
+
+
 * [ | Search code, repositories, users, issues, pull requests... | Navigation Menu | awesome-copilot/agents/adr-generator.agent.md at main · github/awesome-copilot](https://github.com/github/awesome-copilot/blob/main/agents/adr-generator.agent.md)
 
 
