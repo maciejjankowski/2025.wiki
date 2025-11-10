@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Search code, repositories, users, issues, pull requests... | Navigation Menu | awesome-copilot/docs/README.prompts.md at main · github/awesome-copilot](https://github.com/github/awesome-copilot/blob/main/docs/README.prompts.md)
+
+
+
 * [ | Search code, repositories, users, issues, pull requests... | Navigation Menu | chatgpt_system_prompt/prompts/official-product/claude/claudecode/ClaudeCodeTools.md at main · LouisShark/chatgpt_system_prompt](https://github.com/LouisShark/chatgpt_system_prompt/blob/main/prompts/official-product/claude/claudecode/ClaudeCodeTools.md)
 
 
