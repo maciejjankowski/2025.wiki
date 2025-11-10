@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Search code, repositories, users, issues, pull requests... | Navigation Menu | chatgpt_system_prompt/prompts/official-product/claude/claudecode/ClaudeCodeTools.md at main · LouisShark/chatgpt_system_prompt](https://github.com/LouisShark/chatgpt_system_prompt/blob/main/prompts/official-product/claude/claudecode/ClaudeCodeTools.md)
+
+
+
 * [Test your prompts, agents, and RAGs. AI Red teaming, pentesting, and vulnerability scanning for LLMs. Compare performance of GPT, Claude, Gemini, Llama, and more. Simple declarative configs with command line and CI/CD integration. | Search code, repositories, users, issues, pull requests... | Navigation Menu | promptfoo/promptfoo: Test your prompts, agents, and RAGs. AI Red teaming, pentesting, and vulnerability scanning for LLMs. Compare performance of GPT, Claude, Gemini, Llama, and more. Simple declarative configs with command line and CI/CD integration.](https://github.com/promptfoo/promptfoo)
 
 
