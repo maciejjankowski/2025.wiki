@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | psychotechnology | “Research” chemicals | On Trying Two Dozen Different Psychedelics (10/30)](https://psychotechnology.substack.com/p/on-trying-two-dozen-different-psychedelics)
+
+
+
 * [ | Why Effort Scales Superlinearly with the Perceived Quality of Creative Work | FAQs | Why Effort Scales Superlinearly with the Perceived Quality of Creative Work](https://markusstrasser.org/creative-work-landscapes.html)
 
 
