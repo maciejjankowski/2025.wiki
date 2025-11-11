@@ -1,5 +1,8 @@
 worth checking:
 
+
+* [Simpler things | Simplifier](https://simplifier.neocities.org/)
+
 * [ | Shrivu’s Substack | CLAUDE.md | How I Use Every Claude Code Feature - by Shrivu Shankar](https://blog.sshh.io/p/how-i-use-every-claude-code-feature)
 
 
