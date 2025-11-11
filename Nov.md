@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Shrivu’s Substack | CLAUDE.md | How I Use Every Claude Code Feature - by Shrivu Shankar](https://blog.sshh.io/p/how-i-use-every-claude-code-feature)
 
 
 * [ | You Should Write An Agent | It’s Incredibly Easy | You Should Write An Agent · The Fly Blog](https://fly.io/blog/everyone-write-an-agent/)
