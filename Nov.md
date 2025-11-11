@@ -1,6 +1,10 @@
 worth checking:
 
 
+
+* [ | Why Effort Scales Superlinearly with the Perceived Quality of Creative Work | FAQs | Why Effort Scales Superlinearly with the Perceived Quality of Creative Work](https://markusstrasser.org/creative-work-landscapes.html)
+
+
 * [Simpler things | Simplifier](https://simplifier.neocities.org/)
 
 * [ | Shrivu’s Substack | CLAUDE.md | How I Use Every Claude Code Feature - by Shrivu Shankar](https://blog.sshh.io/p/how-i-use-every-claude-code-feature)
