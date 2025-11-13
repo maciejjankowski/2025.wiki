@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Enlightened library to convert HTML and CSS to SVG | Search code, repositories, users, issues, pull requests... | Navigation Menu | vercel/satori: Enlightened library to convert HTML and CSS to SVG](https://github.com/vercel/satori)
+
+
+
 * [ |  |  | Pose Animator - An open source tool to bring SVG characters to life in the browser via motion capture — The TensorFlow Blog](https://blog.tensorflow.org/2020/05/pose-animator-open-source-tool-to-bring-svg-characters-to-life.html)
 
 
