@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Which repo would you like to understand? | What is DeepWiki? | DeepWiki | AI documentation you can talk to, for every repo](https://deepwiki.com/)
+
+
+
 * [ | ProjectStartups Final Archive. Available until Dec 31. | VC Contact list sample projectstartups.com | ProjectStartups Final Archive. Available until Dec 31.](https://projectstartups.com/b/final)
 
 
