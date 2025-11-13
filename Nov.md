@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  |  | Pose Animator - An open source tool to bring SVG characters to life in the browser via motion capture — The TensorFlow Blog](https://blog.tensorflow.org/2020/05/pose-animator-open-source-tool-to-bring-svg-characters-to-life.html)
+
+
+
 * [ | Which repo would you like to understand? | What is DeepWiki? | DeepWiki | AI documentation you can talk to, for every repo](https://deepwiki.com/)
 
 
