@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Spec-Driven Development: The Waterfall Strikes Back | The Rise of Specification | Spec-Driven Development: The Waterfall Strikes Back](https://marmelab.com/blog/2025/11/12/spec-driven-development-waterfall-strikes-back.html)
+
+
+
 * [ | Herman's blog |  | Messing with bots | Herman's blog](https://herman.bearblog.dev/messing-with-bots/)
 
 
