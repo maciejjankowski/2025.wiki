@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Herman's blog |  | Messing with bots | Herman's blog](https://herman.bearblog.dev/messing-with-bots/)
+
+
+
 * [ | Marble: A Multimodal World Model | The Marble World Model | Marble: A Multimodal World Model | World Labs](https://www.worldlabs.ai/blog/marble-world-model)
 
 
