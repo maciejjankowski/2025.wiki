@@ -2,6 +2,9 @@ worth checking:
 
 
 
+
+* [Tiny Model, Big Logic: Diversity-Driven Optimization Elicits Large-Model Reasoning Ability in VibeThinker-1.5B | Search code, repositories, users, issues, pull requests... | Navigation Menu | WeiboAI/VibeThinker: Tiny Model, Big Logic: Diversity-Driven Optimization Elicits Large-Model Reasoning Ability in VibeThinker-1.5B](https://github.com/WeiboAI/VibeThinker?tab=readme-ov-file) #AI
+
 * [Enlightened library to convert HTML and CSS to SVG | Search code, repositories, users, issues, pull requests... | Navigation Menu | vercel/satori: Enlightened library to convert HTML and CSS to SVG](https://github.com/vercel/satori)
 
 
