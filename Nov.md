@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [AirPods liberated from Apple's ecosystem. | Search code, repositories, users, issues, pull requests... | Navigation Menu | kavishdevar/librepods: AirPods liberated from Apple's ecosystem.](https://github.com/kavishdevar/librepods)
+
+
+
 * [ | Spec-Driven Development: The Waterfall Strikes Back | The Rise of Specification | Spec-Driven Development: The Waterfall Strikes Back](https://marmelab.com/blog/2025/11/12/spec-driven-development-waterfall-strikes-back.html)
 
 
