@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | How to Enable iPad Features like MultiTasking & Stage Manager on iPhone via MobileGestalt | Supported iOS versions and devices | How to Enable iPad Features like MultiTasking & Stage Manager on iPhone via MobileGestalt - iDevice Central](https://idevicecentral.com/ios-customization/how-to-enable-ipad-features-like-multitasking-stage-manager-on-iphone-via-mobilegestalt/)
+
+
+
 * [AirPods liberated from Apple's ecosystem. | Search code, repositories, users, issues, pull requests... | Navigation Menu | kavishdevar/librepods: AirPods liberated from Apple's ecosystem.](https://github.com/kavishdevar/librepods)
 
 
