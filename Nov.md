@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | HackberryPi_CM5_9900_EN-Black |  | HackberryPi_CM5_9900](https://www.elecrow.com/hackberrypi-cm5-9900.html)
+
+
+
 * [ | unbuffered_stream |  | I caught Google Gemini using my data—and then covering it up | unbuffered_stream](https://unbuffered.stream/gemini-personal-context/)
 
 
