@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | unbuffered_stream |  | I caught Google Gemini using my data—and then covering it up | unbuffered_stream](https://unbuffered.stream/gemini-personal-context/)
+
+
+
 * [🔂 Run Claude Code in a continuous loop, autonomously creating PRs, waiting for checks, and merging | Search code, repositories, users, issues, pull requests... | Navigation Menu | AnandChowdhary/continuous-claude: 🔂 Run Claude Code in a continuous loop, autonomously creating PRs, waiting for checks, and merging](https://github.com/AnandChowdhary/continuous-claude)
 
 
