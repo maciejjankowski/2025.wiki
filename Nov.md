@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [⚠️ Browser fingerprinting via favicon! | Search code, repositories, users, issues, pull requests... | Navigation Menu | jonasstrehle/supercookie: ⚠️ Browser fingerprinting via favicon!](https://github.com/jonasstrehle/supercookie)
+
+
+
 * [ | How to Enable iPad Features like MultiTasking & Stage Manager on iPhone via MobileGestalt | Supported iOS versions and devices | How to Enable iPad Features like MultiTasking & Stage Manager on iPhone via MobileGestalt - iDevice Central](https://idevicecentral.com/ios-customization/how-to-enable-ipad-features-like-multitasking-stage-manager-on-iphone-via-mobilegestalt/)
 
 
