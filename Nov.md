@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Fully automatic censorship removal for language models | Search code, repositories, users, issues, pull requests... | Navigation Menu | p-e-w/heretic: Fully automatic censorship removal for language models](https://github.com/p-e-w/heretic)
+
+
+
 * [⚠️ Browser fingerprinting via favicon! | Search code, repositories, users, issues, pull requests... | Navigation Menu | jonasstrehle/supercookie: ⚠️ Browser fingerprinting via favicon!](https://github.com/jonasstrehle/supercookie)
 
 
