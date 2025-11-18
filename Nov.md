@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [🔂 Run Claude Code in a continuous loop, autonomously creating PRs, waiting for checks, and merging | Search code, repositories, users, issues, pull requests... | Navigation Menu | AnandChowdhary/continuous-claude: 🔂 Run Claude Code in a continuous loop, autonomously creating PRs, waiting for checks, and merging](https://github.com/AnandChowdhary/continuous-claude)
+
+
+
 * [Fully automatic censorship removal for language models | Search code, repositories, users, issues, pull requests... | Navigation Menu | p-e-w/heretic: Fully automatic censorship removal for language models](https://github.com/p-e-w/heretic)
 
 
