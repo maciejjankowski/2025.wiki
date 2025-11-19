@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | HACKADAY | ELECTRIC FEEL | The Strange Depression Switch Discovered Deep Inside The Brain | Hackaday](https://hackaday.com/2025/11/10/the-strange-depression-switch-discovered-deep-inside-the-brain/)
 
 
 * [ | HackberryPi_CM5_9900_EN-Black |  | HackberryPi_CM5_9900](https://www.elecrow.com/hackberrypi-cm5-9900.html)
