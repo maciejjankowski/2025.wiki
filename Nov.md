@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Computer Science > Computation and Language | quick links | [2511.15304] Adversarial Poetry as a Universal Single-Turn Jailbreak Mechanism in Large Language Models](https://arxiv.org/abs/2511.15304)
 * [ | HACKADAY | ELECTRIC FEEL | The Strange Depression Switch Discovered Deep Inside The Brain | Hackaday](https://hackaday.com/2025/11/10/the-strange-depression-switch-discovered-deep-inside-the-brain/)
 
 
