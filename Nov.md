@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Make product worse, get money | Reasons stuff is bad | Make product worse, get money](https://dynomight.net/worse/)
 * [Bluetooth LE Keyboard library for the ESP32 (Arduino IDE compatible) | Search code, repositories, users, issues, pull requests... | Navigation Menu | T-vK/ESP32-BLE-Keyboard: Bluetooth LE Keyboard library for the ESP32 (Arduino IDE compatible)](https://github.com/T-vK/ESP32-BLE-Keyboard/)
 * [A Git-compatible VCS that is both simple and powerful | Search code, repositories, users, issues, pull requests... | Navigation Menu | jj-vcs/jj: A Git-compatible VCS that is both simple and powerful](https://github.com/jj-vcs/jj)
 * [ | New Proofs Probe Soap-Film Singularities |  | New Proofs Probe Soap-Film Singularities | Quanta Magazine](https://www.quantamagazine.org/new-proofs-probe-soap-film-singularities-20251112/)
