@@ -1,5 +1,6 @@
 worth checking:
 
+* [A Git-compatible VCS that is both simple and powerful | Search code, repositories, users, issues, pull requests... | Navigation Menu | jj-vcs/jj: A Git-compatible VCS that is both simple and powerful](https://github.com/jj-vcs/jj)
 * [ | New Proofs Probe Soap-Film Singularities |  | New Proofs Probe Soap-Film Singularities | Quanta Magazine](https://www.quantamagazine.org/new-proofs-probe-soap-film-singularities-20251112/)
 * [ | Archi | Support Archi | Archi – Open Source ArchiMate Modelling](https://www.archimatetool.com/)
 * [ | Computer Science > Computation and Language | quick links | [2511.15304] Adversarial Poetry as a Universal Single-Turn Jailbreak Mechanism in Large Language Models](https://arxiv.org/abs/2511.15304)
