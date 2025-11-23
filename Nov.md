@@ -1,5 +1,6 @@
 worth checking:
 
+null
 * [ | Computer Science > Computation and Language | quick links | [2511.08923] TiDAR: Think in Diffusion, Talk in Autoregression](https://arxiv.org/abs/2511.08923)
 * [ | Make product worse, get money | Reasons stuff is bad | Make product worse, get money](https://dynomight.net/worse/)
 * [Bluetooth LE Keyboard library for the ESP32 (Arduino IDE compatible) | Search code, repositories, users, issues, pull requests... | Navigation Menu | T-vK/ESP32-BLE-Keyboard: Bluetooth LE Keyboard library for the ESP32 (Arduino IDE compatible)](https://github.com/T-vK/ESP32-BLE-Keyboard/)
