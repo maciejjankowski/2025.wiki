@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Lightning-fast, on-device TTS — running natively via ONNX. | Search code, repositories, users, issues, pull requests... | Navigation Menu | supertone-inc/supertonic: Lightning-fast, on-device TTS — running natively via ONNX.](https://github.com/supertone-inc/supertonic/?tab=readme-ov-file#performance)
+
+
+
 * [ | The Hidden Job Market: How to Access the Roles No One Posts | My Job Search Reality Check | The Hidden Job Market: How to Access the Roles No One Posts | by Sangram Navale | Nov, 2025 | Medium](https://medium.com/@sangram_navale/the-hidden-job-market-how-to-access-the-roles-no-one-posts-7a3d59629f9c)
 
 
