@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | The Hidden Job Market: How to Access the Roles No One Posts | My Job Search Reality Check | The Hidden Job Market: How to Access the Roles No One Posts | by Sangram Navale | Nov, 2025 | Medium](https://medium.com/@sangram_navale/the-hidden-job-market-how-to-access-the-roles-no-one-posts-7a3d59629f9c)
+
+
+
 * [ | Cognitive Biases |  | List of Cognitive Biases and Heuristics - The Decision Lab](https://thedecisionlab.com/biases)
 
 * [ | Computer Science > Computation and Language | quick links | [2511.08923] TiDAR: Think in Diffusion, Talk in Autoregression](https://arxiv.org/abs/2511.08923)
