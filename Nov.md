@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  | Evolution Strategies at the Hyperscale | Evolution Strategies at the Hyperscale](https://eshyperscale.github.io/)
 * [ | World’s Most Stable Raspberry Pi? 81% Better NTP with Thermal Management | The Problem: Thermal-Induced Timing Jitter | World's Most Stable Raspberry Pi? 81% Better NTP with Thermal Management - Austin's Nerdy Things](https://austinsnerdythings.com/2025/11/24/worlds-most-stable-raspberry-pi-81-better-ntp-with-thermal-management/)
 * [ | µcad programming language |  | microcad.xyz](https://microcad.xyz/)
 
