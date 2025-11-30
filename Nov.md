@@ -1,5 +1,9 @@
 worth checking:
 
+
+
+* [ |  | Check your email | Penpot - Design Freedom for Teams](https://design.penpot.app/#/auth/register/success)
+
 * [ | Using an Array of Needles to Create Solid Knitted Shapes | Abstract | Using an Array of Needles to Create Solid Knitted Shapes | Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology](https://dl.acm.org/doi/10.1145/3746059.3747759)
 * [Create and Run Linux Workflows without Limits. Short for "nine" / "yaml" / "no-code" / "automation". | Search code, repositories, users, issues, pull requests... | Navigation Menu | empowerd-cms/nyno: Create and Run Linux Workflows without Limits. Short for "nine" / "yaml" / "no-code" / "automation".](https://github.com/empowerd-cms/nyno)
 * [ |  | Evolution Strategies at the Hyperscale | Evolution Strategies at the Hyperscale](https://eshyperscale.github.io/)
