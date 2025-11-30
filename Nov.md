@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | So you wanna build a local RAG? | RAG components and their OSS alternatives | So you wanna build a local RAG?](https://blog.yakkomajuri.com/blog/local-rag)
 
 
 * [ |  | Check your email | Penpot - Design Freedom for Teams](https://design.penpot.app/#/auth/register/success)
