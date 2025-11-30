@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Anti-patterns while working with LLMs | 1. Did I tell you that already? | InstaVM - Secure Execution of AI Generated Code](https://instavm.io/blog/llm-anti-patterns)
 * [ | Hacker News vector search dataset | Introduction​ | Hacker News vector search dataset | ClickHouse Docs](https://clickhouse.com/docs/getting-started/example-datasets/hackernews-vector-search-dataset)
 * [Feature rich Discord TUI client. | Search code, repositories, users, issues, pull requests... | Navigation Menu | sparklost/endcord: Feature rich Discord TUI client.](https://github.com/sparklost/endcord)
 * [ | DMT-induced shifts in criticality correlate with self-dissolution | Main menu | DMT-induced shifts in criticality correlate with self-dissolution | Journal of Neuroscience](https://www.jneurosci.org/content/early/2025/10/24/JNEUROSCI.0344-25.2025)
