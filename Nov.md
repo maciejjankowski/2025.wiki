@@ -1,5 +1,6 @@
 worth checking:
 
+* [Edit PDF files with Nano Banana | Search code, repositories, users, issues, pull requests... | Navigation Menu | gavrielc/Nano-PDF: Edit PDF files with Nano Banana](https://github.com/gavrielc/Nano-PDF)
 * [ | Anthony Bourdain's Lost Li.st's |  | Anthony Bourdain’s Lost Li.st’s | Partial Archive of Anthony Bourdain’s li.st Content](https://bourdain.greg.technology/#caption-the-donald)
 * [ | The Math of Why You Can't Focus at Work | Introduction | The Math of Why You Can't Focus at Work | Off by One](https://justoffbyone.com/posts/math-of-why-you-cant-focus-at-work/)
 * [ |  | Sub-hypothesis A: Impecunious human with faulty bootleg PDF | A Remarkable Assertion from A16Z - by Neal Stephenson](https://nealstephenson.substack.com/p/a-remarkable-assertion-from-a16z)
