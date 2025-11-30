@@ -1,5 +1,6 @@
 worth checking:
 
+* [Feature rich Discord TUI client. | Search code, repositories, users, issues, pull requests... | Navigation Menu | sparklost/endcord: Feature rich Discord TUI client.](https://github.com/sparklost/endcord)
 * [ | DMT-induced shifts in criticality correlate with self-dissolution | Main menu | DMT-induced shifts in criticality correlate with self-dissolution | Journal of Neuroscience](https://www.jneurosci.org/content/early/2025/10/24/JNEUROSCI.0344-25.2025)
 * [ | So you wanna build a local RAG? | RAG components and their OSS alternatives | So you wanna build a local RAG?](https://blog.yakkomajuri.com/blog/local-rag)
 
