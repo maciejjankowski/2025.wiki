@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  | Sub-hypothesis A: Impecunious human with faulty bootleg PDF | A Remarkable Assertion from A16Z - by Neal Stephenson](https://nealstephenson.substack.com/p/a-remarkable-assertion-from-a16z)
 * [ | Anti-patterns while working with LLMs | 1. Did I tell you that already? | InstaVM - Secure Execution of AI Generated Code](https://instavm.io/blog/llm-anti-patterns)
 * [ | Hacker News vector search dataset | Introduction​ | Hacker News vector search dataset | ClickHouse Docs](https://clickhouse.com/docs/getting-started/example-datasets/hackernews-vector-search-dataset)
 * [Feature rich Discord TUI client. | Search code, repositories, users, issues, pull requests... | Navigation Menu | sparklost/endcord: Feature rich Discord TUI client.](https://github.com/sparklost/endcord)
