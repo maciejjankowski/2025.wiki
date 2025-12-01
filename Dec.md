@@ -2,7 +2,7 @@ worth checking:
 
 
 
-* [ |  |  | ](https://nickbenton.name/coqasm.pdf)
+* [Assembler coq](https://nickbenton.name/coqasm.pdf)
 
 * [ | Built a Free, Unlimited Screen Recorder Because Everything Else Annoyed Me | Privacy Preference Center | Built a Free, Unlimited Screen Recorder Because Everything Else Annoyed Me - Indie Hackers](https://www.indiehackers.com/post/built-a-free-unlimited-screen-recorder-because-everything-else-annoyed-me-pjSCnS5xGtj3rTOc6l9Q)
 * [ | The Slow Grind That Sets You Free | The Lie We’ve Been Sold | The Slow Grind That Sets You Free | by Naveen Gupta | Nov, 2025 | Medium](https://medium.com/@naveensky/the-slow-grind-that-sets-you-free-97abd8b9bf2c)
