@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | HACKADAY | 27 THOUGHTS ON “ON THE BENEFITS OF FILLING 3D PRINTS WITH SPRAY FOAM” | On The Benefits Of Filling 3D Prints With Spray Foam | Hackaday](https://hackaday.com/2025/11/29/on-the-benefits-of-filling-3d-prints-with-spray-foam/)
 * [ | HACKADAY | 2 THOUGHTS ON “DIY LIGHT PANELS WORK WITH HOME ASSISTANT” | DIY Light Panels Work With Home Assistant | Hackaday](https://hackaday.com/2025/11/29/diy-light-panels-work-with-home-assistant/)
 
 
