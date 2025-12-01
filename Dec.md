@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | The Slow Grind That Sets You Free | The Lie We’ve Been Sold | The Slow Grind That Sets You Free | by Naveen Gupta | Nov, 2025 | Medium](https://medium.com/@naveensky/the-slow-grind-that-sets-you-free-97abd8b9bf2c)
 * [ | Qwen3-VL can scan two-hour videos and pinpoint nearly every detail | Key technical advances for multimodal AI | Qwen3-VL can scan two-hour videos and pinpoint nearly every detail](https://the-decoder.com/qwen3-vl-can-scan-two-hour-videos-and-pinpoint-nearly-every-detail/)
 * [Gemini CLI Tips and Tricks | Search code, repositories, users, issues, pull requests... | Navigation Menu | addyosmani/gemini-cli-tips: Gemini CLI Tips and Tricks](https://github.com/addyosmani/gemini-cli-tips)
 * [ | Computer Science > Computation and Language | quick links | [2211.12588] Program of Thoughts Prompting: Disentangling Computation from Reasoning for Numerical Reasoning Tasks](https://arxiv.org/abs/2211.12588)
