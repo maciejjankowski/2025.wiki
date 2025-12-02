@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | What are small language models and how do they differ from large ones? | Firstly, what is a language model? | What are small language models and how do they differ from large ones?](https://theconversation.com/what-are-small-language-models-and-how-do-they-differ-from-large-ones-269103)
 * [No description, website, or topics provided. | Search code, repositories, users, issues, pull requests... | Navigation Menu | microsoft/fara](https://github.com/microsoft/fara)
 * [ | Introduction | Developer Platform | OpenAGI Dev Console](https://developer.agiopen.org/docs/index?utm_source=landing_page&utm_medium=web&utm_campaign=take_me_to_lux_sdk)
 * [ | Find urpose.
