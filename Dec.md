@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | # Writing a good CLAUDE.md | ## Principle: LLMs are (mostly) stateless | Writing a good CLAUDE.md | HumanLayer Blog](https://www.humanlayer.dev/blog/writing-a-good-claude-md)
 * [ | Timeline for Selling a Micro-SaaS |  | Timeline for Selling a Micro-SaaS](https://www.jrhizor.dev/posts/timeline-for-selling-a-microsaas)
 * [ | So you wanna build a local RAG? | RAG components and their OSS alternatives | So you wanna build a local RAG?](https://blog.yakkomajuri.com/blog/local-rag)
 * [ | AI agents find $4.6M in blockchain smart contract exploits |  | Smart Contracts \ red.anthropic.com](https://red.anthropic.com/2025/smart-contracts/)
