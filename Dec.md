@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | How to Land a High-Paying Remote Job (and Fund Your Nomadic Lifestyle!) | A comprehensive guide on securing a top-tier remote gig to fund your travels. 📖 | How to Land a High-Paying Remote Job (and Fund Your Nomadic Lifestyle!)](https://blog.nomadforless.com/p/how-to-land-a-high-paying-remote-job-and-fund-your-nomadic-lifestyle?utm_source=blog.nomadforless.com&utm_medium=newsletter&utm_campaign=your-special-gift-my-guide-to-landing-a-high-paying-remote-job)
 * [ | LLMs are a failure. A new AI winter is coming. |  | LLMs are a failure. A new AI winter is coming.](https://taranis.ie/llms-are-a-failure-a-new-ai-winter-is-coming/)
 * [ | HACKADAY | GETTING CONNECTED | The Unexpected Joys Of Hacking An Old Kindle | Hackaday](https://hackaday.com/2025/11/24/the-unexpected-joys-of-hacking-an-old-kindle/)
 * [ | HACKADAY | 27 THOUGHTS ON “ON THE BENEFITS OF FILLING 3D PRINTS WITH SPRAY FOAM” | On The Benefits Of Filling 3D Prints With Spray Foam | Hackaday](https://hackaday.com/2025/11/29/on-the-benefits-of-filling-3d-prints-with-spray-foam/)
