@@ -1,5 +1,8 @@
 worth checking:
 
+* [ | Find urpose.
+Build Clarity.
+Move Forward. | PurposeTransformation | Purpose Transformation Blueprint | Josh Terry](https://www.purposetransformationblueprint.com/?t=7QkXlaYFER&sh_kit=3d9b6d4946f51a055657a64a08a4e08431101eedf269ea344e1e6e062d277b36)
 * [ | How to Land a High-Paying Remote Job (and Fund Your Nomadic Lifestyle!) | A comprehensive guide on securing a top-tier remote gig to fund your travels. 📖 | How to Land a High-Paying Remote Job (and Fund Your Nomadic Lifestyle!)](https://blog.nomadforless.com/p/how-to-land-a-high-paying-remote-job-and-fund-your-nomadic-lifestyle?utm_source=blog.nomadforless.com&utm_medium=newsletter&utm_campaign=your-special-gift-my-guide-to-landing-a-high-paying-remote-job)
 * [ | LLMs are a failure. A new AI winter is coming. |  | LLMs are a failure. A new AI winter is coming.](https://taranis.ie/llms-are-a-failure-a-new-ai-winter-is-coming/)
 * [ | HACKADAY | GETTING CONNECTED | The Unexpected Joys Of Hacking An Old Kindle | Hackaday](https://hackaday.com/2025/11/24/the-unexpected-joys-of-hacking-an-old-kindle/)
