@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Introduction | Developer Platform | OpenAGI Dev Console](https://developer.agiopen.org/docs/index?utm_source=landing_page&utm_medium=web&utm_campaign=take_me_to_lux_sdk)
 * [ | Find urpose.
 Build Clarity.
 Move Forward. | PurposeTransformation | Purpose Transformation Blueprint | Josh Terry](https://www.purposetransformationblueprint.com/?t=7QkXlaYFER&sh_kit=3d9b6d4946f51a055657a64a08a4e08431101eedf269ea344e1e6e062d277b36)
