@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | STARFlow-V | End-to-End Video Generative Modeling with Normalizing Flows | STARFlow-V: End-to-End Video Generative Modeling with Normalizing Flows](https://starflow-v.github.io/)
 * [ | # Writing a good CLAUDE.md | ## Principle: LLMs are (mostly) stateless | Writing a good CLAUDE.md | HumanLayer Blog](https://www.humanlayer.dev/blog/writing-a-good-claude-md)
 * [ | Timeline for Selling a Micro-SaaS |  | Timeline for Selling a Micro-SaaS](https://www.jrhizor.dev/posts/timeline-for-selling-a-microsaas)
 * [ | So you wanna build a local RAG? | RAG components and their OSS alternatives | So you wanna build a local RAG?](https://blog.yakkomajuri.com/blog/local-rag)
