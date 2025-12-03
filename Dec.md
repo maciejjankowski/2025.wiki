@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | 364 | LESSWRONG | Claude 4.5 Opus' Soul Document — LessWrong](https://www.lesswrong.com/posts/vpNG99GhbBoLov9og/claude-4-5-opus-soul-document)
 * [ | STARFlow-V | End-to-End Video Generative Modeling with Normalizing Flows | STARFlow-V: End-to-End Video Generative Modeling with Normalizing Flows](https://starflow-v.github.io/)
 * [ | # Writing a good CLAUDE.md | ## Principle: LLMs are (mostly) stateless | Writing a good CLAUDE.md | HumanLayer Blog](https://www.humanlayer.dev/blog/writing-a-good-claude-md)
 * [ | Timeline for Selling a Micro-SaaS |  | Timeline for Selling a Micro-SaaS](https://www.jrhizor.dev/posts/timeline-for-selling-a-microsaas)
