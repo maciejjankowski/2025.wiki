@@ -1,5 +1,7 @@
 worth checking:
 
+* [ | loopmaster | #
+The Kick | Tutorial - loopmaster](https://loopmaster.xyz/tutorials/how-to-synthesize-a-house-loop)
 * [ | “Players are selfish”: Fallout 2’s Chris Avellone describes his game design philosophy | Table-top takeaways | “Players are selfish”: Fallout 2’s Chris Avellone describes his game design philosophy - Ars Technica](https://arstechnica.com/gaming/2025/12/fallout-2-designer-chris-avellone-recalls-his-first-forays-into-game-development/)
 * [ | 364 | LESSWRONG | Claude 4.5 Opus' Soul Document — LessWrong](https://www.lesswrong.com/posts/vpNG99GhbBoLov9og/claude-4-5-opus-soul-document)
 * [ | STARFlow-V | End-to-End Video Generative Modeling with Normalizing Flows | STARFlow-V: End-to-End Video Generative Modeling with Normalizing Flows](https://starflow-v.github.io/)
