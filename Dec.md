@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | SVG Filters - Clickjacking 2.0 | Liquid SVGs | SVG Filters - Clickjacking 2.0 Ʊ lyra's epic blog](https://lyra.horse/blog/2025/12/svg-clickjacking/)
 * [ | loopmaster | #
 The Kick | Tutorial - loopmaster](https://loopmaster.xyz/tutorials/how-to-synthesize-a-house-loop)
 * [ | “Players are selfish”: Fallout 2’s Chris Avellone describes his game design philosophy | Table-top takeaways | “Players are selfish”: Fallout 2’s Chris Avellone describes his game design philosophy - Ars Technica](https://arstechnica.com/gaming/2025/12/fallout-2-designer-chris-avellone-recalls-his-first-forays-into-game-development/)
