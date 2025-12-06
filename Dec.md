@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  |  | arduino express mod ](https://gaggiuino.github.io/#/?id=home)
 * [ | SVG Filters - Clickjacking 2.0 | Liquid SVGs | SVG Filters - Clickjacking 2.0 Ʊ lyra's epic blog](https://lyra.horse/blog/2025/12/svg-clickjacking/)
 * [ | loopmaster | #
 The Kick | Tutorial - loopmaster](https://loopmaster.xyz/tutorials/how-to-synthesize-a-house-loop)
