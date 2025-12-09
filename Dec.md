@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Adenosine as the metabolic common path of rapid antidepressant action: The coffee paradox | Article Contents | Adenosine as the metabolic common path of rapid antidepressant action: The coffee paradox in: Brain Medicine Early Online Release | Genomic Press](https://genomicpress.kglmeridian.com/view/journals/brainmed/aop/article-10.61373-bm025c.0134/article-10.61373-bm025c.0134.xml)
 * [ | The Unexpected Effectiveness of One-Shot Decompilation with Claude | Chris' Blog | The Unexpected Effectiveness of One-Shot Decompilation with Claude | Chris' Blog](https://blog.chrislewis.au/the-unexpected-effectiveness-of-one-shot-decompilation-with-claude/)
 * [ |  |  | arduino express mod ](https://gaggiuino.github.io/#/?id=home)
 * [ | SVG Filters - Clickjacking 2.0 | Liquid SVGs | SVG Filters - Clickjacking 2.0 Ʊ lyra's epic blog](https://lyra.horse/blog/2025/12/svg-clickjacking/)
