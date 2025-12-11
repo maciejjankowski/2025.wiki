@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | The ADHD Doer newsletter | Strukturyzacja myśli - porządek w chaosie umysłu | 5 powodów by robić notatki (2 Cię zaskoczą)](https://hiperaktywnynewsletter.substack.com/p/robisz-notatki-to-znaczy-ze-juz-biohackujesz?r=4bbktd&utm_campaign=post&utm_medium=web&triedRedirect=true)
 * [ |  | Modern Walkmans | Modern Walkmans ▶ Walkman.land](https://walkman.land/modern)
 * [ |  | Writing an LLM from scratch, part 28 -- training a base model from scratch on an RTX 3090 | Writing an LLM from scratch, part 28 -- training a base model from scratch on an RTX 3090 :: Giles' blog](https://www.gilesthomas.com/2025/12/llm-from-scratch-28-training-a-base-model-from-scratch)
 * [ | Adenosine as the metabolic common path of rapid antidepressant action: The coffee paradox | Article Contents | Adenosine as the metabolic common path of rapid antidepressant action: The coffee paradox in: Brain Medicine Early Online Release | Genomic Press](https://genomicpress.kglmeridian.com/view/journals/brainmed/aop/article-10.61373-bm025c.0134/article-10.61373-bm025c.0134.xml)
