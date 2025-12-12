@@ -1,5 +1,6 @@
 worth checking:
 
+* [No description, website, or topics provided. | Search code, repositories, users, issues, pull requests... | Navigation Menu | fr33-sh/Tripwire](https://github.com/fr33-sh/Tripwire)
 * [ | The ADHD Doer newsletter | Strukturyzacja myśli - porządek w chaosie umysłu | 5 powodów by robić notatki (2 Cię zaskoczą)](https://hiperaktywnynewsletter.substack.com/p/robisz-notatki-to-znaczy-ze-juz-biohackujesz?r=4bbktd&utm_campaign=post&utm_medium=web&triedRedirect=true)
 * [ |  | Modern Walkmans | Modern Walkmans ▶ Walkman.land](https://walkman.land/modern)
 * [ |  | Writing an LLM from scratch, part 28 -- training a base model from scratch on an RTX 3090 | Writing an LLM from scratch, part 28 -- training a base model from scratch on an RTX 3090 :: Giles' blog](https://www.gilesthomas.com/2025/12/llm-from-scratch-28-training-a-base-model-from-scratch)
