@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  | 19 Answers | How do I convert a video to GIF using ffmpeg, with reasonable quality? - Super User](https://superuser.com/questions/556029/how-do-i-convert-a-video-to-gif-using-ffmpeg-with-reasonable-quality)
 * [No description, website, or topics provided. | Search code, repositories, users, issues, pull requests... | Navigation Menu | Toon-nooT/epsteins-phone-reconstructed](https://github.com/Toon-nooT/epsteins-phone-reconstructed)
 * [ | Super-Emitter of the most Damaging Greenhouse Gas found in Germany | Nike shoes, Soundproof Windows, and Switchgear | Super-Emitter of the most Damaging Greenhouse Gas found in Germany | Industry Decarbonization Newsletter](https://industrydecarbonization.com/news/super-emitter-of-the-most-damaging-greenhouse-gas-found-in-germany.html)
 * [No description, website, or topics provided. | Search code, repositories, users, issues, pull requests... | Navigation Menu | fr33-sh/Tripwire](https://github.com/fr33-sh/Tripwire)
