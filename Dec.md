@@ -1,6 +1,7 @@
 worth checking:
 
 * [ | Getting into public speaking | Preparation & Logistics | Getting into public speaking - James Brooks](https://james.brooks.page/blog/getting-into-public-speaking)
+* [ | Getting into public speaking | Preparation & Logistics | Getting into public speaking - James Brooks](https://james.brooks.page/blog/getting-into-public-speaking)
 * [ | How to convert your screen recordings to GIF on macOS? — Productivity #1 | Interaction Dynamics | How to convert your screen recordings to GIF on macOS? — Productivity #1 | by Thibault Friedrich | Interaction Dynamics](https://blog.interaction-dynamics.io/how-to-convert-your-screen-recordings-to-gif-on-macos-productivity-1-781dbe56fe5c)
 * [ |  | 19 Answers | How do I convert a video to GIF using ffmpeg, with reasonable quality? - Super User](https://superuser.com/questions/556029/how-do-i-convert-a-video-to-gif-using-ffmpeg-with-reasonable-quality)
 * [No description, website, or topics provided. | Search code, repositories, users, issues, pull requests... | Navigation Menu | Toon-nooT/epsteins-phone-reconstructed](https://github.com/Toon-nooT/epsteins-phone-reconstructed)
