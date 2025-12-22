@@ -1,5 +1,6 @@
 worth checking:
 
+* [Typst-based CV/resume generator for academics and engineers | Search code, repositories, users, issues, pull requests... | Navigation Menu | rendercv/rendercv: Typst-based CV/resume generator for academics and engineers](https://github.com/rendercv/rendercv)
 * [ | Getting into public speaking | Preparation & Logistics | Getting into public speaking - James Brooks](https://james.brooks.page/blog/getting-into-public-speaking)
 * [ | Getting into public speaking | Preparation & Logistics | Getting into public speaking - James Brooks](https://james.brooks.page/blog/getting-into-public-speaking)
 * [ | How to convert your screen recordings to GIF on macOS? — Productivity #1 | Interaction Dynamics | How to convert your screen recordings to GIF on macOS? — Productivity #1 | by Thibault Friedrich | Interaction Dynamics](https://blog.interaction-dynamics.io/how-to-convert-your-screen-recordings-to-gif-on-macos-productivity-1-781dbe56fe5c)
