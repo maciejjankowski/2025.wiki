@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | I Ching Divination | I Ching Articles | Free I Ching Online: Coin & Yarrow Stalk Divination (Book of Changes)](https://castiching.com/)
 * [Typst-based CV/resume generator for academics and engineers | Search code, repositories, users, issues, pull requests... | Navigation Menu | rendercv/rendercv: Typst-based CV/resume generator for academics and engineers](https://github.com/rendercv/rendercv)
 * [ | Getting into public speaking | Preparation & Logistics | Getting into public speaking - James Brooks](https://james.brooks.page/blog/getting-into-public-speaking)
 * [ | Getting into public speaking | Preparation & Logistics | Getting into public speaking - James Brooks](https://james.brooks.page/blog/getting-into-public-speaking)
