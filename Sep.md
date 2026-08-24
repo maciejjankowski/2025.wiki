@@ -1,247 +1,111 @@
-worth checking:
+# Sep 2025
+
+80 links - Work 46 · Music 9 · Fun 12 · Life 13
+
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [Exploring OpenAI's Whisper with Non-English Voices](https://saeedesmaili.com/exploring-openai-whisper-with-non-english-voices/) - Comparison of Whisper.cpp performance on non-English audio with optimization strategies and translation recommendations.  · [#speech-to-text](Index-by-Tag#speech-to-text) [#multilingual](Index-by-Tag#multilingual) [#llm-inference](Index-by-Tag#llm-inference)
+* **A** [Pairing with Claude Code to Rebuild My Startup's Website](https://blog.nseldeib.com/p/pairing-with-claude-code-to-rebuild) - Case study using Claude Code and MCP servers for full-stack website rebuild; practical AI-assisted workflow.  · [#claude-code](Index-by-Tag#claude-code) [#ai-development](Index-by-Tag#ai-development) [#case-study](Index-by-Tag#case-study)
+* **A** [How to Use Claude Code Subagents to Parallelize Development](https://zachwills.net/how-to-use-claude-code-subagents-to-parallelize-development/) - Guide to spawning and coordinating multiple AI subagents within Claude Code for parallel task execution.  · [#ai-coding](Index-by-Tag#ai-coding) [#claude-code](Index-by-Tag#claude-code) [#workflow](Index-by-Tag#workflow)
+* **A** [Experimenting with Local LLMs on macOS](https://blog.6nok.org/experimenting-with-local-llms-on-macos/) - Developer guide to downloading and running LLMs locally on macOS for experimentation and privacy.  · [#local-llm](Index-by-Tag#local-llm) [#macos](Index-by-Tag#macos) [#llm-inference](Index-by-Tag#llm-inference)
+* **A** [Whisper.cpp: C/C++ Port of OpenAI's Whisper Speech Recognition](https://github.com/ggml-org/whisper.cpp/tree/master?tab=readme-ov-file) - Efficient C/C++ implementation of OpenAI's Whisper model for local speech-to-text deployment.  · [#speech-to-text](Index-by-Tag#speech-to-text) [#local-inference](Index-by-Tag#local-inference) [#open-source](Index-by-Tag#open-source)
+* **B** [Claude Code Framework Wars](https://shmck.substack.com/p/claude-code-framework-wars) - Analysis of developer approaches to AI-assisted coding, exploring frameworks, orchestration patterns, and standards for AI agents.  · [#ai-coding](Index-by-Tag#ai-coding) [#claude-code](Index-by-Tag#claude-code) [#workflow](Index-by-Tag#workflow)
+* **B** [Becoming the Person Who Does the Thing](https://www.fredrivett.com/2025/09/10/becoming-the-person-who-does-the-thing/) - Essay on how internal identity shapes behavior, arguing that deliberate identity work can transform professional capabilities.  · [#identity](Index-by-Tag#identity) [#productivity](Index-by-Tag#productivity) [#self-improvement](Index-by-Tag#self-improvement)
+* **B** [Awesome Copilot: Community-Contributed Instructions and Configurations](https://github.com/github/awesome-copilot/tree/main) - Curated collection of prompts, instructions, and configurations for GitHub Copilot contributed by the developer community.  · [#ai-coding](Index-by-Tag#ai-coding) [#github-copilot](Index-by-Tag#github-copilot) [#prompt-eng](Index-by-Tag#prompt-eng)
+* **B** [How FOSS Projects Handle Legal Takedown Requests](https://f-droid.org/2025/09/10/how-foss-projects-handle-legal-takedown-requests.html) - Practical guide for open-source projects responding to copyright, censorship, and privacy-related legal takedown notices.  · [#open-source](Index-by-Tag#open-source) [#legal](Index-by-Tag#legal) [#foss](Index-by-Tag#foss)
+* **B** [GPT-5 Thinking in ChatGPT (Research Goblin) Is Shockingly Good at Search](https://simonwillison.net/2025/Sep/6/research-goblin/) - Analysis of OpenAI's o3/GPT-5 reasoning model's effectiveness at search-backed research and information synthesis.  · [#llm-search](Index-by-Tag#llm-search) [#ai-tools](Index-by-Tag#ai-tools)
+* **B** [WhisperX: Speech Recognition with Word-Level Timestamps](https://github.com/m-bain/whisperX) - Enhanced Whisper implementation adding word-level timestamps and speaker diarization for detailed transcription.  · [#speech-to-text](Index-by-Tag#speech-to-text) [#diarization](Index-by-Tag#diarization) [#timestamps](Index-by-Tag#timestamps)
+* **B** [Chatbox: User-Friendly Desktop Client for AI Models](https://github.com/chatboxai/chatbox) - Cross-platform desktop application supporting multiple LLM providers including GPT, Claude, Gemini, and Ollama.  · [#ai-tools](Index-by-Tag#ai-tools) [#llm-client](Index-by-Tag#llm-client)
+* **B** [Machine Learning Equations Cheat Sheet: Entropy to Attention](https://chizkidd.github.io//2025/05/30/machine-learning-key-math-eqns/) - Comprehensive mathematical reference guide covering key ML foundations from information theory to transformers.  · [#machine-learning](Index-by-Tag#machine-learning) [#reference](Index-by-Tag#reference) [#mathematics](Index-by-Tag#mathematics)
+* **B** [Agent OS: System for Better AI Agent Development](https://github.com/buildermethods/agent-os) - Framework for injecting codebase standards and writing better specifications for spec-driven AI development.  · [#ai-coding](Index-by-Tag#ai-coding) [#agent-development](Index-by-Tag#agent-development) [#spec-driven](Index-by-Tag#spec-driven)
+* **B** [Do the Simplest Thing That Could Possibly Work](https://www.seangoedecke.com/the-simplest-thing-that-could-possibly-work/) - Philosophy of minimal system design that iterates based on real needs rather than speculative requirements.  · [#software-design](Index-by-Tag#software-design) [#philosophy](Index-by-Tag#philosophy) [#minimalism](Index-by-Tag#minimalism)
+* **B** [How to Influence Others Without Manipulating Them](https://andiroberts.com/leadership-questions/how-to-influence-others-without-manipulating) - Executive coaching framework for ethical influence; trust-building techniques without manipulation tactics.  · [#leadership](Index-by-Tag#leadership) [#coaching](Index-by-Tag#coaching) [#influence](Index-by-Tag#influence)
+* **B** [How to Make Sense of Any Mess](https://www.howtomakesenseofanymess.com/) - Information architecture principles by Abby Covert; taxonomy design and knowledge organization methodology.  · [#information-architecture](Index-by-Tag#information-architecture) [#taxonomy](Index-by-Tag#taxonomy) [#design](Index-by-Tag#design)
+* **B** [Modular Manifolds – Geometric Neural Optimizer Framework](https://thinkingmachines.ai/blog/modular-manifolds/) - Advanced ML research on geometric co-design of neural optimizers; manifold constraints and manifold theory.  · [#machine-learning](Index-by-Tag#machine-learning) [#optimization](Index-by-Tag#optimization) [#research](Index-by-Tag#research)
+* **B** [How Thousands of 'Overworked, Underpaid' Humans Train Google's AI](https://www.theguardian.com/technology/2025/sep/11/google-gemini-ai-training-humans) - Investigation into working conditions and poor compensation of AI raters training Google's Gemini chatbot.  · [#ai-training](Index-by-Tag#ai-training) [#labor-practices](Index-by-Tag#labor-practices)
+* **B** [Obsidian Note Codes Plugin](https://ezhik.jp/obsidian/note-codes/) - Custom plugin for Obsidian that generates unique codes for notes; improves linking and cross-referencing.  · [#obsidian](Index-by-Tag#obsidian) [#plugin](Index-by-Tag#plugin) [#note-taking](Index-by-Tag#note-taking)
+* **B** [Trystero: Make Any Site Multiplayer in a Few Lines](https://oxism.com/trystero/) - Serverless WebRTC matchmaking library enabling peer-to-peer multiplayer functionality with minimal code.  · [#web-dev](Index-by-Tag#web-dev) [#webrtc](Index-by-Tag#webrtc) [#multiplayer](Index-by-Tag#multiplayer)
+* **B** [React Won by Default – And It's Killing Frontend Innovation](https://www.lorenstew.art/blog/react-won-by-default/) - Tech opinion on React dominance limiting frontend ecosystem diversity; analysis of tooling monoculture.  · [#frontend](Index-by-Tag#frontend) [#react](Index-by-Tag#react) [#tech-opinion](Index-by-Tag#tech-opinion)
+* **B** [LISP From Nothing: Building Lisp from First Principles](https://t3x.org/lfn/index.html) - Book (344 pages) teaching Lisp language design from fundamental concepts with practical source code.  · [#lisp](Index-by-Tag#lisp) [#language-design](Index-by-Tag#language-design) [#programming-fundamentals](Index-by-Tag#programming-fundamentals) · [M](For-Maciek)
+* **B** [Tim Denning (@Tim_Denning) – X Profile](https://x.com/Tim_Denning) - Content creator teaching digital business and solopreneurship; 1B+ views and seven-figure revenue.  · [#content-creation](Index-by-Tag#content-creation) [#business](Index-by-Tag#business) [#entrepreneurship](Index-by-Tag#entrepreneurship)
+* **B** [Cognitive Load Is What Matters](https://github.com/zakirullin/cognitive-load) - Principles for managing cognitive load through code clarity and simplicity in software design.  · [#code-quality](Index-by-Tag#code-quality) [#software-design](Index-by-Tag#software-design) [#readability](Index-by-Tag#readability)
+* **B** [Jekyll Themes – Curated Directory](https://jekyllthemes.io/) - Directory of Jekyll themes for static site building; design templates for GitHub Pages sites.  · [#jekyll](Index-by-Tag#jekyll) [#static-sites](Index-by-Tag#static-sites) [#web-design](Index-by-Tag#web-design)
+* **B** [We Politely Insist: Your LLM Must Learn the Persian Art of Taarof](https://arxiv.org/abs/2509.01035) - arXiv paper on LLMs learning Persian cultural communication norms and politeness conventions.  · [#llm](Index-by-Tag#llm) [#cultural-ai](Index-by-Tag#cultural-ai) [#nlp](Index-by-Tag#nlp)
+* **B** [Justin Welsh – Solopreneur Business Builder](https://www.justinwelsh.me/) - Portfolio of one-person businesses scaling to $5M; revenue generation and content strategy.  · [#solopreneur](Index-by-Tag#solopreneur) [#business-building](Index-by-Tag#business-building) [#revenue](Index-by-Tag#revenue)
+* **B** [llama.cpp Installation Guide](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md) - Official documentation for installing and configuring llama.cpp for local LLM inference.  · [#local-llm](Index-by-Tag#local-llm) [#llm-inference](Index-by-Tag#llm-inference) [#setup-guide](Index-by-Tag#setup-guide)
+* **B** [Why I Created Fabric: AI Workflows Origin Story](https://danielmiessler.com/blog/fabric-origin-story) - Origin story and motivation behind the Fabric project for building AI workflow patterns.  · [#ai-workflows](Index-by-Tag#ai-workflows) [#prompt-eng](Index-by-Tag#prompt-eng) [#tools](Index-by-Tag#tools)
+* **C** [SpikingBrain-7B: Spiking Neural Network Large Language Model](https://github.com/BICLab/SpikingBrain-7B?tab=readme-ov-file) - 7-billion parameter model combining spiking neural networks, efficient attention mechanisms, and mixture-of-experts modules.  · [#llm-research](Index-by-Tag#llm-research) [#neural-architecture](Index-by-Tag#neural-architecture)
+* **C** [Nick Huber (@sweatystartup) – X Profile](https://x.com/sweatystartup) - Real estate and startup operator; content on business building, bootstrapping, and operational excellence.  · [#entrepreneurship](Index-by-Tag#entrepreneurship) [#business](Index-by-Tag#business) [#twitter](Index-by-Tag#twitter)
+* **C** [TPDE-LLVM: 10-20x Faster LLVM -O0 Backend](https://discourse.llvm.org/t/tpde-llvm-10-20x-faster-llvm-o0-back-end/86664) - LLVM fork achieving 10-20x faster compilation at -O0 optimization level with similar runtime performance.  · [#compiler](Index-by-Tag#compiler) [#performance](Index-by-Tag#performance) [#dev-tools](Index-by-Tag#dev-tools)
+* **C** [JSON Resume – Community Projects Directory](https://jsonresume.org/projects) - Curated directory of tools and themes built around JSON Resume standard; portfolio generation ecosystem.  · [#json-resume](Index-by-Tag#json-resume) [#portfolio](Index-by-Tag#portfolio) [#tooling](Index-by-Tag#tooling)
+* **C** [Handy – Cross-Platform Speech-to-Text](https://handy.computer/) - Free, open-source speech-to-text application; works across platforms without proprietary backends.  · [#accessibility](Index-by-Tag#accessibility) [#speech-to-text](Index-by-Tag#speech-to-text) [#open-source](Index-by-Tag#open-source)
+* **C** [Od Developera Do Foundera 3.0 – Polish Founder Course](https://oddeveloperadofoundera.pl/) - Polish-language intensive on developer-to-founder transition; enrollment closed, waitlist only.  · [#founder-education](Index-by-Tag#founder-education) [#entrepreneurship](Index-by-Tag#entrepreneurship) [#polish](Index-by-Tag#polish)
+* **C** [Mission News – WordPress Theme](https://wordpress.org/themes/mission-news/) - Newspaper-style WordPress theme for publishers; responsive design for content-heavy sites.  · [#wordpress](Index-by-Tag#wordpress) [#web-design](Index-by-Tag#web-design) [#publishing](Index-by-Tag#publishing)
+* **C** [IVONA Text-to-Speech – APKPure](https://apkpure.com/developer/IVONA%20Text-to-Speech) - Android text-to-speech engine; voice synthesis app for accessibility and audio playback.  · [#accessibility](Index-by-Tag#accessibility) [#text-to-speech](Index-by-Tag#text-to-speech) [#android](Index-by-Tag#android) · `dead`
+* **C** [PixMira AI: Free AI Photo Editor and Image Generator](https://banana-ai.org/) - Free online AI tool combining text-prompt editing, style transfer, and image generation.  · [#ai-image-gen](Index-by-Tag#ai-image-gen) [#photo-editing](Index-by-Tag#photo-editing) [#ai-tools](Index-by-Tag#ai-tools)
+* **C** [Qwen Ecosystem Expands Rapidly, Accelerating AI Adoption](https://www.alizila.com/qwen-ecosystem-expands-rapidly-accelerating-ai-adoption-across-industries/) - Alibaba's Qwen3 hybrid reasoning model gaining traction across platforms and industries.  · [#llm-models](Index-by-Tag#llm-models) [#ai-industry](Index-by-Tag#ai-industry)
+* **C** [My Advice After Applying to 450 Positions Before Getting Hired](https://news.ycombinator.com/item?id=45073589) - Practical job search advice and lessons learned from an intensive application campaign.  · [#career](Index-by-Tag#career) [#job-search](Index-by-Tag#job-search) [#networking](Index-by-Tag#networking)
+* **C** [Launch HN: Bitrig (YC S25) - Build Swift Apps on iPhone](https://news.ycombinator.com/item?id=45041185) - YC-backed tool enabling native Swift application development directly on iPhone.  · [#ios-dev](Index-by-Tag#ios-dev) [#programming-tools](Index-by-Tag#programming-tools) [#mobile](Index-by-Tag#mobile)
+* **C** [MONTHLY 1K: How to Make A $1,000 a Month Business](https://appsumo.teachable.com/courses/enrolled/333457) - Course on building and scaling a business generating $1,000 monthly revenue.  · [#business](Index-by-Tag#business) [#entrepreneurship](Index-by-Tag#entrepreneurship) [#income](Index-by-Tag#income)
+* **D** [(unverified - page not reachable)](https://imindmap.app/) - (unverified - page not reachable)  · [#mind-mapping](Index-by-Tag#mind-mapping)
+* **D** [(unverified - page not reachable)](https://x.com/ThoughtleaderHQ) - (unverified - page not reachable)  · [#twitter](Index-by-Tag#twitter) [#content](Index-by-Tag#content) · `dead`
+* **D** [Tasker TTS IVONA Engine Collections 2021](https://www.reddit.com/r/tasker/comments/oldkun/tts_ivona_tts_engine_collections_2021/) - (unverified - page not reachable)  · [#android](Index-by-Tag#android) [#automation](Index-by-Tag#automation) [#tts](Index-by-Tag#tts) · [M](For-Maciek)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **A** [Zynthian: Open Source Synthesizer Platform](https://zynthian.org/) - Open-source synthesizer delivering diverse sounds through portable, hackable hardware with extensive customization.  · [#synth](Index-by-Tag#synth) [#diy-music](Index-by-Tag#diy-music) [#open-source](Index-by-Tag#open-source) · [M](For-Maciek)
+* **A** [HISE: Open Source Toolkit for Building Virtual Instruments](https://hise.dev/) - Framework for creating virtual instruments, samplers, drum engines, and DSP effects as professional plugins.  · [#synth-dev](Index-by-Tag#synth-dev) [#vst-development](Index-by-Tag#vst-development) [#audio-dsp](Index-by-Tag#audio-dsp) · [M](For-Maciek)
+* **B** [Why I Ditched Spotify and Set Up My Own Music Stack](https://leshicodes.github.io/blog/spotify-migration/) - Technical guide to building a personal music stack alternative to Spotify's centralized streaming service.  · [#music-hosting](Index-by-Tag#music-hosting) [#self-hosting](Index-by-Tag#self-hosting) [#indie-music](Index-by-Tag#indie-music) · [M](For-Maciek)
+* **B** [Yoshimi Pi: Portable Software Synth in a Box](https://www.musically.me.uk/YoshimiPi/index.html) - Portable 7-inch touchscreen synthesizer running Yoshimi software, designed for mobile music production.  · [#synth](Index-by-Tag#synth) [#diy-music](Index-by-Tag#diy-music) [#raspberry-pi](Index-by-Tag#raspberry-pi) · [M](For-Maciek)
+* **B** [Drum Trigs in Fugue Machine Rubato: Advanced Sequencing Guide](https://cdm.link/fugue-machine-rubato-drum-trig/) - Tutorial on using drum triggers to weave drum hits into melodic sequences in Fugue Machine Rubato.  · [#music-software](Index-by-Tag#music-software) [#sequencing](Index-by-Tag#sequencing) [#drum-machine](Index-by-Tag#drum-machine) · [M](For-Maciek)
+* **B** [Granular: Experimental Grain Sampler](https://orllewin.itch.io/granular) - Experimental granular synthesis tool enabling creative grain-based manipulation of audio samples.  · [#music-software](Index-by-Tag#music-software) [#sampling](Index-by-Tag#sampling) [#granular-synthesis](Index-by-Tag#granular-synthesis) · [M](For-Maciek)
+* **B** [minisynth: Virtual Analog Synthesizer for Raspberry Pi](https://github.com/rsta2/minisynth) - Open-source virtual analog synthesis implementation for Raspberry Pi with full customization.  · [#synth](Index-by-Tag#synth) [#diy-music](Index-by-Tag#diy-music) [#raspberry-pi](Index-by-Tag#raspberry-pi) · [M](For-Maciek)
+* **B** [Red Panda Delay/Echo Pedals](https://www.thomann.de/intl/red_panda_delays_and_echos.html) - Specialized delay and echo effect pedals from Red Panda available for purchase on Thomann.  · [#effects-pedals](Index-by-Tag#effects-pedals) [#music-gear](Index-by-Tag#music-gear) · [M](For-Maciek)
+* **C** [Nuclear: Streaming Music Player That Finds Free Music](https://github.com/nukeop/nuclear) - Open-source streaming music player aggregating free music from multiple sources into one interface.  · [#music-streaming](Index-by-Tag#music-streaming) [#open-source](Index-by-Tag#open-source) [#music-player](Index-by-Tag#music-player) · [M](For-Maciek)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **B** [The Cheapest Flash Microcontroller You Can Buy Is Actually an Arm Cortex-M0+](https://jaycarlson.net/2023/02/04/the-cheapest-flash-microcontroller-you-can-buy-is-actually-an-arm-cortex-m0/) - Evaluation of ultra-cheap ARM Cortex-M0+ microcontrollers, particularly Puya's 10-cent PY32 series and their implications for embedded design.  · [#microcontroller](Index-by-Tag#microcontroller) [#embedded](Index-by-Tag#embedded) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **B** [Reverse Engineering Solos Smart Glasses](https://jfloren.net/b/2025/8/28/0) - Technical deep-dive into reverse engineering Solos smart glasses protocol and undocumented hardware specifications.  · [#reverse-engineering](Index-by-Tag#reverse-engineering) [#hardware](Index-by-Tag#hardware) [#maker](Index-by-Tag#maker) · [M](For-Maciek)
+* **B** [2.13-inch Touch e-Paper HAT Manual – Waveshare](https://www.waveshare.com/wiki/2.13inch_Touch_e-Paper_HAT_Manual#Install_Python_Libraries) - Detailed hardware manual and Python library installation for Raspberry Pi e-ink display module.  · [#raspberry-pi](Index-by-Tag#raspberry-pi) [#electronics](Index-by-Tag#electronics) [#display](Index-by-Tag#display) · [M](For-Maciek)
+* **B** [AI Model Trapped in Raspberry Pi](https://blog.adafruit.com/2025/09/26/ai-model-trapped-in-raspberry-pi-piday-raspberrypi/) - Adafruit blog post on edge AI deployment; running neural models directly on RPi hardware.  · [#raspberry-pi](Index-by-Tag#raspberry-pi) [#ai-edge](Index-by-Tag#ai-edge) [#maker-projects](Index-by-Tag#maker-projects) · [M](For-Maciek) · `dead`
+* **C** [EPSON TM-T88V Thermal Printer Driver](https://github.com/groolot/epson-tm-t88v-driver) - GitHub driver repository for EPSON thermal receipt printer; integration and troubleshooting for POS systems.  · [#printer](Index-by-Tag#printer) [#hardware-driver](Index-by-Tag#hardware-driver) [#pos-integration](Index-by-Tag#pos-integration) · [M](For-Maciek)
+* **C** [Hosting a Website on a Disposable Vape](https://bogdanthegeek.github.io/blog/projects/vapeserver/) - Creative hardware hack using vape device as minimal web server; unconventional maker engineering project.  · [#hardware](Index-by-Tag#hardware) [#maker-projects](Index-by-Tag#maker-projects) [#hacking](Index-by-Tag#hacking) · [M](For-Maciek)
+* **C** [Show HN: The Text Disappears When You Screenshot It](https://news.ycombinator.com/item?id=45284311) - Technical proof-of-concept for unscreenshottable text; privacy/security novelty using visual obfuscation.  · [#security](Index-by-Tag#security) [#privacy](Index-by-Tag#privacy) [#technical-curiosity](Index-by-Tag#technical-curiosity) · [M](For-Maciek)
+* **C** [Anycrap – The Store of Impossible Products](https://anycrap.shop/) - AI-generated parody ecommerce catalog; humorous demonstration of generative image and product pages.  · [#ai-art](Index-by-Tag#ai-art) [#satire](Index-by-Tag#satire) [#ecommerce](Index-by-Tag#ecommerce) · [M](For-Maciek)
+* **C** [Seedbox-lite: Lightweight Torrent Media Center](https://github.com/hotheadhacker/seedbox-lite) - Self-hosted torrent and media management application for centralized content organization.  · [#self-hosting](Index-by-Tag#self-hosting) [#media-server](Index-by-Tag#media-server) [#torrent](Index-by-Tag#torrent) · [M](For-Maciek)
+* **C** [love.math - LÖVE Framework Math Library](https://love2d.org/wiki/love.math) - Lua game engine math module providing functions for 2D graphics and physics calculations.  · [#game-dev](Index-by-Tag#game-dev) [#lua](Index-by-Tag#lua) [#creative-coding](Index-by-Tag#creative-coding) · [M](For-Maciek) · [archived](https://web.archive.org/web/20250917034611/https://love2d.org/wiki/love.math)
+* **C** [Printing to Epson Thermal Receipt Printer](https://forums.raspberrypi.com/viewtopic.php?t=19883) - (unverified - page not reachable)  · [#raspberry-pi](Index-by-Tag#raspberry-pi) [#printing](Index-by-Tag#printing) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **D** [Android Virtual Machine on macOS – Reddit Thread](https://www.reddit.com/r/MacOS/comments/yujeuz/android_virtual_machine_on_macos/) - (unverified - page not reachable)  · [#android](Index-by-Tag#android) [#macos](Index-by-Tag#macos) [#virtualization](Index-by-Tag#virtualization) · [M](For-Maciek)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **B** [Reichstag Fire Decree - 1933](https://encyclopedia.ushmm.org/content/en/article/reichstag-fire-decree) - Historical documentation of the 1933 Nazi decree suspending civil liberties and enabling totalitarian consolidation of power.  · [#history](Index-by-Tag#history) [#political](Index-by-Tag#political)
+* **B** [Bloomberg TV (@BloombergTV) – X Profile](https://x.com/BloombergTV) - Financial news and market analysis; breaking stories and exclusive interviews on business topics.  · [#finance](Index-by-Tag#finance) [#news](Index-by-Tag#news) [#markets](Index-by-Tag#markets)
+* **B** [Steve Hanke (@steve_hanke) – Applied Economics Professor](https://x.com/steve_hanke) - Johns Hopkins economist and commodity trader; analysis on FX markets and economic policy.  · [#economics](Index-by-Tag#economics) [#finance](Index-by-Tag#finance) [#policy](Index-by-Tag#policy)
+* **C** [The Case Against Social Media Is Stronger Than You Think](https://arachnemag.substack.com/p/the-case-against-social-media-is) - Critical analysis of social media harms exceeding commonly cited concerns; response to pro-social-media advocates.  · [#social-media](Index-by-Tag#social-media) [#philosophy](Index-by-Tag#philosophy)
+* **C** [Personality Disorders as Relational Disorders](https://www.psychiatrymargins.com/p/personality-disorders-as-relational) - Computational framework for understanding personality pathology; relational and systemic psychiatric perspective.  · [#psychology](Index-by-Tag#psychology) [#psychiatry](Index-by-Tag#psychiatry) [#personality](Index-by-Tag#personality)
+* **C** [The Delusion Machine: What Happened When I Fed My Soul into an LLM](https://hedgehogreview.com/web-features/thr/posts/the-delusion-machine) - Personal essay exploring psychological and philosophical implications of deep engagement with language models.  · [#ai-ethics](Index-by-Tag#ai-ethics) [#philosophy](Index-by-Tag#philosophy) [#personal-reflection](Index-by-Tag#personal-reflection)
+* **C** [Neurobiological Substrates of Altered States via Breathwork and Music](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0329411) - Scientific study of neurological effects of breathing techniques and music in inducing altered consciousness.  · [#neuroscience](Index-by-Tag#neuroscience) [#wellness](Index-by-Tag#wellness) [#music-therapy](Index-by-Tag#music-therapy)
+* **C** [The Link Between Trauma, Drug Use, and Our Search to Feel Better](https://lithub.com/the-link-between-trauma-drug-use-and-our-search-to-feel-better/) - Literary exploration of self-medication patterns across history; psychological and sociological perspective.  · [#psychology](Index-by-Tag#psychology) [#wellness](Index-by-Tag#wellness) [#trauma](Index-by-Tag#trauma)
+* **C** [You Can Try to Like Stuff](https://dynomight.net/liking/) - Essay on deliberately cultivating appreciation for unfamiliar things through intentional hobby exploration.  · [#philosophy](Index-by-Tag#philosophy) [#hobbies](Index-by-Tag#hobbies) [#mindfulness](Index-by-Tag#mindfulness)
+* **C** [A Love Letter to My Future Employer](https://catzkorn.dev/blog/love-letter/) - Personal reflection from bootcamp student on career aspirations and professional expectations.  · [#career](Index-by-Tag#career) [#personal-branding](Index-by-Tag#personal-branding) [#job-search](Index-by-Tag#job-search)
+* **C** [GMI (@Global_Mil_Info) – X Profile](https://x.com/Global_Mil_Info) - Military and geopolitical intelligence curation; verified news from global conflict sources.  · [#geopolitics](Index-by-Tag#geopolitics) [#intelligence](Index-by-Tag#intelligence) [#news](Index-by-Tag#news)
+* **C** [jack (@jack) – X Profile](https://x.com/jack) - Jack Dorsey's personal profile; libertarian commentary and business/technology opinions.  · [#politics](Index-by-Tag#politics) [#entrepreneurship](Index-by-Tag#entrepreneurship) [#twitter](Index-by-Tag#twitter)
+* **D** [Gen Z Hiring Nightmare – Jerome Powell and Economists Agree](https://finance.yahoo.com/news/top-economists-jerome-powell-agree-123000061.html?guccounter=1&guce_referrer=aHR0cHM6Ly9uZXdzLnljb21iaW5hdG9yLmNvbS8&guce_referrer_sig=AQAAAG-maADRilNg7kkkXE68_GH5FqMEGlTYyywtWiU4sJ9vSYeaLAY86StGNshpMM9je6fQSSK8nbswoUPHZpIhCoyY29FHzoAOOULtc82vKZxwt7jPAYC04huhGKCM1OP6FllvIK2YJJQE98VWI2drcmtWa2032fTVU-S2V4dttP3Z) - (unverified - page not reachable)  · [#labor-market](Index-by-Tag#labor-market) [#economics](Index-by-Tag#economics) [#career](Index-by-Tag#career)
 
-* [ | 2.13inch Touch e-Paper HAT Manual | Navigation menu | 2.13inch Touch e-Paper HAT Manual - Waveshare Wiki](https://www.waveshare.com/wiki/2.13inch_Touch_e-Paper_HAT_Manual#Install_Python_Libraries)
-* [ |  | 2 Answers | raspbian - Install EPSON TM-T88V printer with CUPS in Raspberry pi 3 - Raspberry Pi Stack Exchange](https://raspberrypi.stackexchange.com/questions/82426/install-epson-tm-t88v-printer-with-cups-in-raspberry-pi-3)
-* [EPSON Thermal TM-T88V Printer Driver - Issues at | Global navigation | Navigation Menu | groolot/epson-tm-t88v-driver: EPSON Thermal TM-T88V Printer Driver - Issues at](https://github.com/groolot/epson-tm-t88v-driver)
-* [ |  | Printing to Epson Thermal Reciept Printer | Printing to Epson Thermal Reciept Printer - Raspberry Pi Forums](https://forums.raspberrypi.com/viewtopic.php?t=19883)
-* [EPSON Thermal TM-T88V Printer Driver - Issues at | Global navigation | Navigation Menu | groolot/epson-tm-t88v-driver: EPSON Thermal TM-T88V Printer Driver - Issues at](https://github.com/groolot/epson-tm-t88v-driver)
 
+<!-- curator-nav -->
 
-* [ |  | BLOG | AI Model Trapped in Raspberry Pi #piday #raspberrypi « Adafruit Industries – Makers, hackers, artists, designers and engineers!](https://blog.adafruit.com/2025/09/26/ai-model-trapped-in-raspberry-pi-piday-raspberrypi/)
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
 
+**2025**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
 
-
-* [ | speak into any text field | Free | Handy](https://handy.computer/)
-
-
-
-* [ | Obsidian Note Codes | 🦔 🦔 🦔 | Obsidian Note Codes – ezhik.jp](https://ezhik.jp/obsidian/note-codes/)
-
-
-
-* [ | Computer Science > Computation and Language | quick links | [2509.01035] We Politely Insist: Your LLM Must Learn the Persian Art of Taarof](https://arxiv.org/abs/2509.01035)
-
-
-
-* [ | Nadia’s Substack | How I Worked With Claude | Pairing with Claude Code to Rebuild My Startup’s Website](https://blog.nseldeib.com/p/pairing-with-claude-code-to-rebuild)
-
-
-
-* [ | Modular Manifolds | The shape of a manifold optimizer# | Modular Manifolds - Thinking Machines Lab](https://thinkingmachines.ai/blog/modular-manifolds/)
-
-
-
-* [ | HOW TO MAKE SENSE OF ANY MESS | by Abby Covert | How to Make Sense of Any Mess](https://www.howtomakesenseofanymess.com/)
-
-* [ | iMindmap |  | iMindmap - Mind Mapping App Web Online](https://imindmap.app/)
-* [ | Community Projects |  | Projects — JSON Resume](https://jsonresume.org/projects)
-* [ | The Link Between Trauma, Drug Use, and Our Search to Feel Better | SUPPORT LIT HUB. | The Link Between Trauma, Drug Use, and Our Search to Feel Better ‹ Literary Hub](https://lithub.com/the-link-between-trauma-drug-use-and-our-search-to-feel-better/)
-* [ | Yahoo Finance | A deep freeze setting in | Top economists and Jerome Powell agree that Gen Z’s hiring nightmare is real—and it’s not about AI eating entry-level jobs](https://finance.yahoo.com/news/top-economists-jerome-powell-agree-123000061.html?guccounter=1&guce_referrer=aHR0cHM6Ly9uZXdzLnljb21iaW5hdG9yLmNvbS8&guce_referrer_sig=AQAAAG-maADRilNg7kkkXE68_GH5FqMEGlTYyywtWiU4sJ9vSYeaLAY86StGNshpMM9je6fQSSK8nbswoUPHZpIhCoyY29FHzoAOOULtc82vKZxwt7jPAYC04huhGKCM1OP6FllvIK2YJJQE98VWI2drcmtWa2032fTVU-S2V4dttP3Z)
-* [ | How can I influence others without manipulating them? | Our own doorway: The blind spot of preference | How can I influence others without manipulating them? | Andi Roberts - Executive Coach | Leadership Trainer | Facilitator](https://andiroberts.com/leadership-questions/how-to-influence-others-without-manipulating)
-* [ | Psychiatry at the Margins | Only paid subscribers can comment on this post | Personality Disorders as Relational Disorders](https://www.psychiatrymargins.com/p/personality-disorders-as-relational)
-* [ |  |  | Show HN: The text disappears when you screenshot it | Hacker News](https://news.ycombinator.com/item?id=45284311)
-
-
-* [ | Mówią „czas to pieniądz”. To nie prawda. | PARĘ SŁÓW O TWÓRCY PROGRAMU | Od Developera Do Foundera 3.0 - Od Developera do Foundera 3.0](https://oddeveloperadofoundera.pl/)
-
-
-
-* [ |  | To view keyboard shortcuts, press question mark
-View keyboard shortcuts | Nick Huber (@sweatystartup) / X](https://x.com/sweatystartup)
-
-
-
-* [ |  | To view keyboard shortcuts, press question mark
-View keyboard shortcuts | Thoughtleader (@ThoughtleaderHQ) / X](https://x.com/ThoughtleaderHQ)
-
-
-
-* [ |  | To view keyboard shortcuts, press question mark
-View keyboard shortcuts | Tim Denning (@Tim_Denning) / X](https://x.com/Tim_Denning)
-
-
-
-* [ |  | To view keyboard shortcuts, press question mark
-View keyboard shortcuts | Bloomberg TV (@BloombergTV) / X](https://x.com/BloombergTV)
-
-
-
-* [ |  | To view keyboard shortcuts, press question mark
-View keyboard shortcuts | Steve Hanke (@steve_hanke) / X](https://x.com/steve_hanke)
-
-
-
-* [ |  | To view keyboard shortcuts, press question mark
-View keyboard shortcuts | GMI (@Global_Mil_Info) / X](https://x.com/Global_Mil_Info)
-
-
-
-* [ |  | To view keyboard shortcuts, press question mark
-View keyboard shortcuts | jack (@jack) / X](https://x.com/jack)
-
-
-
-* [ | Turn your knowledge into | Start your solopreneur journey with 110 Revenue-Generating Content Ideas. | Justin Welsh | Building a portfolio of one-person businesses to $5M](https://www.justinwelsh.me/)
-
-* [ | Jekyll themes | Coderon$79 | Jekyll Themes – a curated directory](https://jekyllthemes.io/)
-* [ | Mission News | Features | Mission News | WordPress Theme | WordPress.org](https://wordpress.org/themes/mission-news/)
-
-
-* [ | Android virtual machine on macOS | USER FLAIR | Android virtual machine on macOS : r/MacOS](https://www.reddit.com/r/MacOS/comments/yujeuz/android_virtual_machine_on_macos/)
-
-
-
-* [ | IVONA Text-to-Speech |  | All IVONA Text-to-Speech Free Android Apps & Games](https://apkpure.com/developer/IVONA%20Text-to-Speech)
-
-
-
-* [ | TTS] IVONA TTS Engine Collection's (2021) | USER FLAIR | TTS] IVONA TTS Engine Collection's (2021) : r/tasker](https://www.reddit.com/r/tasker/comments/oldkun/tts_ivona_tts_engine_collections_2021/)
-
-
-
-* [ | Bring Impossible Products to Life | Search The Infinite Product Catalog | Anycrap 🛒 The Store of Infinite Products](https://anycrap.shop/)
-
-
-
-* [ | TTS] IVONA TTS Engine Collection's (2021) | USER FLAIR | TTS] IVONA TTS Engine Collection's (2021) : r/tasker](https://www.reddit.com/r/tasker/comments/oldkun/tts_ivona_tts_engine_collections_2021/)
-
-
-
-* [ | REACT WON BY DEFAULT – AND IT'S KILLING FRONTEND INNOVATION | THE INNOVATION CEILING | React Won by Default – And It's Killing Frontend Innovation | Loren Stewart](https://www.lorenstew.art/blog/react-won-by-default/)
-
-
-
-* [ | Hosting a WebSite on a Disposable Vape |  | Hosting a WebSite on a Disposable Vape :: BogdanTheGeek's Blog](https://bogdanthegeek.github.io/blog/projects/vapeserver/)
-
-
-
-* [ |  | Final Thoughts | The cheapest flash microcontroller you can buy is actually an Arm Cortex-M0+ - Jay Carlson](https://jaycarlson.net/2023/02/04/the-cheapest-flash-microcontroller-you-can-buy-is-actually-an-arm-cortex-m0/)
-
-
-
-* [ | REICHSTAG FIRE DECREE | Featured Content | Decree of the Reich President for the Protection of the People and... | Holocaust Encyclopedia](https://encyclopedia.ushmm.org/content/en/article/reichstag-fire-decree)
-
-* [ | Shawn’s Substack | The Menu of Decisions | Claude Code Framework Wars - Shawn’s Substack](https://shmck.substack.com/p/claude-code-framework-wars)
-* [ | Becoming the person who does the thing |  | Becoming the person who does the thing | @fredrivett](https://www.fredrivett.com/2025/09/10/becoming-the-person-who-does-the-thing/)
-* [ |  | How FOSS Projects Handle Legal Takedown Requests | How FOSS Projects Handle Legal Takedown Requests | F-Droid - Free and Open Source Android App Repository](https://f-droid.org/2025/09/10/how-foss-projects-handle-legal-takedown-requests.html)
-* [User-friendly Desktop Client App for AI Models/LLMs (GPT, Claude, Gemini, Ollama...) | Global navigation | Navigation Menu | chatboxai/chatbox: User-friendly Desktop Client App for AI Models/LLMs (GPT, Claude, Gemini, Ollama...)](https://github.com/chatboxai/chatbox)
-* [Community-contributed instructions, prompts, and configurations to help you make the most of GitHub Copilot. | Global navigation | Navigation Menu | github/awesome-copilot: Community-contributed instructions, prompts, and configurations to help you make the most of GitHub Copilot.](https://github.com/github/awesome-copilot/tree/main)
-
-
-* [No description, website, or topics provided. | Global navigation | Navigation Menu | BICLab/SpikingBrain-7B](https://github.com/BICLab/SpikingBrain-7B?tab=readme-ov-file)
-
-
-
-* [ | Arachne | Only paid subscribers can comment on this post | The Case Against Social Media is Stronger Than You Think](https://arachnemag.substack.com/p/the-case-against-social-media-is)
-
-
-
-* [ | How thousands of ‘overworked, underpaid’ humans train Google’s AI to seem smart | Support the Guardian | How thousands of ‘overworked, underpaid’ humans train Google’s AI to seem smart | Google | The Guardian](https://www.theguardian.com/technology/2025/sep/11/google-gemini-ai-training-humans)
-
-
-
-* [ | Bring Impossible Products to Life | Search The Infinite Product Catalog | Anycrap 🛒 The Store of Infinite Products](https://anycrap.shop/)
-
-
-
-* [ | Open Synth Platform | Imagine having all the sounds you ever dreamed of in the palm of your hand. | Zynthian: Open Synth Platform](https://zynthian.org/)
-
-
-
-* [ | Red Panda Delay/Echo Pedals | Do you like what you're seeing? | Red Panda Delay/Echo Pedals ᐅ Buy now from Thomann – Thomann International](https://www.thomann.de/intl/red_panda_delays_and_echos.html)
-
-
-
-* [ |  | Yoshimi Pi | Yoshimi Pi](https://www.musically.me.uk/YoshimiPi/index.html)
-
-
-
-* [A virtual analog synthesizer for Raspberry Pi | Global navigation | Navigation Menu | rsta2/minisynth: A virtual analog synthesizer for Raspberry Pi](https://github.com/rsta2/minisynth)
-
-
-
-* [ | How to Use Claude Code Subagents to Parallelize Development | The Core Principles of an Agentic Workflow | How to Use Claude Code Subagents to Parallelize Development | zach wills](https://zachwills.net/how-to-use-claude-code-subagents-to-parallelize-development/)
-
-
-
-* [ | Qwen Ecosystem Expands Rapidly, Accelerating AI Adoption Across Industries |  | Qwen Ecosystem Expands Rapidly, Accelerating AI Adoption Across Industries | Alizila](https://www.alizila.com/qwen-ecosystem-expands-rapidly-accelerating-ai-adoption-across-industries/)
-
-* [ | Experimenting with local LLMs on macOS | Llama.cpp | Experimenting with local LLMs on macOS | Fatih's Personal Blog](https://blog.6nok.org/experimenting-with-local-llms-on-macos/)
-* [ | Simon Willison’s Weblog | GPT-5 Thinking in ChatGPT (aka Research Goblin) is shockingly good at search | GPT-5 Thinking in ChatGPT (aka Research Goblin) is shockingly good at search](https://simonwillison.net/2025/Sep/6/research-goblin/)
-* [Agent OS is a system for better planning and executing software development tasks with your AI agents. | Global navigation | Navigation Menu | buildermethods/agent-os: Agent OS is a system for better planning and executing software development tasks with your AI agents.](https://github.com/buildermethods/agent-os)
-* [ | Shawn’s Substack | The Menu of Decisions | Claude Code Framework Wars - Shawn’s Substack](https://shmck.substack.com/p/claude-code-framework-wars)
-* [ | Why I Ditched Spotify, and How I Set Up My Own Music Stack | Why I Ditched Spotify, and How I Set Up My Own Music Stack​ | Why I Ditched Spotify, and How I Set Up My Own Music Stack | LeshiCodes](https://leshicodes.github.io/blog/spotify-migration/)
-
-
-* [ | You can try to like stuff | 1. | You can try to like stuff](https://dynomight.net/liking/)
-
-* [ | John Floren | Background | Reverse engineering Solos smart glasses](https://jfloren.net/b/2025/8/28/0)
-* [Streaming music player that finds free music for you | Global navigation | Navigation Menu | nukeop/nuclear: Streaming music player that finds free music for you](https://github.com/nukeop/nuclear)
-
-
-* [ | TPDE-LLVM: 10-20x Faster LLVM -O0 Back-End |  | TPDE-LLVM: 10-20x Faster LLVM -O0 Back-End - Code Generation - LLVM Discussion Forums](https://discourse.llvm.org/t/tpde-llvm-10-20x-faster-llvm-o0-back-end/86664)
-
-
-
-* [Port of OpenAI's Whisper model in C/C++ | Global navigation | Navigation Menu | ggml-org/whisper.cpp: Port of OpenAI's Whisper model in C/C++](https://github.com/ggml-org/whisper.cpp/tree/master?tab=readme-ov-file)
-
-
-
-* [ | Do the simplest thing that could possibly work |  | Do the simplest thing that could possibly work](https://www.seangoedecke.com/the-simplest-thing-that-could-possibly-work/)
-
-
-
-* [ | Global navigation | Navigation Menu | llama.cpp/docs/install.md at master · ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)
-
-
-
-* [ | Exploring OpenAI's Whisper with Non-English Voices | About Whisper | Exploring OpenAI's Whisper with Non-English Voices | Saeed Esmaili](https://saeedesmaili.com/exploring-openai-whisper-with-non-english-voices/)
-
-
-
-* [WhisperX: Automatic Speech Recognition with Word-level Timestamps (& Diarization) | Global navigation | Navigation Menu | m-bain/whisperX: WhisperX: Automatic Speech Recognition with Word-level Timestamps (& Diarization)](https://github.com/m-bain/whisperX)
-
-
-
-* [ | Why I Created Fabric |  | Why I Created Fabric | Daniel Miessler](https://danielmiessler.com/blog/fabric-origin-story)
-
-
-
-* [ |  | MONTHLY 1K | Monthly1k](https://appsumo.teachable.com/courses/enrolled/333457)
-
-
-
-* [ |  | Only paid subscribers can comment on this post | Scrum's "Product Owner" Problem - by Adam Ard](https://rethinkingsoftware.substack.com/p/scrums-product-owner-problem)
-
-
-
-* [ | the jsomers.net blog. | A GETTIER CASE | The three-page paper that shook philosophy: Gettiers in software engineering « the jsomers.net blog](https://jsomers.net/blog/gettiers)
-
-
-
-* [ | The Most Important Machine Learning Equations: A Comprehensive Guide | Motivation | The Most Important Machine Learning Equations: A Comprehensive Guide](https://chizkidd.github.io//2025/05/30/machine-learning-key-math-eqns/)
-
-
-
-* [ | Neurobiological substrates of altered states of consciousness induced by high ventilation breathwork accompanied by music | Abstract | Neurobiological substrates of altered states of consciousness induced by high ventilation breathwork accompanied by music | PLOS One](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0329411)
-
-
-
-* [ | 🤝 trystero0.21.5 | Make any site multiplayer in a few lines. | Trystero - serverless WebRTC matchmaking](https://oxism.com/trystero/)
-
-* [ | How to make the most of Drum Trigs in Fugue Machine Rubato (macOS, iOS) |  | How to make the most of Drum Trigs in Fugue Machine Rubato (macOS, iOS) - CDM Create Digital Music](https://cdm.link/fugue-machine-rubato-drum-trig/)
-* [ | Download | The open source toolkit for building virtual instruments and audio effects | HISE - The open source toolkit for building virtual instruments and audio effects](https://hise.dev/)
-* [ | The Delusion Machine | What happened when I fed my soul into an LLM. | The Delusion Machine | THR Web Features | Web Features | The Hedgehog Review](https://hedgehogreview.com/web-features/thr/posts/the-delusion-machine)
-* [ |  |  | Launch HN: Bitrig (YC S25) – Build Swift apps on your iPhone | Hacker News](https://news.ycombinator.com/item?id=45041185)
-* [ |  |  | Tell HN: My advice after I applied to 450 positions before getting hired | Hacker News](https://news.ycombinator.com/item?id=45073589)
-* [A light-weight torrent media center at one place. | Global navigation | Navigation Menu | hotheadhacker/seedbox-lite: A light-weight torrent media center at one place.](https://github.com/hotheadhacker/seedbox-lite)
-* [ | LISP FROM NOTHING |  | T3X.ORG lfn/index](https://t3x.org/lfn/index.html)
-* [🧠 Cognitive Load is what matters | Global navigation | Navigation Menu | zakirullin/cognitive-load: 🧠 Cognitive Load is what matters](https://github.com/zakirullin/cognitive-load)
-* [ |  | Scenario 1 - Smaller org charts | How to Sell if Your User is not the Buyer - by Nate Ritter](https://writings.founderlabs.io/p/how-to-sell-if-your-user-is-not-the)
-* [ | A Love Letter to my Future Employer | There is Actual Coding to do too, You know?
-# | A Love Letter to my Future Employer | Catzkorn](https://catzkorn.dev/blog/love-letter/)
-* [ | Banana AI | Edit, restyle, transform, and recreate images effortlessly with Nano Banana AI. | Banana AI – Next-Gen Image Editor by Google’s Nano Banana](https://banana-ai.org/)
-* [ | Granular | Purchase | Granular by Orllewin](https://orllewin.itch.io/granular)
-
-
-* [ | love.math | Contents | love.math - LOVE](https://love2d.org/wiki/love.math)
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

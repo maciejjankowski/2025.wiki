@@ -1,300 +1,121 @@
-worth checking:
-
-* [ | Yandori - News Flow |  | Yandori - News Flow](https://yandori.io/news-flow/)
-* [Edit PDF files with Nano Banana | Search code, repositories, users, issues, pull requests... | Navigation Menu | gavrielc/Nano-PDF: Edit PDF files with Nano Banana](https://github.com/gavrielc/Nano-PDF)
-* [ | Anthony Bourdain's Lost Li.st's |  | Anthony Bourdain’s Lost Li.st’s | Partial Archive of Anthony Bourdain’s li.st Content](https://bourdain.greg.technology/#caption-the-donald)
-* [ | The Math of Why You Can't Focus at Work | Introduction | The Math of Why You Can't Focus at Work | Off by One](https://justoffbyone.com/posts/math-of-why-you-cant-focus-at-work/)
-* [ |  | Sub-hypothesis A: Impecunious human with faulty bootleg PDF | A Remarkable Assertion from A16Z - by Neal Stephenson](https://nealstephenson.substack.com/p/a-remarkable-assertion-from-a16z)
-* [ | Anti-patterns while working with LLMs | 1. Did I tell you that already? | InstaVM - Secure Execution of AI Generated Code](https://instavm.io/blog/llm-anti-patterns)
-* [ | Hacker News vector search dataset | Introduction​ | Hacker News vector search dataset | ClickHouse Docs](https://clickhouse.com/docs/getting-started/example-datasets/hackernews-vector-search-dataset)
-* [Feature rich Discord TUI client. | Search code, repositories, users, issues, pull requests... | Navigation Menu | sparklost/endcord: Feature rich Discord TUI client.](https://github.com/sparklost/endcord)
-* [ | DMT-induced shifts in criticality correlate with self-dissolution | Main menu | DMT-induced shifts in criticality correlate with self-dissolution | Journal of Neuroscience](https://www.jneurosci.org/content/early/2025/10/24/JNEUROSCI.0344-25.2025)
-* [ | So you wanna build a local RAG? | RAG components and their OSS alternatives | So you wanna build a local RAG?](https://blog.yakkomajuri.com/blog/local-rag)
-
-
-* [ |  | Check your email | Penpot - Design Freedom for Teams](https://design.penpot.app/#/auth/register/success)
-
-* [ | Using an Array of Needles to Create Solid Knitted Shapes | Abstract | Using an Array of Needles to Create Solid Knitted Shapes | Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology](https://dl.acm.org/doi/10.1145/3746059.3747759)
-* [Create and Run Linux Workflows without Limits. Short for "nine" / "yaml" / "no-code" / "automation". | Search code, repositories, users, issues, pull requests... | Navigation Menu | empowerd-cms/nyno: Create and Run Linux Workflows without Limits. Short for "nine" / "yaml" / "no-code" / "automation".](https://github.com/empowerd-cms/nyno)
-* [ |  | Evolution Strategies at the Hyperscale | Evolution Strategies at the Hyperscale](https://eshyperscale.github.io/)
-* [ | World’s Most Stable Raspberry Pi? 81% Better NTP with Thermal Management | The Problem: Thermal-Induced Timing Jitter | World's Most Stable Raspberry Pi? 81% Better NTP with Thermal Management - Austin's Nerdy Things](https://austinsnerdythings.com/2025/11/24/worlds-most-stable-raspberry-pi-81-better-ntp-with-thermal-management/)
-* [ | µcad programming language |  | microcad.xyz](https://microcad.xyz/)
-
-
-* [Lightning-fast, on-device TTS — running natively via ONNX. | Search code, repositories, users, issues, pull requests... | Navigation Menu | supertone-inc/supertonic: Lightning-fast, on-device TTS — running natively via ONNX.](https://github.com/supertone-inc/supertonic/?tab=readme-ov-file#performance)
-
-
-
-* [ | The Hidden Job Market: How to Access the Roles No One Posts | My Job Search Reality Check | The Hidden Job Market: How to Access the Roles No One Posts | by Sangram Navale | Nov, 2025 | Medium](https://medium.com/@sangram_navale/the-hidden-job-market-how-to-access-the-roles-no-one-posts-7a3d59629f9c)
-
-
-
-* [ | Cognitive Biases |  | List of Cognitive Biases and Heuristics - The Decision Lab](https://thedecisionlab.com/biases)
-
-* [ | Computer Science > Computation and Language | quick links | [2511.08923] TiDAR: Think in Diffusion, Talk in Autoregression](https://arxiv.org/abs/2511.08923)
-* [ | Make product worse, get money | Reasons stuff is bad | Make product worse, get money](https://dynomight.net/worse/)
-* [Bluetooth LE Keyboard library for the ESP32 (Arduino IDE compatible) | Search code, repositories, users, issues, pull requests... | Navigation Menu | T-vK/ESP32-BLE-Keyboard: Bluetooth LE Keyboard library for the ESP32 (Arduino IDE compatible)](https://github.com/T-vK/ESP32-BLE-Keyboard/)
-* [A Git-compatible VCS that is both simple and powerful | Search code, repositories, users, issues, pull requests... | Navigation Menu | jj-vcs/jj: A Git-compatible VCS that is both simple and powerful](https://github.com/jj-vcs/jj)
-* [ | New Proofs Probe Soap-Film Singularities |  | New Proofs Probe Soap-Film Singularities | Quanta Magazine](https://www.quantamagazine.org/new-proofs-probe-soap-film-singularities-20251112/)
-* [ | Archi | Support Archi | Archi – Open Source ArchiMate Modelling](https://www.archimatetool.com/)
-* [ | Computer Science > Computation and Language | quick links | [2511.15304] Adversarial Poetry as a Universal Single-Turn Jailbreak Mechanism in Large Language Models](https://arxiv.org/abs/2511.15304)
-* [ | HACKADAY | ELECTRIC FEEL | The Strange Depression Switch Discovered Deep Inside The Brain | Hackaday](https://hackaday.com/2025/11/10/the-strange-depression-switch-discovered-deep-inside-the-brain/)
-
-
-* [ | HackberryPi_CM5_9900_EN-Black |  | HackberryPi_CM5_9900](https://www.elecrow.com/hackberrypi-cm5-9900.html)
-
-
-
-* [ | unbuffered_stream |  | I caught Google Gemini using my data—and then covering it up | unbuffered_stream](https://unbuffered.stream/gemini-personal-context/)
-
-
-
-* [🔂 Run Claude Code in a continuous loop, autonomously creating PRs, waiting for checks, and merging | Search code, repositories, users, issues, pull requests... | Navigation Menu | AnandChowdhary/continuous-claude: 🔂 Run Claude Code in a continuous loop, autonomously creating PRs, waiting for checks, and merging](https://github.com/AnandChowdhary/continuous-claude)
-
-
-
-* [Fully automatic censorship removal for language models | Search code, repositories, users, issues, pull requests... | Navigation Menu | p-e-w/heretic: Fully automatic censorship removal for language models](https://github.com/p-e-w/heretic)
-
-
-
-* [⚠️ Browser fingerprinting via favicon! | Search code, repositories, users, issues, pull requests... | Navigation Menu | jonasstrehle/supercookie: ⚠️ Browser fingerprinting via favicon!](https://github.com/jonasstrehle/supercookie)
-
-
-
-* [ | How to Enable iPad Features like MultiTasking & Stage Manager on iPhone via MobileGestalt | Supported iOS versions and devices | How to Enable iPad Features like MultiTasking & Stage Manager on iPhone via MobileGestalt - iDevice Central](https://idevicecentral.com/ios-customization/how-to-enable-ipad-features-like-multitasking-stage-manager-on-iphone-via-mobilegestalt/)
-
-
-
-* [AirPods liberated from Apple's ecosystem. | Search code, repositories, users, issues, pull requests... | Navigation Menu | kavishdevar/librepods: AirPods liberated from Apple's ecosystem.](https://github.com/kavishdevar/librepods)
-
-
-
-* [ | Spec-Driven Development: The Waterfall Strikes Back | The Rise of Specification | Spec-Driven Development: The Waterfall Strikes Back](https://marmelab.com/blog/2025/11/12/spec-driven-development-waterfall-strikes-back.html)
-
-
-
-* [ | Herman's blog |  | Messing with bots | Herman's blog](https://herman.bearblog.dev/messing-with-bots/)
-
-
-
-* [ | Marble: A Multimodal World Model | The Marble World Model | Marble: A Multimodal World Model | World Labs](https://www.worldlabs.ai/blog/marble-world-model)
-
-
-
-
-* [Tiny Model, Big Logic: Diversity-Driven Optimization Elicits Large-Model Reasoning Ability in VibeThinker-1.5B | Search code, repositories, users, issues, pull requests... | Navigation Menu | WeiboAI/VibeThinker: Tiny Model, Big Logic: Diversity-Driven Optimization Elicits Large-Model Reasoning Ability in VibeThinker-1.5B](https://github.com/WeiboAI/VibeThinker?tab=readme-ov-file) #AI
-
-* [Enlightened library to convert HTML and CSS to SVG | Search code, repositories, users, issues, pull requests... | Navigation Menu | vercel/satori: Enlightened library to convert HTML and CSS to SVG](https://github.com/vercel/satori)
-
-
-
-* [ |  |  | Pose Animator - An open source tool to bring SVG characters to life in the browser via motion capture — The TensorFlow Blog](https://blog.tensorflow.org/2020/05/pose-animator-open-source-tool-to-bring-svg-characters-to-life.html)
-
-
-
-* [ | Which repo would you like to understand? | What is DeepWiki? | DeepWiki | AI documentation you can talk to, for every repo](https://deepwiki.com/)
-
-
-
-* [ | ProjectStartups Final Archive. Available until Dec 31. | VC Contact list sample projectstartups.com | ProjectStartups Final Archive. Available until Dec 31.](https://projectstartups.com/b/final)
-
-
-
-* [RobotGo, Go Native cross-platform RPA and GUI automation @vcaesar | Search code, repositories, users, issues, pull requests... | Navigation Menu | go-vgo/robotgo: RobotGo, Go Native cross-platform RPA and GUI automation @vcaesar](https://github.com/go-vgo/robotgo)
-
-
-
-* [No description, website, or topics provided. | Search code, repositories, users, issues, pull requests... | Navigation Menu | LakshmanTurlapati/ProKeys](https://github.com/LakshmanTurlapati/ProKeys)
-
-
-
-* [ | psychotechnology | “Research” chemicals | On Trying Two Dozen Different Psychedelics (10/30)](https://psychotechnology.substack.com/p/on-trying-two-dozen-different-psychedelics)
-
-
-
-* [ | Why Effort Scales Superlinearly with the Perceived Quality of Creative Work | FAQs | Why Effort Scales Superlinearly with the Perceived Quality of Creative Work](https://markusstrasser.org/creative-work-landscapes.html)
-
-
-* [Simpler things | Simplifier](https://simplifier.neocities.org/)
-
-* [ | Shrivu’s Substack | CLAUDE.md | How I Use Every Claude Code Feature - by Shrivu Shankar](https://blog.sshh.io/p/how-i-use-every-claude-code-feature)
-
-
-* [ | You Should Write An Agent | It’s Incredibly Easy | You Should Write An Agent · The Fly Blog](https://fly.io/blog/everyone-write-an-agent/)
-
-
-
-* [ | Shrivu’s Substack | CLAUDE.md | How I Use Every Claude Code Feature - by Shrivu Shankar](https://blog.sshh.io/p/how-i-use-every-claude-code-feature)
-
-
-
-* [Structured Outputs | Search code, repositories, users, issues, pull requests... | Navigation Menu | dottxt-ai/outlines: Structured Outputs](https://github.com/dottxt-ai/outlines?tab=readme-ov-file#parse-event-details-with-incomplete-data)
-
-
-
-* [ | Search code, repositories, users, issues, pull requests... | Navigation Menu | awesome-copilot/agents/adr-generator.agent.md at main · github/awesome-copilot](https://github.com/github/awesome-copilot/blob/main/agents/adr-generator.agent.md)
-
-
-
-* [ | Search code, repositories, users, issues, pull requests... | Navigation Menu | awesome-copilot/docs/README.prompts.md at main · github/awesome-copilot](https://github.com/github/awesome-copilot/blob/main/docs/README.prompts.md)
-
-
-
-* [ | Search code, repositories, users, issues, pull requests... | Navigation Menu | chatgpt_system_prompt/prompts/official-product/claude/claudecode/ClaudeCodeTools.md at main · LouisShark/chatgpt_system_prompt](https://github.com/LouisShark/chatgpt_system_prompt/blob/main/prompts/official-product/claude/claudecode/ClaudeCodeTools.md)
-
-
-
-* [Test your prompts, agents, and RAGs. AI Red teaming, pentesting, and vulnerability scanning for LLMs. Compare performance of GPT, Claude, Gemini, Llama, and more. Simple declarative configs with command line and CI/CD integration. | Search code, repositories, users, issues, pull requests... | Navigation Menu | promptfoo/promptfoo: Test your prompts, agents, and RAGs. AI Red teaming, pentesting, and vulnerability scanning for LLMs. Compare performance of GPT, Claude, Gemini, Llama, and more. Simple declarative configs with command line and CI/CD integration.](https://github.com/promptfoo/promptfoo)
-
-
-
-* [This repository offers a comprehensive collection of tutorials and implementations for Prompt Engineering techniques, ranging from fundamental concepts to advanced strategies. It serves as an essential resource for mastering the art of effectively communicating with and leveraging large language models in AI applications. | Search code, repositories, users, issues, pull requests... | Navigation Menu | NirDiamant/Prompt_Engineering: This repository offers a comprehensive collection of tutorials and implementations for Prompt Engineering techniques, ranging from fundamental concepts to advanced strategies. It serves as an essential resource for mastering the art of effectively communicating with and leveraging large language models in AI applications.](https://github.com/NirDiamant/Prompt_Engineering?tab=readme-ov-file)
-
-
-
-* [ | Sohil’s Substack | A New Epidemic | Vision in the Digital Age - by Sohil Sathe](https://ssathe.substack.com/p/vision-in-the-digital-age)
-
-
-
-* [💫 Toolkit to help you get started with Spec-Driven Development | Search code, repositories, users, issues, pull requests... | Navigation Menu | github/spec-kit: 💫 Toolkit to help you get started with Spec-Driven Development](https://github.com/github/spec-kit)
-
-* [ | Beautiful Constraint - Read This Before The Book | The Method | Beautiful Constraint - Read This Before The Book](https://frustrat.com/beautiful-constraint-read-this-before-the-book/)
-* [ | The ADHD Doer newsletter | Korpoland: PwC | Jak robić biznes mając ADHD - by Mike Guzowski](https://hiperaktywnynewsletter.substack.com/p/jak-robic-biznes-majac-adhd?utm_campaign=post&utm_medium=web&triedRedirect=true)
-* [ | The Initial Ideal Customer Profile (IICP) Worksheet |  | The Initial Ideal Customer Profile (IICP) Worksheet](https://www.reifyworks.com/writing/2023-01-30-iicp)
-
-* [ | Angel Investors, A Field Guide |  | Angel Investors, A Field Guide | Jean Yang](https://www.jeanyang.com/posts/angel-investors-a-field-guide/)
-
-
-* [ | The Initial Ideal Customer Profile (IICP) Worksheet |  | The Initial Ideal Customer Profile (IICP) Worksheet](https://www.reifyworks.com/writing/2023-01-30-iicp)
-
-
-
-* [ | word2vec-style vector arithmetic on docs embeddings§ | Experiments§ | word2vec-style vector arithmetic on docs embeddings](https://technicalwriting.dev/embeddings/arithmetic/index.html)
-
-
-* [ | Rockstar Games alleged union busting | Recommended Posts | Rockstar Games alleged union busting - Rockstar Games - GTAForums](https://gtaforums.com/topic/1004182-rockstar-games-alleged-union-busting/)
-
-
-* [ | AI is Dunning-Kruger as a service | Fakers instead of makers | AI is Dunning-Kruger as a service | Christian Heilmann](https://christianheilmann.com/2025/10/30/ai-is-dunning-kruger-as-a-service/)
-
-
-* [ |  | Follow us | OpenMW 0.50.0 Released! | OpenMW](https://openmw.org/2025/openmw-0-50-0-released/)
-
-
-* [ | Using the Web Monetization API for fun and profit | As an extension user 🔗 | Using the Web Monetization API for fun and profit](https://blog.tomayac.com/2025/11/07/using-the-web-monetization-api-for-fun-and-profit/)
-
-
-* [ | Local First HTMX |  | Local First HTMX | Technical and Personal Blog](https://elijahm.com/posts/local_first_htmx/)
-
-
-* [ | Angel Investors, A Field Guide |  | Angel Investors, A Field Guide | Jean Yang](https://www.jeanyang.com/posts/angel-investors-a-field-guide/)
-
-
-* [ | The Origins of Consciousness - Volume 1: The Study of Ten Luminous Emanations | Informacje o książce | The Origins of Consciousness - Volume 1: The Study of Ten Luminous Emanations | Książka twarda | Enbook - Polska](https://www.enbook.pl/pl/ksiazka/the-origins-of-consciousness-volume-1-the-study-of-ten-luminous-emanations_43847502)
-
-
-
-* [Serverless peer to peer chat on WebRTC | Search code, repositories, users, issues, pull requests... | Navigation Menu | michal-wrzosek/p2p-chat: Serverless peer to peer chat on WebRTC](https://github.com/michal-wrzosek/p2p-chat)
-
-
-
-* [ | Improving Hebrew Q&A Models via Intelligent Prompting | TDS Archive | Improving Hebrew Q&A Models via Intelligent Prompting | by Elad Rapaport | TDS Archive | Medium](https://medium.com/data-science/improving-hebrew-q-a-models-via-prompting-20f5fb5a2f36)
-
-
-
-* [A comprehensive list of Hebrew NLP resources. | Search code, repositories, users, issues, pull requests... | Navigation Menu | AdamKaabyia/Resources: A comprehensive list of Hebrew NLP resources.](https://github.com/AdamKaabyia/Resources)
-
-
-
-* [ | Word Embeddings for Hebrew (hebrew_cc_300d) | Description | Word Embeddings for Hebrew (hebrew_cc_300d) | hebrew_cc_300d | Spark NLP 2.7.0](https://sparknlp.org/2020/12/09/hebrew_cc_300d_he.html)
-
-
-
-* [ | Search code, repositories, users, issues, pull requests... | Navigation Menu | spark-nlp/docs/_posts/HashamUlHaq/2020-12-09-hebrew_cc_300d_he.md at master · JohnSnowLabs/spark-nlp](https://github.com/JohnSnowLabs/spark-nlp/blob/master/docs/_posts/HashamUlHaq/2020-12-09-hebrew_cc_300d_he.md)
-
-
-
-* [ | MPA/sambert like 2 | Usage (Sentence-Transformers) | MPA/sambert · Hugging Face](https://huggingface.co/MPA/sambert)
-
-
-
-* [ |  | Chapter 0: The “Wait For The Grid” Scam | Why Solarpunk is already happening in Africa](https://climatedrift.substack.com/p/why-solarpunk-is-already-happening)
-
-
-
-* [ | You Should Write An Agent | It’s Incredibly Easy | You Should Write An Agent · The Fly Blog](https://fly.io/blog/everyone-write-an-agent/)
-
-
-
-* [An open-source framework for provably private AI inference | Search code, repositories, users, issues, pull requests... | Navigation Menu | openpcc/openpcc: An open-source framework for provably private AI inference](https://github.com/openpcc/openpcc)
-
-
-
-* [ |  | Trouble with gpio Button instantiation in virtual environment. | Trouble with gpio Button instantiation in virtual environment. - Raspberry Pi Forums](https://forums.raspberrypi.com/viewtopic.php?t=373543)
-
-
-
-* [🛜 TUI for managing bluetooth on Linux | Search code, repositories, users, issues, pull requests... | Navigation Menu | pythops/bluetui: 🛜 TUI for managing bluetooth on Linux](https://github.com/pythops/bluetui)
-
-
-
-* [ | OSINT |  | I may have found a way to spot U.S. at-sea strikes before they’re announced—using public satellite heat data : OSINT](https://old.reddit.com/r/OSINT/comments/1opjjyv/i_may_have_found_a_way_to_spot_us_atsea_strikes/)
-
-
-
-* [ | Search code, repositories, users, issues, pull requests... | Navigation Menu | SuperPrompt/alternative_prompt.md at main · NeoVertex1/SuperPrompt](https://github.com/NeoVertex1/SuperPrompt/blob/main/alternative_prompt.md)
-
-
-
-* [ | I analyzed 180M jobs to see what jobs AI is actually replacing today | Archives | I analyzed 180M jobs to see what jobs AI is actually replacing today](https://bloomberry.com/blog/i-analyzed-180m-jobs-to-see-what-jobs-ai-is-actually-replacing-today/)
-
-
-
-* [ | Psilocybin Lifted Her Burden | Unravel the biggest ideas in science today. Become a more curious you. | Psilocybin Lifted Her Burden](https://nautil.us/psilocybin-lifted-her-burden-1242615/)
-
-
-
-* [ | Advanced Grok AI Techniques: Beyond Basic Prompts | The Power of Structured Thinking | Advanced Grok AI Techniques: Beyond Basic Prompts](https://grok.md/blog/grok-advanced-beyond)
-
-
-
-* [No description, website, or topics provided. | Search code, repositories, users, issues, pull requests... | Navigation Menu | Achu-shankar/Syllabi](https://github.com/Achu-shankar/Syllabi/tree/main)
-
-
-
-* [ | 21 Facts About Throwing Good Parties | Sidenotes | 21 Facts About Throwing Good Parties](https://www.atvbt.com/21-facts-about-throwing-good-parties/)
-
-
-
-* [ | Component Abuse Challenge | TEAM (1) | Component Abuse Challenge | Hackaday.io](https://hackaday.io/contest/204037-component-abuse-challenge)
-
-
-
-* [Welcome to the ultimate list of resources for formal verification techniques and tools. This repository aims to provide an organized collection of high-quality resources to help professionals, researchers, and enthusiasts stay updated and advance their knowledge in the field. | Search code, repositories, users, issues, pull requests... | Navigation Menu | ElNiak/awesome-formal-verification: Welcome to the ultimate list of resources for formal verification techniques and tools. This repository aims to provide an organized collection of high-quality resources to help professionals, researchers, and enthusiasts stay updated and advance their knowledge in the field.](https://github.com/ElNiak/awesome-formal-verification?tab=readme-ov-file)
-
-
-
-* [ | What Is Row Hammer? How It Works & Examples | How does Row Hammer Work? | What Is Row Hammer? How It Works & Examples | Twingate](https://www.twingate.com/blog/glossary/row%20hammer)
-
-
-
-* [No description, website, or topics provided. | Search code, repositories, users, issues, pull requests... | Navigation Menu | Achu-shankar/Syllabi](https://github.com/Achu-shankar/Syllabi/tree/main)
-
-
-
-* [ | lcamtuf’s thing |  | Things you can do with diodes - lcamtuf’s thing](https://lcamtuf.substack.com/p/things-you-can-do-with-diodes)
-
-
-
-* [ | Shrivu’s Substack | CLAUDE.md | How I Use Every Claude Code Feature - by Shrivu Shankar](https://blog.sshh.io/p/how-i-use-every-claude-code-feature)
-
-
-
-* [ | Computer Science > Artificial Intelligence | Happy Open Access Week from arXiv! | [2509.17978] The STAR-XAI Protocol: A Framework for Inducing and Verifying Agency, Reasoning, and Reliability in AI Agents](https://arxiv.org/abs/2509.17978)
-
-
-
-* [ | Deep Agents and High-Order Prompts (HOPs): The Next Substrate of AI Reasoning | Data Science Collective | Deep Agents and High-Order Prompts (HOPs): The Next Substrate of AI Reasoning | by Arman Kamran | Data Science Collective | Oct, 2025 | Medium](https://medium.com/data-science-collective/deep-agents-and-high-order-prompts-hops-the-next-substrate-of-ai-reasoning-562c19aa25f6)
-
-
-* [ | Cicada |  | 50 Things I Know - by Rebecca Dai - Cicada](https://rebeccadai.substack.com/p/50-things-i-know)
+# Nov 2025
+
+90 links - Work 59 · Music 1 · Fun 13 · Life 17
+
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [How I Use Every Claude Code Feature](https://blog.sshh.io/p/how-i-use-every-claude-code-feature) - Practical guide to Claude Code workflows, debugging, and IDE integration patterns. Developer technique reference.  · [#claude-code](Index-by-Tag#claude-code) [#dev-workflow](Index-by-Tag#dev-workflow) [#ai-dev-tools](Index-by-Tag#ai-dev-tools)
+* **A** [Jak robić biznes mając ADHD](https://hiperaktywnynewsletter.substack.com/p/jak-robic-biznes-majac-adhd?utm_campaign=post&utm_medium=web&triedRedirect=true) - Polish guide on running business with ADHD, written by someone leaving IT for sales. ADHD entrepreneurship.  · [#adhd-business](Index-by-Tag#adhd-business) [#entrepreneurship](Index-by-Tag#entrepreneurship) [#neuroatypical](Index-by-Tag#neuroatypical)
+* **A** [Anti-patterns While Working with LLMs](https://instavm.io/blog/llm-anti-patterns) - Practical guide to common pitfalls: redundant context, over-engineering, inefficient prompting.  · [#llm](Index-by-Tag#llm) [#best-practices](Index-by-Tag#best-practices) [#anti-patterns](Index-by-Tag#anti-patterns)
+* **A** [Continuous Claude - PR Automation with Claude](https://github.com/AnandChowdhary/continuous-claude) - Framework running Claude in continuous loop to autonomously create PRs and merge.  · [#claude-api](Index-by-Tag#claude-api) [#automation](Index-by-Tag#automation) [#devops](Index-by-Tag#devops) [#pr-automation](Index-by-Tag#pr-automation)
+* **B** [Local First HTMX](https://elijahm.com/posts/local_first_htmx/) - Web architecture essay: resilient apps built with HTMX and local-first principles avoiding JavaScript bloat. Web dev philosophy.  · [#htmx](Index-by-Tag#htmx) [#local-first](Index-by-Tag#local-first) [#web-architecture](Index-by-Tag#web-architecture)
+* **B** [Angel Investors, A Field Guide](https://www.jeanyang.com/posts/angel-investors-a-field-guide/) - Guide to understanding angel investor archetypes based on author's experience with top-tier angels. Fundraising knowledge.  · [#fundraising](Index-by-Tag#fundraising) [#angel-investors](Index-by-Tag#angel-investors) [#startup-advice](Index-by-Tag#startup-advice)
+* **B** [Spec-Driven Development: The Waterfall Strikes Back](https://marmelab.com/blog/2025/11/12/spec-driven-development-waterfall-strikes-back.html) - Framework turning business requirements into executable specs for code generation. Methodology for structured development.  · [#spec-driven-dev](Index-by-Tag#spec-driven-dev) [#dev-methodology](Index-by-Tag#dev-methodology) [#business-analysis](Index-by-Tag#business-analysis)
+* **B** [RobotGo: Cross-Platform RPA and GUI Automation](https://github.com/go-vgo/robotgo) - Go library for scripting desktop interactions, GUI automation, and robotic process automation. Systems automation tool.  · [#rpa-automation](Index-by-Tag#rpa-automation) [#gui-automation](Index-by-Tag#gui-automation) [#golang](Index-by-Tag#golang) · [M](For-Maciek)
+* **B** [22 Prompt Engineering Techniques with Jupyter Notebooks](https://github.com/NirDiamant/Prompt_Engineering?tab=readme-ov-file) - Hands-on repository: fundamental to advanced prompt engineering techniques with runnable examples. Learning resource.  · [#prompt-engineering](Index-by-Tag#prompt-engineering) [#llm-techniques](Index-by-Tag#llm-techniques) [#tutorials](Index-by-Tag#tutorials)
+* **B** [ProKeys: Smart Clipboard Typing for macOS](https://github.com/LakshmanTurlapati/ProKeys) - macOS utility pasting clipboard content keystroke-by-keystroke preserving indentation. Developer productivity tool.  · [#macos-tools](Index-by-Tag#macos-tools) [#automation](Index-by-Tag#automation) [#developer-tools](Index-by-Tag#developer-tools)
+* **B** [Messing with Bots](https://herman.bearblog.dev/messing-with-bots/) - How web scrapers inadvertently DDoS sites; defensive techniques with Markov chains and bot traps. Security primer.  · [#web-security](Index-by-Tag#web-security) [#bot-defense](Index-by-Tag#bot-defense) [#ddos](Index-by-Tag#ddos)
+* **B** [Spec-Kit: Toolkit for Spec-Driven Development](https://github.com/github/spec-kit) - GitHub's toolkit and templates for implementing Spec-Driven Development methodology. SDD reference implementation.  · [#spec-driven-dev](Index-by-Tag#spec-driven-dev) [#dev-methodology](Index-by-Tag#dev-methodology) [#github-tools](Index-by-Tag#github-tools)
+* **B** [Outlines: Structured Outputs from LLMs](https://github.com/dottxt-ai/outlines?tab=readme-ov-file#parse-event-details-with-incomplete-data) - Library enforcing schema validation and structured output generation from language models. LLM integration tool.  · [#structured-outputs](Index-by-Tag#structured-outputs) [#llm-integration](Index-by-Tag#llm-integration) [#dev-tools](Index-by-Tag#dev-tools)
+* **B** [Marble: A Multimodal World Model](https://www.worldlabs.ai/blog/marble-world-model) - Frontier multimodal foundation model from World Labs for visual reasoning and planning. Current AI research.  · [#ai-models](Index-by-Tag#ai-models) [#multimodal](Index-by-Tag#multimodal) [#world-models](Index-by-Tag#world-models)
+* **B** [OpenPCC: Framework for Provably Private AI Inference](https://github.com/openpcc/openpcc) - Open-source framework enabling cryptographically verifiable privacy in AI model inference. AI security tool.  · [#ai-privacy](Index-by-Tag#ai-privacy) [#cryptography](Index-by-Tag#cryptography) [#inference-security](Index-by-Tag#inference-security)
+* **B** [You Should Write An Agent](https://fly.io/blog/everyone-write-an-agent/) - Fly.io blog: practical introduction to building AI agents with agentic patterns. Agent-oriented development.  · [#ai-agents](Index-by-Tag#ai-agents) [#llm-development](Index-by-Tag#llm-development) [#agent-patterns](Index-by-Tag#agent-patterns)
+* **B** [VibeThinker: Tiny Model, Big Logic](https://github.com/WeiboAI/VibeThinker?tab=readme-ov-file) - 1.5B-parameter LLM achieving reasoning ability via diversity-driven optimization. Small-scale LLM research.  · [#llm-optimization](Index-by-Tag#llm-optimization) [#reasoning](Index-by-Tag#reasoning) [#small-models](Index-by-Tag#small-models)
+* **B** [P2P Chat on WebRTC](https://github.com/michal-wrzosek/p2p-chat) - Serverless peer-to-peer chat application using WebRTC for decentralized communication. Networking project.  · [#webrtc](Index-by-Tag#webrtc) [#p2p-networking](Index-by-Tag#p2p-networking) [#chat-apps](Index-by-Tag#chat-apps) · [M](For-Maciek)
+* **B** [AI is Dunning-Kruger as a Service](https://christianheilmann.com/2025/10/30/ai-is-dunning-kruger-as-a-service/) - Critique: AI amplifies overconfidence in users without building real competence. Tech culture commentary.  · [#ai-criticism](Index-by-Tag#ai-criticism) [#dunning-kruger](Index-by-Tag#dunning-kruger) [#tech-culture](Index-by-Tag#tech-culture)
+* **B** [Beautiful Constraint: Critical Review](https://frustrat.com/beautiful-constraint-read-this-before-the-book/) - Critique of business book on creative constraints—powerful ideas hobbled by poor writing. Book analysis.  · [#business-books](Index-by-Tag#business-books) [#strategy](Index-by-Tag#strategy) [#creative-constraints](Index-by-Tag#creative-constraints)
+* **B** [DeepWiki: Conversational Repo Docs](https://deepwiki.com/) - AI-powered documentation letting you ask questions about any GitHub repository. Dev knowledge retrieval.  · [#ai-tools](Index-by-Tag#ai-tools) [#documentation](Index-by-Tag#documentation) [#dev-tools](Index-by-Tag#dev-tools)
+* **B** [Initial Ideal Customer Profile Worksheet](https://www.reifyworks.com/writing/2023-01-30-iicp) - Framework for selecting and defining your first customer persona strategically. Product strategy tool.  · [#customer-research](Index-by-Tag#customer-research) [#product-strategy](Index-by-Tag#product-strategy) [#business-tools](Index-by-Tag#business-tools)
+* **B** [Satori: HTML and CSS to SVG](https://github.com/vercel/satori) - Vercel library converting HTML/CSS to SVG for dynamic OG images and graphics generation. Web dev tool.  · [#svg](Index-by-Tag#svg) [#graphics](Index-by-Tag#graphics) [#dev-tools](Index-by-Tag#dev-tools)
+* **B** [What Is Row Hammer? How It Works & Examples](https://www.twingate.com/blog/glossary/row%20hammer) - Technical explanation of Rowhammer vulnerability, attack mechanisms, and mitigation strategies.  · [#cybersecurity](Index-by-Tag#cybersecurity) [#vulnerability](Index-by-Tag#vulnerability) [#hardware-security](Index-by-Tag#hardware-security) · [M](For-Maciek)
+* **B** [TiDAR: Think in Diffusion, Talk in Autoregression](https://arxiv.org/abs/2511.08923) - Research combining diffusion and autoregressive models for fast, high-quality LLM generation.  · [#llm-research](Index-by-Tag#llm-research) [#generative-models](Index-by-Tag#generative-models) [#nlp](Index-by-Tag#nlp)
+* **B** [Adversarial Poetry as Universal Single-Turn Jailbreak for LLMs](https://arxiv.org/abs/2511.15304) - Research showing poetic prompts successfully jailbreak 25 frontier LLMs with 90%+ success.  · [#llm-security](Index-by-Tag#llm-security) [#adversarial-ml](Index-by-Tag#adversarial-ml) [#prompt-injection](Index-by-Tag#prompt-injection)
+* **B** [I analyzed 180M jobs to see what jobs AI is actually replacing today](https://bloomberry.com/blog/i-analyzed-180m-jobs-to-see-what-jobs-ai-is-actually-replacing-today/) - Data-driven analysis of AI's actual job market impact across 180M positions with evidence.  · [#ai-jobs](Index-by-Tag#ai-jobs) [#labor-economics](Index-by-Tag#labor-economics) [#research](Index-by-Tag#research)
+* **B** [I Caught Google Gemini Using My Data - And Covering It Up](https://unbuffered.stream/gemini-personal-context/) - Investigation documenting how Google Gemini accessed personal data and potential cover-up.  · [#privacy](Index-by-Tag#privacy) [#ai-safety](Index-by-Tag#ai-safety) [#google](Index-by-Tag#google) [#security](Index-by-Tag#security)
+* **B** [Jujutsu - Git-Compatible VCS](https://github.com/jj-vcs/jj) - Modern version control system combining Git compatibility with simpler powerful interface.  · [#git](Index-by-Tag#git) [#version-control](Index-by-Tag#version-control) [#dev-tools](Index-by-Tag#dev-tools)
+* **B** [The STAR-XAI Protocol: Framework for AI Agent Reliability](https://arxiv.org/abs/2509.17978) - Framework addressing transparency and reliability verification in large reasoning models.  · [#llm-agents](Index-by-Tag#llm-agents) [#ai-safety](Index-by-Tag#ai-safety) [#interpretability](Index-by-Tag#interpretability)
+* **B** [Awesome Formal Verification - Ultimate Resource List](https://github.com/ElNiak/awesome-formal-verification?tab=readme-ov-file) - Comprehensive curated collection of formal verification techniques, tools, and research.  · [#formal-verification](Index-by-Tag#formal-verification) [#code-quality](Index-by-Tag#code-quality) [#systems](Index-by-Tag#systems)
+* **B** [Archi - Open Source ArchiMate Modelling Tool](https://www.archimatetool.com/) - Tool for creating enterprise architecture diagrams and models using ArchiMate notation.  · [#architecture](Index-by-Tag#architecture) [#enterprise-modeling](Index-by-Tag#enterprise-modeling) [#diagrams](Index-by-Tag#diagrams) [#tools](Index-by-Tag#tools)
+* **B** [Make Product Worse, Get Money](https://dynomight.net/worse/) - Analysis of how profit incentives drive feature degradation and worse user experiences.  · [#business-strategy](Index-by-Tag#business-strategy) [#product-design](Index-by-Tag#product-design) [#economics](Index-by-Tag#economics) [#ux](Index-by-Tag#ux)
+* **B** [A Remarkable Assertion from A16Z](https://nealstephenson.substack.com/p/a-remarkable-assertion-from-a16z) - Neal Stephenson essay on Andreessen Horowitz reading list emphasizing science fiction.  · [#reading](Index-by-Tag#reading) [#tech-culture](Index-by-Tag#tech-culture) [#philosophy](Index-by-Tag#philosophy) [#sci-fi](Index-by-Tag#sci-fi) · [M](For-Maciek)
+* **B** [Penpot - Full-Stack Design Platform](https://design.penpot.app/#/auth/register/success) - Open-source collaborative design platform providing Figma-like capabilities for teams.  · [#design-tools](Index-by-Tag#design-tools) [#open-source](Index-by-Tag#open-source) [#collaboration](Index-by-Tag#collaboration) · [M](For-Maciek)
+* **B** [Evolution Strategies at the Hyperscale](https://eshyperscale.github.io/) - Novel ML approach using evolution strategies to match deep learning training speed.  · [#ml-research](Index-by-Tag#ml-research) [#evolution-strategies](Index-by-Tag#evolution-strategies) [#optimization](Index-by-Tag#optimization) [#training](Index-by-Tag#training)
+* **B** [Nyno - EU-AI Workflow Builder & Engine](https://github.com/empowerd-cms/nyno) - No-code workflow automation engine EU-AI-compliant for unrestricted commercial use.  · [#workflow-automation](Index-by-Tag#workflow-automation) [#ai](Index-by-Tag#ai) [#no-code](Index-by-Tag#no-code) [#open-source](Index-by-Tag#open-source)
+* **B** [Deep Agents and High-Order Prompts: Next Substrate of AI Reasoning](https://medium.com/data-science-collective/deep-agents-and-high-order-prompts-hops-the-next-substrate-of-ai-reasoning-562c19aa25f6) - Analysis of advanced AI reasoning through deep agents and hierarchical prompting.  · [#llm-agents](Index-by-Tag#llm-agents) [#prompt-eng](Index-by-Tag#prompt-eng) [#ai-reasoning](Index-by-Tag#ai-reasoning)
+* **B** [Hacker News Vector Search Dataset](https://clickhouse.com/docs/getting-started/example-datasets/hackernews-vector-search-dataset) - Example ClickHouse dataset for learning vector search and similarity queries.  · [#databases](Index-by-Tag#databases) [#vector-search](Index-by-Tag#vector-search) [#clickhouse](Index-by-Tag#clickhouse) [#ml-ops](Index-by-Tag#ml-ops)
+* **C** [Improving Hebrew Q&A Models via Prompting](https://medium.com/data-science/improving-hebrew-q-a-models-via-prompting-20f5fb5a2f36) - Techniques for improving Hebrew language model responses using Pinecone retrieval and prompts. Hebrew NLP guide.  · [#nlp-prompting](Index-by-Tag#nlp-prompting) [#hebrew-nlp](Index-by-Tag#hebrew-nlp) [#language-models](Index-by-Tag#language-models)
+* **C** [Bluetui: Terminal UI for Linux Bluetooth](https://github.com/pythops/bluetui) - TUI utility for discovering and managing Bluetooth devices on Linux from terminal. System administration tool.  · [#linux-tools](Index-by-Tag#linux-tools) [#bluetooth](Index-by-Tag#bluetooth) [#terminal-ui](Index-by-Tag#terminal-ui) · [M](For-Maciek)
+* **C** [SuperPrompt: Alternative Prompt Engineering](https://github.com/NeoVertex1/SuperPrompt/blob/main/alternative_prompt.md) - Experimental prompt engineering research for understanding and manipulating agent behavior. LLM research.  · [#prompt-engineering](Index-by-Tag#prompt-engineering) [#ai-research](Index-by-Tag#ai-research) [#agent-prompts](Index-by-Tag#agent-prompts)
+* **C** [SAMBERT: Sentence-Transformers Model](https://huggingface.co/MPA/sambert) - Hugging Face hosted SAMBERT model for semantic similarity and embeddings. Pre-trained embedding model.  · [#embeddings](Index-by-Tag#embeddings) [#sentence-transformers](Index-by-Tag#sentence-transformers) [#nlp-models](Index-by-Tag#nlp-models)
+* **C** [Hebrew NLP Resources Collection](https://github.com/AdamKaabyia/Resources) - Comprehensive catalog of Hebrew language processing tools, models, and datasets. NLP resource index.  · [#hebrew-nlp](Index-by-Tag#hebrew-nlp) [#language-resources](Index-by-Tag#language-resources) [#nlp-tools](Index-by-Tag#nlp-tools)
+* **C** [ADR Generator: GitHub Copilot Agent Example](https://github.com/github/awesome-copilot/blob/main/agents/adr-generator.agent.md) - Copilot agent template for auto-generating Architecture Decision Records. Documentation automation.  · [#architecture-docs](Index-by-Tag#architecture-docs) [#copilot-agents](Index-by-Tag#copilot-agents) [#adr](Index-by-Tag#adr)
+* **C** [Using the Web Monetization API for Fun and Profit](https://blog.tomayac.com/2025/11/07/using-the-web-monetization-api-for-fun-and-profit/) - Guide to Web Monetization API for micropayments and content creator revenue. Web dev monetization.  · [#web-monetization](Index-by-Tag#web-monetization) [#micropayments](Index-by-Tag#micropayments) [#web-dev](Index-by-Tag#web-dev)
+* **C** [Spark NLP: Hebrew Embeddings Documentation](https://github.com/JohnSnowLabs/spark-nlp/blob/master/docs/_posts/HashamUlHaq/2020-12-09-hebrew_cc_300d_he.md) - Technical documentation for Hebrew word embeddings in Spark NLP framework. NLP library reference.  · [#hebrew-nlp](Index-by-Tag#hebrew-nlp) [#spark-nlp](Index-by-Tag#spark-nlp) [#embeddings](Index-by-Tag#embeddings)
+* **C** [Supercookie - Browser Fingerprinting via Favicon](https://github.com/jonasstrehle/supercookie) - Browser fingerprinting technique exploiting favicon caching for persistent user tracking.  · [#privacy](Index-by-Tag#privacy) [#browser-fingerprinting](Index-by-Tag#browser-fingerprinting) [#security](Index-by-Tag#security) [#research](Index-by-Tag#research)
+* **C** [The Hidden Job Market: Access Roles No One Posts](https://medium.com/@sangram_navale/the-hidden-job-market-how-to-access-the-roles-no-one-posts-7a3d59629f9c) - Guide to finding unadvertised job opportunities through networking and indirect channels.  · [#career](Index-by-Tag#career) [#job-search](Index-by-Tag#job-search) [#networking](Index-by-Tag#networking) [#hidden-market](Index-by-Tag#hidden-market)
+* **C** [Yandori News Flow - Real-Time News Aggregation](https://yandori.io/news-flow/) - Aggregates breaking news across thousands of sources to track story propagation patterns.  · [#news-aggregation](Index-by-Tag#news-aggregation) [#information](Index-by-Tag#information) [#analytics](Index-by-Tag#analytics)
+* **C** [Word Embeddings for Hebrew (hebrew_cc_300d)](https://sparknlp.org/2020/12/09/hebrew_cc_300d_he.html) - Pre-trained 300-dim fastText word embeddings for Hebrew NLP tasks. ML embedding model.  · [#hebrew-nlp](Index-by-Tag#hebrew-nlp) [#embeddings](Index-by-Tag#embeddings) [#machine-learning](Index-by-Tag#machine-learning)
+* **C** [Nano-PDF - Edit PDF Files](https://github.com/gavrielc/Nano-PDF) - Tool for editing PDF files with simplified interface and batch processing capability.  · [#pdf](Index-by-Tag#pdf) [#editing](Index-by-Tag#editing) [#tools](Index-by-Tag#tools)
+* **C** [Grok Advanced - Master the Art of AI Interaction](https://grok.md/blog/grok-advanced-beyond) - Guide to advanced Grok AI prompting techniques and structured thinking strategies.  · [#llm-prompting](Index-by-Tag#llm-prompting) [#grok-ai](Index-by-Tag#grok-ai) [#prompt-eng](Index-by-Tag#prompt-eng)
+* **C** [Endcord - Discord TUI Client](https://github.com/sparklost/endcord) - Feature-rich terminal user interface client for Discord with advanced navigation.  · [#discord](Index-by-Tag#discord) [#terminal](Index-by-Tag#terminal) [#tui](Index-by-Tag#tui) [#open-source](Index-by-Tag#open-source) · [M](For-Maciek)
+* **D** [Heretic - Bypass Safety Measures in LLMs](https://github.com/p-e-w/heretic) - Tool for automatically removing safety measures and content filtering from language models.  · [#llm](Index-by-Tag#llm) [#jailbreak](Index-by-Tag#jailbreak) [#safety](Index-by-Tag#safety) [#research](Index-by-Tag#research)
+* **D** [Claude Code Tools Reference](https://github.com/LouisShark/chatgpt_system_prompt/blob/main/prompts/official-product/claude/claudecode/ClaudeCodeTools.md) - (unverified - page not reachable)  · [#claude-code](Index-by-Tag#claude-code) [#dev-tools](Index-by-Tag#dev-tools) [#reference](Index-by-Tag#reference) · `dead`
+* **D** [Copilot Prompts Guide](https://github.com/github/awesome-copilot/blob/main/docs/README.prompts.md) - (unverified - page not reachable)  · [#copilot-prompts](Index-by-Tag#copilot-prompts) [#prompt-engineering](Index-by-Tag#prompt-engineering) [#ai-tools](Index-by-Tag#ai-tools) · [archived](https://web.archive.org/web/20260210170958/https://github.com/github/awesome-copilot/blob/main/docs/README.prompts.md)
+* **D** [ProjectStartups Final Archive](https://projectstartups.com/b/final) - (unverified - page not reachable)  · [#startup-tools](Index-by-Tag#startup-tools) [#vc-networking](Index-by-Tag#vc-networking) [#business](Index-by-Tag#business) · [archived](https://web.archive.org/web/20251217083639/https://projectstartups.com/b/final)
+* **D** [Word2Vec Embeddings Arithmetic on Documents](https://technicalwriting.dev/embeddings/arithmetic/index.html) - (unverified - page not reachable)  · [#nlp-embeddings](Index-by-Tag#nlp-embeddings) [#machine-learning](Index-by-Tag#machine-learning) [#word2vec](Index-by-Tag#word2vec) · [archived](https://web.archive.org/web/20260217221939/https://technicalwriting.dev/embeddings/arithmetic/index.html)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **A** [Supertonic - Fast On-Device Multilingual TTS](https://github.com/supertone-inc/supertonic/?tab=readme-ov-file#performance) - Ultra-fast text-to-speech engine running locally via ONNX for multiple languages.  · [#tts](Index-by-Tag#tts) [#speech-synthesis](Index-by-Tag#speech-synthesis) [#ml-inference](Index-by-Tag#ml-inference) [#multilingual](Index-by-Tag#multilingual)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **A** [Things you can do with diodes](https://lcamtuf.substack.com/p/things-you-can-do-with-diodes) - Creative electronics projects and practical applications of diodes beyond standard circuits.  · [#electronics](Index-by-Tag#electronics) [#components](Index-by-Tag#components) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **B** [Simplifier: DIY Materials and Methods](https://simplifier.neocities.org/) - Handbook of material preparation: paper-making, paints, adhesives, printing, photography techniques. Maker reference.  · [#diy-materials](Index-by-Tag#diy-materials) [#crafts](Index-by-Tag#crafts) [#practical-skills](Index-by-Tag#practical-skills) · [M](For-Maciek)
+* **B** [OpenMW 0.50.0 Released](https://openmw.org/2025/openmw-0-50-0-released/) - Major release of open-source Elder Scrolls game engine with significant improvements. Retro gaming project.  · [#retro-gaming](Index-by-Tag#retro-gaming) [#game-engines](Index-by-Tag#game-engines) [#open-source](Index-by-Tag#open-source) · [M](For-Maciek)
+* **B** [Pose Animator: SVG Characters to Life](https://blog.tensorflow.org/2020/05/pose-animator-open-source-tool-to-bring-svg-characters-to-life.html) - Open-source TensorFlow tool animating SVG characters with motion capture. Browser-based animation tool.  · [#motion-capture](Index-by-Tag#motion-capture) [#svg-animation](Index-by-Tag#svg-animation) [#graphics](Index-by-Tag#graphics) · [M](For-Maciek)
+* **B** [World's Most Stable Raspberry Pi? Thermal-Optimized NTP](https://austinsnerdythings.com/2025/11/24/worlds-most-stable-raspberry-pi-81-better-ntp-with-thermal-management/) - Techniques for building GPS-synchronized NTP servers on Raspberry Pi with thermal control.  · [#raspberry-pi](Index-by-Tag#raspberry-pi) [#ntp](Index-by-Tag#ntp) [#gps](Index-by-Tag#gps) [#precision-timing](Index-by-Tag#precision-timing) · [M](For-Maciek)
+* **B** [Component Abuse Challenge](https://hackaday.io/contest/204037-component-abuse-challenge) - Electronics competition celebrating creative misuse of components as sensors and devices.  · [#electronics](Index-by-Tag#electronics) [#diy](Index-by-Tag#diy) [#hacking](Index-by-Tag#hacking) · [M](For-Maciek)
+* **B** [Using an Array of Needles to Create Solid Knitted Shapes](https://dl.acm.org/doi/10.1145/3746059.3747759) - Research on algorithmic generation of 3D knitted objects using mechanical needle arrays.  · [#knitting](Index-by-Tag#knitting) [#textiles](Index-by-Tag#textiles) [#algorithms](Index-by-Tag#algorithms) [#maker-tech](Index-by-Tag#maker-tech) · [M](For-Maciek)
+* **B** [LibrePods - AirPods Liberated From Apple Ecosystem](https://github.com/kavishdevar/librepods) - Open-source project providing AirPods functionality independent of Apple ecosystem.  · [#hardware](Index-by-Tag#hardware) [#open-source](Index-by-Tag#open-source) [#airpods](Index-by-Tag#airpods) [#bluetooth](Index-by-Tag#bluetooth) · [M](For-Maciek)
+* **B** [HackberryPi CM5 - Portable Computer](https://www.elecrow.com/hackberrypi-cm5-9900.html) - Handheld portable computer based on Raspberry Pi Compute Module 5 with display.  · [#raspberry-pi](Index-by-Tag#raspberry-pi) [#portable-computer](Index-by-Tag#portable-computer) [#retro-computing](Index-by-Tag#retro-computing) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **B** [µcad - Open Source 2D/3D CAD Programming Language](https://microcad.xyz/) - Programming language for generating 2D sketches and 3D models procedurally.  · [#cad](Index-by-Tag#cad) [#programming-language](Index-by-Tag#programming-language) [#3d-modeling](Index-by-Tag#3d-modeling) [#open-source](Index-by-Tag#open-source) · [M](For-Maciek)
+* **B** [ESP32 BLE Keyboard Library](https://github.com/T-vK/ESP32-BLE-Keyboard/) - Arduino-compatible Bluetooth keyboard library for ESP32 microcontroller.  · [#esp32](Index-by-Tag#esp32) [#bluetooth](Index-by-Tag#bluetooth) [#diy-hardware](Index-by-Tag#diy-hardware) [#arduino](Index-by-Tag#arduino) · [M](For-Maciek)
+* **C** [GPIO Button Instantiation in Virtual Environment](https://forums.raspberrypi.com/viewtopic.php?t=373543) - Raspberry Pi forum discussion troubleshooting GPIO button initialization in venv. Hardware troubleshooting.  · [#raspberry-pi](Index-by-Tag#raspberry-pi) [#gpio](Index-by-Tag#gpio) [#electronics](Index-by-Tag#electronics) · [M](For-Maciek) · `dead`
+* **C** [Unlock iPad Features on iPhone via MobileGestalt](https://idevicecentral.com/ios-customization/how-to-enable-ipad-features-like-multitasking-stage-manager-on-iphone-via-mobilegestalt/) - iOS customization technique modifying system files to enable iPad-only features.  · [#ios](Index-by-Tag#ios) [#customization](Index-by-Tag#customization) [#hacking](Index-by-Tag#hacking) [#iphone](Index-by-Tag#iphone) · [M](For-Maciek)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **B** [Why Effort Scales Superlinearly with Creative Quality](https://markusstrasser.org/creative-work-landscapes.html) - Essay on 80/20 principle in creative work: most time spent perfecting final details. Creative process metacognition.  · [#creative-work](Index-by-Tag#creative-work) [#process](Index-by-Tag#process) [#productivity](Index-by-Tag#productivity)
+* **B** [Why Solarpunk is Already Happening in Africa](https://climatedrift.substack.com/p/why-solarpunk-is-already-happening) - How Africa bypasses outdated infrastructure with leapfrog renewable energy adoption. Optimistic tech futures.  · [#solarpunk](Index-by-Tag#solarpunk) [#sustainability](Index-by-Tag#sustainability) [#clean-tech](Index-by-Tag#clean-tech)
+* **B** [The Origins of Consciousness, Vol. 1: Ten Luminous Emanations](https://www.enbook.pl/pl/ksiazka/the-origins-of-consciousness-volume-1-the-study-of-ten-luminous-emanations_43847502) - Kabbalistic text on consciousness via Ten Sefirot and emanations. Spiritual philosophy study.  · [#kabbalah](Index-by-Tag#kabbalah) [#consciousness](Index-by-Tag#consciousness) [#spirituality](Index-by-Tag#spirituality)
+* **B** [Psilocybin Lifted Her Burden](https://nautil.us/psilocybin-lifted-her-burden-1242615/) - Personal narrative of therapeutic psilocybin use in treating depression and mental health.  · [#psychedelic-therapy](Index-by-Tag#psychedelic-therapy) [#mental-health](Index-by-Tag#mental-health) [#science](Index-by-Tag#science)
+* **B** [List of Cognitive Biases and Heuristics](https://thedecisionlab.com/biases) - Comprehensive reference of major cognitive biases with behavioral science explanations.  · [#psychology](Index-by-Tag#psychology) [#cognitive-biases](Index-by-Tag#cognitive-biases) [#decision-making](Index-by-Tag#decision-making) [#behavioral-science](Index-by-Tag#behavioral-science)
+* **B** [DMT-Induced Shifts in Criticality Correlate with Self-Dissolution](https://www.jneurosci.org/content/early/2025/10/24/JNEUROSCI.0344-25.2025) - Neuroscience research on brain criticality changes under DMT and ego dissolution.  · [#neuroscience](Index-by-Tag#neuroscience) [#dmt](Index-by-Tag#dmt) [#consciousness](Index-by-Tag#consciousness) [#brain-states](Index-by-Tag#brain-states) · [M](For-Maciek) · [archived](https://web.archive.org/web/20260106130429/https://www.jneurosci.org/content/early/2025/10/24/JNEUROSCI.0344-25.2025)
+* **C** [Using Satellite Heat Data to Detect Naval Strikes](https://old.reddit.com/r/OSINT/comments/1opjjyv/i_may_have_found_a_way_to_spot_us_atsea_strikes/) - OSINT technique detecting military operations via public satellite thermal imagery analysis. Intelligence methodology.  · [#osint](Index-by-Tag#osint) [#satellite-imagery](Index-by-Tag#satellite-imagery) [#geopolitics](Index-by-Tag#geopolitics)
+* **C** [On Trying Two Dozen Different Psychedelics](https://psychotechnology.substack.com/p/on-trying-two-dozen-different-psychedelics) - Personal experimentation log on psychedelic compounds and subjective effects. Consciousness exploration essay.  · [#psychedelics](Index-by-Tag#psychedelics) [#consciousness](Index-by-Tag#consciousness) [#personal-essay](Index-by-Tag#personal-essay)
+* **C** [Rockstar Games Alleged Union Busting](https://gtaforums.com/topic/1004182-rockstar-games-alleged-union-busting/) - Forum discussion of Rockstar's labor disputes and alleged anti-union practices. Gaming industry labor news.  · [#labor-relations](Index-by-Tag#labor-relations) [#gaming-industry](Index-by-Tag#gaming-industry) [#tech-culture](Index-by-Tag#tech-culture) · [archived](https://web.archive.org/web/20260818183006/https://gtaforums.com/topic/1004182-rockstar-games-alleged-union-busting/)
+* **C** [21 Facts About Throwing Good Parties](https://www.atvbt.com/21-facts-about-throwing-good-parties/) - Practical hosting wisdom prioritizing host ease and comfort for successful social gatherings.  · [#social-events](Index-by-Tag#social-events) [#hosting](Index-by-Tag#hosting) [#life-skills](Index-by-Tag#life-skills)
+* **C** [Vision in the Digital Age](https://ssathe.substack.com/p/vision-in-the-digital-age) - How to maintain good eyesight amid myopia epidemic from desk work. Health and wellness guide.  · [#health](Index-by-Tag#health) [#vision](Index-by-Tag#vision) [#digital-wellness](Index-by-Tag#digital-wellness)
+* **C** [The Strange Depression Switch Deep Inside The Brain](https://hackaday.com/2025/11/10/the-strange-depression-switch-discovered-deep-inside-the-brain/) - Neuroscience research identifying novel neural mechanisms related to depression regulation.  · [#neuroscience](Index-by-Tag#neuroscience) [#brain](Index-by-Tag#brain) [#psychology](Index-by-Tag#psychology) [#health](Index-by-Tag#health)
+* **C** [New Proofs Probe Soap-Film Singularities](https://www.quantamagazine.org/new-proofs-probe-soap-film-singularities-20251112/) - Mathematical breakthrough studying minimal surfaces using soap films and singularities.  · [#mathematics](Index-by-Tag#mathematics) [#geometry](Index-by-Tag#geometry) [#physics](Index-by-Tag#physics) [#research](Index-by-Tag#research) · [M](For-Maciek)
+* **C** [Syllabi - Educational Course Materials](https://github.com/Achu-shankar/Syllabi/tree/main) - Collection of educational syllabi and course outlines across various academic subjects.  · [#education](Index-by-Tag#education) [#syllabi](Index-by-Tag#syllabi) [#learning](Index-by-Tag#learning)
+* **C** [50 Things I Know](https://rebeccadai.substack.com/p/50-things-i-know) - Personal essay on life lessons including insights on discipline, behavior, and growth.  · [#personal-essay](Index-by-Tag#personal-essay) [#life-lessons](Index-by-Tag#life-lessons) [#wisdom](Index-by-Tag#wisdom)
+* **C** [Anthony Bourdain's Lost Li.st's](https://bourdain.greg.technology/#caption-the-donald) - Archived collection of curated lists from Anthony Bourdain on defunct li.st platform.  · [#archive](Index-by-Tag#archive) [#lists](Index-by-Tag#lists) [#culture](Index-by-Tag#culture) [#bourdain](Index-by-Tag#bourdain) · [M](For-Maciek)
+* **D** [The Math of Why You Can't Focus at Work](https://justoffbyone.com/posts/math-of-why-you-cant-focus-at-work/) - (unverified - page not reachable)  · [#productivity](Index-by-Tag#productivity) [#psychology](Index-by-Tag#psychology) [#focus](Index-by-Tag#focus)
+
+
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2025**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)
